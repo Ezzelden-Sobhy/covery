@@ -1,0 +1,113 @@
+﻿@{
+    ViewData["title"] = "Payment";
+    ViewData["MenuFooter"] = "true";
+}
+
+<div class="profile__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu" />
+            </div>
+            <div class="col-lg-9">
+                <div class="d-flex flex-column gap-20">
+                    <div class="d-flex flex-wrap gap-20 align-items-center justify-content-between px-50 py-35 border border-light rounded-sm">
+                        <div class="d-flex gap-10">
+                            <img src="~/images/visa.png" width="65" alt="visa" class="object-fit-contain" />
+                            <div>
+                                <span class="fw-medium">Visa</span>
+                                <br />
+                                <span>3987 1900 1001 37XX</span>
+                            </div>
+                        </div>
+                        <button class="bg-transparent bg-0 border-0 d-flex align-items-center gap-10">
+                            <img src="~/images/trash.svg" alt="trash" width="28" />
+                            <span>Delete</span>
+                        </button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-20 align-items-center justify-content-between px-50 py-35 border border-light rounded-sm">
+                        <div class="d-flex gap-10">
+                            <img src="~/images/mastercard.png" width="65" alt="mastercard" class="object-fit-contain" />
+                            <div>
+                                <span class="fw-medium">MasterCard</span>
+                                <br />
+                                <span>5987 1900 1001 37XX</span>
+                            </div>
+                        </div>
+                        <button class="bg-transparent bg-0 border-0 d-flex align-items-center gap-10">
+                            <img src="~/images/trash.svg" alt="trash" width="28" />
+                            <span>Delete</span>
+                        </button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-20 align-items-center justify-content-between px-50 py-35 border border-light rounded-sm">
+                        <div class="d-flex gap-10">
+                            <img src="~/images/apple-pay.png" width="65" alt="apple" class="object-fit-contain" />
+                            <div>
+                                <span class="fw-medium">Apple Pay</span>
+                                <br />
+                                <span>4987 1900 1001 37XX</span>
+                            </div>
+                        </div>
+                        <button class="bg-transparent bg-0 border-0 d-flex align-items-center gap-10">
+                            <img src="~/images/trash.svg" alt="trash" width="28" />
+                            <span>Delete</span>
+                        </button>
+                    </div>
+                    <button class="d-flex flex-wrap gap-20 align-items-center px-50 py-30 bg-white border border-light rounded-sm" data-bs-toggle="modal" data-bs-target="#newCardModal">
+                        <img src="~/images/bg-plus.svg" width="40" alt="plus" />
+                        <div class="heading">
+                            <h2 class="mb-0">Add a new card</h2>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal modal__payment fade" id="newCardModal" tabindex="-1" aria-labelledby="newCardModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">Add a new card</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="mb-30 position-relative">
+                                <input type="text" placeholder="Card Number 3897 22XX 1900 3890" class="form-control" />
+                                <span class="field-validation-error">Card number is required</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="mb-30 position-relative">
+                                <input type="text" placeholder="Card Name" class="form-control" />
+                                <span class="field-validation-error">Card name is required</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="mb-30 position-relative">
+                                <input type="date" placeholder="Expiry Date 05/29" class="form-control" />
+                                <span class="field-validation-error">Expire date is required</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="mb-30 position-relative">
+                                <input type="text" placeholder="cvv" class="form-control" />
+                                <span class="field-validation-error">CVV is required</span>
+                            </div>
+                        </div>
+                        <div class="col-12 mt-10">
+                            <button type="button" class="btn btn-black w-100" data-bs-dismiss="modal">Add Card</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

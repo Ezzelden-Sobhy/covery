@@ -1,0 +1,90 @@
+﻿@using Application.ViewModels.AccountViewModels
+@model RegisterViewModel
+
+@{
+    ViewData["Title"] = "حساب جديد";
+    ViewData["MenuFooter"] = "false";
+    var banner = await _configurationService.GetConfigurationWebAsync("ar");
+
+}
+
+<div class="account__page py-lg-0 py-50" style="background-image: url('@banner.SignUpBanner?w=1920&h=1080&mode=crop&scale=both&quality=70')">
+    <div class="container-fluid px-lg-60 px-md-50 px-30">
+        <div class="row justify-content-md-center">
+            <div class="col-lg-4 offset-lg-8 col-md-8 bg-white min-vh-100 d-flex py-50 flex-column align-items-center justify-content-center">
+                <img src="~/images/covery.svg" width="282" class="d-block mx-auto" alt="Logo" />
+
+                <form asp-action="Register" asp-controller="Account" method="post" class="mt-30 w-100 px-lg-50 px-md-40 px-30">
+                    @Html.AntiForgeryToken()
+
+                    <div class="mb-20 position-relative">
+                        <label asp-for="FullName" class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/user.svg" alt="user" width="24" />
+                            <span>@Html.DisplayNameFor(m => m.FullName)</span>
+                        </label>
+                        <input asp-for="FullName" class="form-control" placeholder="اكتب اسمك الكامل" />
+                        <small class="text-danger"> <span asp-validation-for="FullName"></span> </small>
+                    </div>
+
+                    <div class="mb-20 position-relative">
+                        <label asp-for="Email" class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/email.svg" alt="email" width="24" />
+                            <span>@Html.DisplayNameFor(m => m.Email)</span>
+                        </label>
+                        <input asp-for="Email" class="form-control" placeholder="اكتب بريدك الإلكتروني" />
+                        <small class="text-danger"> <span asp-validation-for="Email"></span> </small>
+                    </div>
+
+                    <div class="mb-20 position-relative">
+                        <label asp-for="MobileNumber" class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/user.svg" alt="email" width="24" />
+                            <span>@Html.DisplayNameFor(m => m.Email)</span>
+                        </label>
+                        <input asp-for="MobileNumber" class="form-control" placeholder="اكتب رقم الهاتف" />
+                        <small class="text-danger"> <span asp-validation-for="MobileNumber"></span> </small>
+                    </div>
+
+                    <div class="mb-20 position-relative">
+                        <label asp-for="Password" class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/password.svg" alt="password" width="24" />
+                            <span>@Html.DisplayNameFor(m => m.Password)</span>
+                        </label>
+                        <input asp-for="Password" type="password" class="form-control" placeholder="اكتب كلمة المرور" />
+                        <small class="text-danger"> <span asp-validation-for="Password"></span> </small>
+                    </div>
+
+                    <div class="mb-20 position-relative">
+                        <label asp-for="ConfirmPassword" class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/password.svg" alt="password" width="24" />
+                            <span>@Html.DisplayNameFor(m => m.ConfirmPassword)</span>
+                        </label>
+                        <input asp-for="ConfirmPassword" type="password" class="form-control" placeholder="اكتب تأكيد كلمة المرور" />
+                        <small class="text-danger"> <span asp-validation-for="ConfirmPassword"></span> </small>
+                    </div>
+                    @Html.HiddenFor(e => e.EnableVerification)
+
+                    <button type="submit" class="btn btn-black mt-10 w-100">انشاء حساب</button>
+
+                    <div class="text-center mt-10">
+                        هل لديك حساب بالفعل؟ <a asp-action="LogIn" asp-controller="Account" class="text-black">تسجيل الدخول</a>
+                    </div>
+                </form>
+
+                <div class="d-flex align-items-center w-100 px-lg-50 px-md-40 px-30 position-relative account__or mt-30">
+                    <div class="px-30 w-100 bg-white position-relative z-1">سجل باستخدام</div>
+                </div>
+
+                <div class="mt-10 d-flex flex-column gap-10 w-100 px-lg-50 px-md-40 px-30">
+                    <button class="btn btn-outline-grey d-flex align-items-center justify-content-center gap-10 w-100">
+                        <img src="~/images/google.png" width="26" alt="google" />
+                        <span>التسجيل باستخدام جوجل</span>
+                    </button>
+                    <button class="btn btn-outline-grey d-flex align-items-center justify-content-center gap-10 w-100">
+                        <img src="~/images/facebook.svg" width="26" alt="facebook" />
+                        <span>سجل باستخدام الفيسبوك</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

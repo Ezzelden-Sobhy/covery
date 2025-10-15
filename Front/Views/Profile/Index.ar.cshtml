@@ -1,0 +1,137 @@
+﻿@using Application.ViewModels.Users
+@using System.Text.Json
+@model UpdateDashboardVM
+
+@{
+    ViewData["title"] = "حساب";
+    ViewData["MenuFooter"] = "true";
+    var birthday = Model?.UserInfo?.BirthDay != null ? Model.UserInfo.BirthDay.Value.Date : Extantion.AddUtcTime().Date;
+    var user = await _userManager.GetUserAsync(User);
+    var userRoles = await _userManager.GetRolesAsync(user);
+    var rolesString = string.Join(",", userRoles);
+    var nationalities = ViewBag.Nationalities;
+
+}
+
+<div class="profile__page update__profile py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu" />
+            </div>
+            <div class="col-lg-9">
+                <div class="heading">
+                    <h2 class="mb-0">معلومات الملف الشخصي</h2>
+                </div>
+                <div class="mt-20">
+                    <form asp-controller="Profile" asp-action="Index" asp-route-language="ar">
+                        <div class="row">
+
+                            @Html.AntiForgeryToken()
+                            <div class="form-group">
+                                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label class="form-label d-flex align-items-center gap-10 mb-10" asp-for="UserInfo.FullName">
+                                        <img src="~/images/user.svg" alt="user" width="24" />
+                                        <span>الاسم الكامل</span>
+                                    </label>
+                                    <input asp-for="UserInfo.FullName" type="text" placeholder="اكتب اسمك" class="form-control" />
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label class="form-label d-flex align-items-center gap-10 mb-10" asp-for="UserInfo.Mobile">
+                                        <img src="~/images/phone.svg" alt="user" width="24" />
+                                        <span>الهاتف الرقم</span>
+                                    </label>
+                                    <input asp-for="UserInfo.Mobile" type="tel" placeholder="اكتب رقم هاتفك" class="form-control" />
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label class="form-label d-flex align-items-center gap-10 mb-10" asp-for="Email">
+                                        <img src="~/images/email.svg" alt="email" width="24" />
+                                        <span>البريد الإلكتروني</span>
+                                    </label>
+                                    <input asp-for="Email" type="email" placeholder="اكتب بريدك الإلكتروني" class="form-control" />
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label class="form-label d-flex align-items-center gap-10 mb-10" asp-for="UserInfo.BirthDay">
+                                        <img src="~/images/birthday.svg" alt="birthday" width="24" />
+                                        <span>عيد الميلاد</span>
+                                    </label>
+                                    <input asp-for="UserInfo.BirthDay" value="@birthday.ToString("yyyy-MM-dd")" type="date" class="form-control" />
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label class="form-label d-flex align-items-center gap-10 mb-10" asp-for="UserInfo.Gender">
+                                        <img src="~/images/birthday.svg" alt="birthday" width="24" />
+                                        <span>الجنس</span>
+                                    </label>
+                                    <select class="form-select" asp-for="UserInfo.Gender" asp-items="@Html.GetEnumSelectList<Gender>()">
+                                        <option value="" disabled="">اختر الجنس</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="mb-20 position-relative">
+                                    <label asp-for="UserInfo.NationalityId" class="form-label d-flex align-items-center gap-10 mb-10">
+                                        <img src="~/images/nationality.svg" alt="nationality" width="24" />
+                                        <span>الجنسية</span>
+                                    </label>
+                                    <select asp-for="UserInfo.NationalityId" class="form-select" asp-items="@nationalities">
+                                        <option selected disabled>Select Nationality</option>
+
+                                    </select>
+                                    <small><span asp-validation-for="UserInfo.NationalityId" class="form-text text-danger"></span></small>
+                                </div>
+                            </div>
+
+
+                            @Html.HiddenFor(model => model.Id)
+                            <input type="hidden" asp-for="Role" value="@rolesString" />
+                            <input type="hidden" asp-for="CreatedOnUtc" value="@Model?.CreatedOnUtc" />
+                            <input type="hidden" asp-for="UpdatedOnUtc" value="@Extantion.AddUtcTime()" />
+
+                            <div class="col-12 mt-10">
+                                <button type="submit" class="btn btn-black w-100">تحديث الملف الشخصي</button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script>
+    $(document).ready(function ()
+    {
+        var successMessage = @Html.Raw(JsonSerializer.Serialize(TempData["SuccessMessage"]));
+        var language = "ar"; 
+
+        if (successMessage)
+        {
+            Swal.fire({
+                title: language === "ar" ? 'نجاح!' : 'Success!',
+                text: successMessage,
+                icon: 'success',
+                confirmButtonText: language === "ar" ? 'حسناً' : 'OK'
+            });
+        }
+    });
+</script>

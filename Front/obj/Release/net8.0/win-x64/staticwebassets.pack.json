@@ -1,0 +1,2413 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/obj/Release/net8.0/win-x64/scopedcss/projectbundle/Front.bundle.scp.css",
+      "PackagePath": "staticwebassets/Front.c5v8tkhcmh.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-144x144.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-144x144.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-192x192.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-192x192.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-36x36.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-36x36.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-48x48.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-48x48.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-72x72.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-72x72.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/android-icon-96x96.png",
+      "PackagePath": "staticwebassets/favicon/android-icon-96x96.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-114x114.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-114x114.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-120x120.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-120x120.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-144x144.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-144x144.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-152x152.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-152x152.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-180x180.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-180x180.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-57x57.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-57x57.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-60x60.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-60x60.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-72x72.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-72x72.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-76x76.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-76x76.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon-precomposed.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon-precomposed.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/apple-icon.png",
+      "PackagePath": "staticwebassets/favicon/apple-icon.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/browserconfig.xml",
+      "PackagePath": "staticwebassets/favicon/browserconfig.xml"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/favicon-16x16.png",
+      "PackagePath": "staticwebassets/favicon/favicon-16x16.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/favicon-32x32.png",
+      "PackagePath": "staticwebassets/favicon/favicon-32x32.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/favicon-96x96.png",
+      "PackagePath": "staticwebassets/favicon/favicon-96x96.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/favicon.ico",
+      "PackagePath": "staticwebassets/favicon/favicon.ico"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/favicon.png",
+      "PackagePath": "staticwebassets/favicon/favicon.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/manifest.json",
+      "PackagePath": "staticwebassets/favicon/manifest.json"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/ms-icon-144x144.png",
+      "PackagePath": "staticwebassets/favicon/ms-icon-144x144.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/ms-icon-150x150.png",
+      "PackagePath": "staticwebassets/favicon/ms-icon-150x150.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/ms-icon-310x310.png",
+      "PackagePath": "staticwebassets/favicon/ms-icon-310x310.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/favicon/ms-icon-70x70.png",
+      "PackagePath": "staticwebassets/favicon/ms-icon-70x70.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-500.eot",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-500.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-500.svg",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-500.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-500.ttf",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-500.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-500.woff",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-500.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-500.woff2",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-500.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-700.eot",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-700.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-700.svg",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-700.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-700.ttf",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-700.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-700.woff",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-700.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-700.woff2",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-700.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-900.eot",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-900.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-900.svg",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-900.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-900.ttf",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-900.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-900.woff",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-900.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-900.woff2",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-900.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-regular.eot",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-regular.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-regular.svg",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-regular.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-regular.ttf",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-regular.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-regular.woff",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-regular.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/roboto-v32-latin-regular.woff2",
+      "PackagePath": "staticwebassets/fonts/roboto-v32-latin-regular.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-700.eot",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-700.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-700.svg",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-700.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-700.ttf",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-700.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-700.woff",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-700.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-700.woff2",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-700.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-800.eot",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-800.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-800.svg",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-800.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-800.ttf",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-800.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-800.woff",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-800.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-800.woff2",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-800.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-900.eot",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-900.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-900.svg",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-900.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-900.ttf",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-900.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-900.woff",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-900.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-900.woff2",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-900.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-regular.eot",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-regular.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-regular.svg",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-regular.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-regular.ttf",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-regular.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-regular.woff",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-regular.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/fonts/zain-v2-arabic_latin-regular.woff2",
+      "PackagePath": "staticwebassets/fonts/zain-v2-arabic_latin-regular.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/apple-pay.png",
+      "PackagePath": "staticwebassets/images/apple-pay.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/area.svg",
+      "PackagePath": "staticwebassets/images/area.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/arrow-down.svg",
+      "PackagePath": "staticwebassets/images/arrow-down.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/arrow-right.svg",
+      "PackagePath": "staticwebassets/images/arrow-right.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/bags-lg.jpg",
+      "PackagePath": "staticwebassets/images/bags-lg.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/bags-sm.jpg",
+      "PackagePath": "staticwebassets/images/bags-sm.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/banner-sm.jpg",
+      "PackagePath": "staticwebassets/images/banner-sm.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/banner.jpg",
+      "PackagePath": "staticwebassets/images/banner.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/bg-plus.svg",
+      "PackagePath": "staticwebassets/images/bg-plus.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/birthday.svg",
+      "PackagePath": "staticwebassets/images/birthday.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/btn-menu.svg",
+      "PackagePath": "staticwebassets/images/btn-menu.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/building.svg",
+      "PackagePath": "staticwebassets/images/building.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/cart-menu.svg",
+      "PackagePath": "staticwebassets/images/cart-menu.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/cart.svg",
+      "PackagePath": "staticwebassets/images/cart.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/check-bg.svg",
+      "PackagePath": "staticwebassets/images/check-bg.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/check.svg",
+      "PackagePath": "staticwebassets/images/check.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/close-menu.svg",
+      "PackagePath": "staticwebassets/images/close-menu.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/close.svg",
+      "PackagePath": "staticwebassets/images/close.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/covery-circle.svg",
+      "PackagePath": "staticwebassets/images/covery-circle.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/covery.svg",
+      "PackagePath": "staticwebassets/images/covery.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/delivered.svg",
+      "PackagePath": "staticwebassets/images/delivered.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/edit.svg",
+      "PackagePath": "staticwebassets/images/edit.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/email-solid.svg",
+      "PackagePath": "staticwebassets/images/email-solid.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/email.svg",
+      "PackagePath": "staticwebassets/images/email.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/facebook.png",
+      "PackagePath": "staticwebassets/images/facebook.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/facebook.svg",
+      "PackagePath": "staticwebassets/images/facebook.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/failed.svg",
+      "PackagePath": "staticwebassets/images/failed.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/filter.svg",
+      "PackagePath": "staticwebassets/images/filter.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/flat.svg",
+      "PackagePath": "staticwebassets/images/flat.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/free.svg",
+      "PackagePath": "staticwebassets/images/free.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/gender.svg",
+      "PackagePath": "staticwebassets/images/gender.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/globe.svg",
+      "PackagePath": "staticwebassets/images/globe.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/google.png",
+      "PackagePath": "staticwebassets/images/google.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/location.svg",
+      "PackagePath": "staticwebassets/images/location.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/login.jpg",
+      "PackagePath": "staticwebassets/images/login.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/mastercard.png",
+      "PackagePath": "staticwebassets/images/mastercard.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/message.svg",
+      "PackagePath": "staticwebassets/images/message.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/mini.jpg",
+      "PackagePath": "staticwebassets/images/mini.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/nationality.svg",
+      "PackagePath": "staticwebassets/images/nationality.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/new-order.svg",
+      "PackagePath": "staticwebassets/images/new-order.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/notifications.svg",
+      "PackagePath": "staticwebassets/images/notifications.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/order-confirmed.svg",
+      "PackagePath": "staticwebassets/images/order-confirmed.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/order-placed.svg",
+      "PackagePath": "staticwebassets/images/order-placed.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/orders.svg",
+      "PackagePath": "staticwebassets/images/orders.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/out-for-delivery.svg",
+      "PackagePath": "staticwebassets/images/out-for-delivery.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/password.svg",
+      "PackagePath": "staticwebassets/images/password.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/payment-methods.png",
+      "PackagePath": "staticwebassets/images/payment-methods.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/payment.svg",
+      "PackagePath": "staticwebassets/images/payment.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/pending.svg",
+      "PackagePath": "staticwebassets/images/pending.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/phone.svg",
+      "PackagePath": "staticwebassets/images/phone.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/pin.svg",
+      "PackagePath": "staticwebassets/images/pin.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/placeholder-profile.jpg",
+      "PackagePath": "staticwebassets/images/placeholder-profile.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/product.jpg",
+      "PackagePath": "staticwebassets/images/product.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/profile.png",
+      "PackagePath": "staticwebassets/images/profile.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/profile.svg",
+      "PackagePath": "staticwebassets/images/profile.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/safe.svg",
+      "PackagePath": "staticwebassets/images/safe.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/search.svg",
+      "PackagePath": "staticwebassets/images/search.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/settings.svg",
+      "PackagePath": "staticwebassets/images/settings.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/shipping.svg",
+      "PackagePath": "staticwebassets/images/shipping.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/signup.jpg",
+      "PackagePath": "staticwebassets/images/signup.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/star-circle.svg",
+      "PackagePath": "staticwebassets/images/star-circle.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/star.svg",
+      "PackagePath": "staticwebassets/images/star.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/stroke-heart.svg",
+      "PackagePath": "staticwebassets/images/stroke-heart.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/subject.svg",
+      "PackagePath": "staticwebassets/images/subject.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/success.svg",
+      "PackagePath": "staticwebassets/images/success.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/time.svg",
+      "PackagePath": "staticwebassets/images/time.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/trash-red.svg",
+      "PackagePath": "staticwebassets/images/trash-red.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/trash.svg",
+      "PackagePath": "staticwebassets/images/trash.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/travel-lg.jpg",
+      "PackagePath": "staticwebassets/images/travel-lg.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/travel-sm.jpg",
+      "PackagePath": "staticwebassets/images/travel-sm.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/user.svg",
+      "PackagePath": "staticwebassets/images/user.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/images/visa.png",
+      "PackagePath": "staticwebassets/images/visa.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0041/38a65a55fb8aadedd2ec5648a0c0cc78fe5698dfd19775d392fadafeaeb1e041.jpg",
+      "PackagePath": "staticwebassets/is_cache/0041/38a65a55fb8aadedd2ec5648a0c0cc78fe5698dfd19775d392fadafeaeb1e041.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0063/762c9e4dc1a27fc191c85b53b84ae4da9022463c2d0be605dfff8609cf31c063.jpg",
+      "PackagePath": "staticwebassets/is_cache/0063/762c9e4dc1a27fc191c85b53b84ae4da9022463c2d0be605dfff8609cf31c063.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/02c0/6b0c476b2cc4b72a4cd7da1121eb56203c9ff5787ef4c5724a4b7c4dc9da62c0.jpg",
+      "PackagePath": "staticwebassets/is_cache/02c0/6b0c476b2cc4b72a4cd7da1121eb56203c9ff5787ef4c5724a4b7c4dc9da62c0.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/037c/e965dfee9a77a65564bf72778a8eef79b57ae5c28902982ddb1a7db91cfb237c.jpg",
+      "PackagePath": "staticwebassets/is_cache/037c/e965dfee9a77a65564bf72778a8eef79b57ae5c28902982ddb1a7db91cfb237c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0423/ad3757e0422bda3469408e4e5c3858eb33517f5595e1f19135a70c127811c423.jpg",
+      "PackagePath": "staticwebassets/is_cache/0423/ad3757e0422bda3469408e4e5c3858eb33517f5595e1f19135a70c127811c423.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0574/7d580c16726988c9e7c99a35af817aa0c487698086154f4bfd7921bb1ee92574.jpg",
+      "PackagePath": "staticwebassets/is_cache/0574/7d580c16726988c9e7c99a35af817aa0c487698086154f4bfd7921bb1ee92574.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/05c5/d4a731c1ca93b2c03d37eb327702b37530c6e0f98d6ef8d4fbd7f46f5c5485c5.jpg",
+      "PackagePath": "staticwebassets/is_cache/05c5/d4a731c1ca93b2c03d37eb327702b37530c6e0f98d6ef8d4fbd7f46f5c5485c5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/05ce/e3315ff716de79440530ec32bc9c2c6fce2f03228ec9784448697c78af6145ce.jpg",
+      "PackagePath": "staticwebassets/is_cache/05ce/e3315ff716de79440530ec32bc9c2c6fce2f03228ec9784448697c78af6145ce.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/05eb/6a4a8164e7f2471a1e6f0325d96cc355f6b34090c41b85f59cd83896a1bc85eb.jpg",
+      "PackagePath": "staticwebassets/is_cache/05eb/6a4a8164e7f2471a1e6f0325d96cc355f6b34090c41b85f59cd83896a1bc85eb.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/062a/b11b1cea175e53da7e48d6d7f9385f8376e7337f9e6a1c1db0e9a81c71a9062a.jpg",
+      "PackagePath": "staticwebassets/is_cache/062a/b11b1cea175e53da7e48d6d7f9385f8376e7337f9e6a1c1db0e9a81c71a9062a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/082d/e40bd262e99aaee26592b50979c94d5e72733ada4f9f2a5a2a9745e7e37e682d.jpg",
+      "PackagePath": "staticwebassets/is_cache/082d/e40bd262e99aaee26592b50979c94d5e72733ada4f9f2a5a2a9745e7e37e682d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/09e2/9204c02da914865ae8a8aba2af0cc10fcf9ea61f8589a60327d7c4bfcf9309e2.jpg",
+      "PackagePath": "staticwebassets/is_cache/09e2/9204c02da914865ae8a8aba2af0cc10fcf9ea61f8589a60327d7c4bfcf9309e2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0a03/d7c5b83e82a44fe976a8db730ec7b35e4baaef486832911094c8d4b948bf6a03.jpg",
+      "PackagePath": "staticwebassets/is_cache/0a03/d7c5b83e82a44fe976a8db730ec7b35e4baaef486832911094c8d4b948bf6a03.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0a07/b9f8d19d3a717af9d2269f8dd2bcd224e8aef351505e5ecf7384bd58fce10a07.jpg",
+      "PackagePath": "staticwebassets/is_cache/0a07/b9f8d19d3a717af9d2269f8dd2bcd224e8aef351505e5ecf7384bd58fce10a07.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0a7d/0411daa8d528f27cdcf43ed65c6a00c4e9bc527a89e1a6970bea2f189733aa7d.png",
+      "PackagePath": "staticwebassets/is_cache/0a7d/0411daa8d528f27cdcf43ed65c6a00c4e9bc527a89e1a6970bea2f189733aa7d.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0aba/96558bfbfd0bdf28fa9303c08492479513d1489db00ead6191e7d4178656caba.jpg",
+      "PackagePath": "staticwebassets/is_cache/0aba/96558bfbfd0bdf28fa9303c08492479513d1489db00ead6191e7d4178656caba.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0be6/8b443bca187408eca6c5a766995e564a1aca8315b344eb014a4cfa48218c8be6.jpg",
+      "PackagePath": "staticwebassets/is_cache/0be6/8b443bca187408eca6c5a766995e564a1aca8315b344eb014a4cfa48218c8be6.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0c4c/f7b841c8ec0a191d9e18d9e60d3ee5a615ac291ed297d9ba70216597800bac4c.jpg",
+      "PackagePath": "staticwebassets/is_cache/0c4c/f7b841c8ec0a191d9e18d9e60d3ee5a615ac291ed297d9ba70216597800bac4c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0e84/1c283dfa056588319f4032af068529cf28f1a558cea566dba3b8a9152d160e84.jpg",
+      "PackagePath": "staticwebassets/is_cache/0e84/1c283dfa056588319f4032af068529cf28f1a558cea566dba3b8a9152d160e84.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0eb6/320c7687d7c80460da0dc69b580af86076b83de65e2ca54af80fd3799a574eb6.jpg",
+      "PackagePath": "staticwebassets/is_cache/0eb6/320c7687d7c80460da0dc69b580af86076b83de65e2ca54af80fd3799a574eb6.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0f21/ed01ab9051a725d051dc251cda8ca346879c84223c04c9056c57de188ee2cf21.jpg",
+      "PackagePath": "staticwebassets/is_cache/0f21/ed01ab9051a725d051dc251cda8ca346879c84223c04c9056c57de188ee2cf21.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0f69/cf99819bf70e70833705ec49e5922b64685ae36149815dfd20a14df46c3c2f69.jpg",
+      "PackagePath": "staticwebassets/is_cache/0f69/cf99819bf70e70833705ec49e5922b64685ae36149815dfd20a14df46c3c2f69.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/0f7f/9d2fed0d728a63b6e38056cec3ec47cf78f4d047fd5c4ed04027305bcfdb8f7f.jpg",
+      "PackagePath": "staticwebassets/is_cache/0f7f/9d2fed0d728a63b6e38056cec3ec47cf78f4d047fd5c4ed04027305bcfdb8f7f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1051/38077c5ca5b7ec85fcb945e2e47b687873d4e8eee0b1a7bc537d8314b73ef051.jpg",
+      "PackagePath": "staticwebassets/is_cache/1051/38077c5ca5b7ec85fcb945e2e47b687873d4e8eee0b1a7bc537d8314b73ef051.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/10bf/9edf1a106729183a1fb609a7a713a00497165254214fc7a703a3d70c80dfb0bf.jpg",
+      "PackagePath": "staticwebassets/is_cache/10bf/9edf1a106729183a1fb609a7a713a00497165254214fc7a703a3d70c80dfb0bf.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/07/e9bb54e47166b61a9b5c224fad6c12f34fbf842bbf1939542e63db7874c62007.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/07/e9bb54e47166b61a9b5c224fad6c12f34fbf842bbf1939542e63db7874c62007.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/0d/f096542485762c15853417b008b9c0b854adf65b79512933a947249f3fe7880d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/0d/f096542485762c15853417b008b9c0b854adf65b79512933a947249f3fe7880d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/27/1ef03cf0bb3f880dabc745875903e4f94cc8ba14d773bae364104589cad5d027.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/27/1ef03cf0bb3f880dabc745875903e4f94cc8ba14d773bae364104589cad5d027.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/2f/c366838acd94c5f627602b88b29b79fcfca66f1e40d56534cde57b48152e702f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/2f/c366838acd94c5f627602b88b29b79fcfca66f1e40d56534cde57b48152e702f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/30/ef34505c77b9dfb7cb6a2c7f948dc45e5a3f2d51dcdf50f29833999fa18a7830.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/30/ef34505c77b9dfb7cb6a2c7f948dc45e5a3f2d51dcdf50f29833999fa18a7830.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/3a/37ff3b6af8c3fa3aecda6a3874b6561138b3fbc69bc22575a1246815b81da03a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/3a/37ff3b6af8c3fa3aecda6a3874b6561138b3fbc69bc22575a1246815b81da03a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/48/1cfc3f924ff262baa002186c7669f2082bb8b88708e5dd080932ccc599b7a048.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/48/1cfc3f924ff262baa002186c7669f2082bb8b88708e5dd080932ccc599b7a048.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/4b/d9f59b17bc2dfdf17bc183623209ac8357d1112fd51cf0412cc97c824ec7a84b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/4b/d9f59b17bc2dfdf17bc183623209ac8357d1112fd51cf0412cc97c824ec7a84b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/4e/a809f15d6f7e72e0ca640824fe4f794a04c287000a53640672364ecd46a1f04e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/4e/a809f15d6f7e72e0ca640824fe4f794a04c287000a53640672364ecd46a1f04e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/54/e6754cab95613d33363b99d9ab39f360a85b3a04889c83dc160aff1ec0501054.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/54/e6754cab95613d33363b99d9ab39f360a85b3a04889c83dc160aff1ec0501054.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/58/c178922f48da32738f046e436a603f7b98f0538af8a94d8e07bef0190ce28058.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/58/c178922f48da32738f046e436a603f7b98f0538af8a94d8e07bef0190ce28058.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/58/dfa9496305162c58bb87cfc20e8fb9ac3b6969ef212a5c129faf0d52e5991058.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/58/dfa9496305162c58bb87cfc20e8fb9ac3b6969ef212a5c129faf0d52e5991058.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/78/f9e4853a388087c19541ffaba5c0be76385a945fce709580dcb73696aaf2b078.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/78/f9e4853a388087c19541ffaba5c0be76385a945fce709580dcb73696aaf2b078.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/7a/3e9a3eb7520cceebb0e4b80e017a85b72b49d7013fcf847e27ccd051e730b07a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/7a/3e9a3eb7520cceebb0e4b80e017a85b72b49d7013fcf847e27ccd051e730b07a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/81/8da8cd4240d58c8adb684d66cc0da69b8b4e0496b7a811d44459c9c34f7b3881.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/81/8da8cd4240d58c8adb684d66cc0da69b8b4e0496b7a811d44459c9c34f7b3881.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/8a/b716658eff8f9408de7a77eafe17c1151cba3ed68f59016815e5b0429368688a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/8a/b716658eff8f9408de7a77eafe17c1151cba3ed68f59016815e5b0429368688a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/98/aabe8a9c8dfd46bd81f218762eb5231728a2c22fd4b39d19e5ceb71e7493e898.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/98/aabe8a9c8dfd46bd81f218762eb5231728a2c22fd4b39d19e5ceb71e7493e898.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/99/ecc0627c0f8d0de9cd77c0350a6f037b25dbfab73b8f4d8c3f1be04c0428e099.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/99/ecc0627c0f8d0de9cd77c0350a6f037b25dbfab73b8f4d8c3f1be04c0428e099.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/9c/cf640cd512fc841e5ef5bba9723a1c3739915a8ea45b66507ad822c4e9c5b09c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/9c/cf640cd512fc841e5ef5bba9723a1c3739915a8ea45b66507ad822c4e9c5b09c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/a1/864fe2a6a067b8cf4c360a3a59af3d8e46e6c7883dae2847f411ee8b08aaa0a1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/a1/864fe2a6a067b8cf4c360a3a59af3d8e46e6c7883dae2847f411ee8b08aaa0a1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/cb/e6e22359ec598909445d92069d687b9f3dd784aeb79adc6b11e655295b7670cb.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/cb/e6e22359ec598909445d92069d687b9f3dd784aeb79adc6b11e655295b7670cb.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/d3/2fae691db7b5fd6f5616f32a4be1515ca517a347360ffb1f9d5ccd15e5e6a0d3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/d3/2fae691db7b5fd6f5616f32a4be1515ca517a347360ffb1f9d5ccd15e5e6a0d3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/dd/5f132379b3c5304cb0e1dd4da7a44246f3a22a3440b00ac8751179a52a2890dd.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/dd/5f132379b3c5304cb0e1dd4da7a44246f3a22a3440b00ac8751179a52a2890dd.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/ea/e849d394a27179766d64583213aff7be606f8fd9dd08810f81ff0fc87a9d60ea.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/ea/e849d394a27179766d64583213aff7be606f8fd9dd08810f81ff0fc87a9d60ea.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/f5/ef49ba4f4958ef2e371c0a639505d2970296793f378dac1e4870c294571a60f5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/f5/ef49ba4f4958ef2e371c0a639505d2970296793f378dac1e4870c294571a60f5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/f6/9b80d6917bda2f6add3be5577ef354737c9136da0ad15da7429909fc3242b8f6.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/f6/9b80d6917bda2f6add3be5577ef354737c9136da0ad15da7429909fc3242b8f6.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/00/f9/7a0c31a6e2c510289b8cededcd084821f9ee09714a027d209fde7d0ed93778f9.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/00/f9/7a0c31a6e2c510289b8cededcd084821f9ee09714a027d209fde7d0ed93778f9.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/11/175a00f807d5399a567fc4ae655cd207c41b5fc4439d075158d402c0591ff911.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/11/175a00f807d5399a567fc4ae655cd207c41b5fc4439d075158d402c0591ff911.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/23/2f2f5bcce0a98a8e646572919fc9204bb6729c7efcb6872e966e12d4d7cac123.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/23/2f2f5bcce0a98a8e646572919fc9204bb6729c7efcb6872e966e12d4d7cac123.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/2a/3d470c234caa5313458df1c7e06ec4fd53f9996e76c01fcc362b5569392de12a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/2a/3d470c234caa5313458df1c7e06ec4fd53f9996e76c01fcc362b5569392de12a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/35/84f674b3fdd8b036b7f4307e1a02734242c70decb3fdb112b9d52db49949d135.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/35/84f674b3fdd8b036b7f4307e1a02734242c70decb3fdb112b9d52db49949d135.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/51/6abcf35d1240d58b7172b24457e9dff8de91fdfa1e56de45569521efe85cc951.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/51/6abcf35d1240d58b7172b24457e9dff8de91fdfa1e56de45569521efe85cc951.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/61/30d7a5a948065bec21c6128fcdeffbc8f23fb25ed000333227093c091316d961.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/61/30d7a5a948065bec21c6128fcdeffbc8f23fb25ed000333227093c091316d961.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/64/1b085c903349943966b5784e63ffa9a96c506a44a82cab3ca62c4b77362f7964.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/64/1b085c903349943966b5784e63ffa9a96c506a44a82cab3ca62c4b77362f7964.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/66/c8bb9e199d41c5f787dc28a2e1f6504f1e2718257421c961cbde6adf1556a966.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/66/c8bb9e199d41c5f787dc28a2e1f6504f1e2718257421c961cbde6adf1556a966.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/78/fc2db1ace0eea5c814eebfd743eff3e42c7bfa60af0ed3229a86287a4039e978.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/78/fc2db1ace0eea5c814eebfd743eff3e42c7bfa60af0ed3229a86287a4039e978.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/8b/57d202b7db83d262bb40a10299df6981f44b46d2541d0ce6414fd2b9066ed98b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/8b/57d202b7db83d262bb40a10299df6981f44b46d2541d0ce6414fd2b9066ed98b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/8e/dff9ea374339cad69d6cd46c07239ed061c84bd4843192d0938a3bb2f45b398e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/8e/dff9ea374339cad69d6cd46c07239ed061c84bd4843192d0938a3bb2f45b398e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/95/85c1e03940405a255f20f1cf8d87c2bd201f4d0b868b382ee67f14f93da98995.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/95/85c1e03940405a255f20f1cf8d87c2bd201f4d0b868b382ee67f14f93da98995.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/97/7aa30c71298dd88acab7afbad3321b056dc2a1a3a3032d85cd30900048828997.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/97/7aa30c71298dd88acab7afbad3321b056dc2a1a3a3032d85cd30900048828997.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/9d/39fd58bb7496c5d27275de1b1d0646cee7ec003c487a39975a85bdcb3f3ba19d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/9d/39fd58bb7496c5d27275de1b1d0646cee7ec003c487a39975a85bdcb3f3ba19d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/a1/d7777f5fb248c66adeb1b10713dd5628794d4e124cdaf5d9cb2aacba0e48f1a1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/a1/d7777f5fb248c66adeb1b10713dd5628794d4e124cdaf5d9cb2aacba0e48f1a1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/a5/544225dd46b96c7e34987ca4630cf678ab8b9bec6219763289dca7e1c0b9a9a5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/a5/544225dd46b96c7e34987ca4630cf678ab8b9bec6219763289dca7e1c0b9a9a5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/ac/3a1b579cee9d75f657199c9cd2037c4c16ddabf2849169dbb99fdfa8cb05d9ac.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/ac/3a1b579cee9d75f657199c9cd2037c4c16ddabf2849169dbb99fdfa8cb05d9ac.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/ad/beba593a9b7df0a8b1bf0e1d2f75568364e535ad368c1560db21165a8e3f11ad.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/ad/beba593a9b7df0a8b1bf0e1d2f75568364e535ad368c1560db21165a8e3f11ad.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/b3/5295b46d9a4b2028f62faf2c77fb7b2f5102de25a9d931177daa0b086fb2f1b3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/b3/5295b46d9a4b2028f62faf2c77fb7b2f5102de25a9d931177daa0b086fb2f1b3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/b5/cc28e18e451be7a6c6cd2152c4f18bbe349c4ab98a9a5755858fe9d310bfd1b5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/b5/cc28e18e451be7a6c6cd2152c4f18bbe349c4ab98a9a5755858fe9d310bfd1b5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/bf/a7dee58194ec2e5eb6a479c987cf28b8a0b44736130f718b46a2386dda85e1bf.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/bf/a7dee58194ec2e5eb6a479c987cf28b8a0b44736130f718b46a2386dda85e1bf.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/ce/b6d82338e165bb37bb16542a768bd97dc5350d9ad766edb7207cb6a6575919ce.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/ce/b6d82338e165bb37bb16542a768bd97dc5350d9ad766edb7207cb6a6575919ce.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/d1/80d676765102dd60a77b28cbc4f8cbafc09f438a98ab7fc12a6f81c9de9759d1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/d1/80d676765102dd60a77b28cbc4f8cbafc09f438a98ab7fc12a6f81c9de9759d1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/d2/24d6fd20e1c2e111da58973889eba56085b5897fe39f94f2097d4688d029d1d2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/d2/24d6fd20e1c2e111da58973889eba56085b5897fe39f94f2097d4688d029d1d2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/d6/a5ae3e9af334923057df1c55184facbb5737847742902e459de2478935c9f1d6.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/d6/a5ae3e9af334923057df1c55184facbb5737847742902e459de2478935c9f1d6.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/e4/bc0dc6546d82ec41a44f554ebc7f68497a0a161cc457cc83c5d8c75184eb41e4.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/e4/bc0dc6546d82ec41a44f554ebc7f68497a0a161cc457cc83c5d8c75184eb41e4.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/01/fa/fe2d01660eb4394378be41add736d644c2c514bde51e278e165f7e18efff89fa.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/01/fa/fe2d01660eb4394378be41add736d644c2c514bde51e278e165f7e18efff89fa.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/00/eeec9397a6cbcb15e5242f16cbda28ce3caace3d69be14cbf324de25aaf74a00.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/00/eeec9397a6cbcb15e5242f16cbda28ce3caace3d69be14cbf324de25aaf74a00.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/1e/b3cc086f4aa3331271293fa01e09484e1c51c932bdaf5eb01080f843bc02721e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/1e/b3cc086f4aa3331271293fa01e09484e1c51c932bdaf5eb01080f843bc02721e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/23/d02754a7a3655acbb9cf1d07654d8c4955ce085fd121a3dfa28ac1a5b93eda23.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/23/d02754a7a3655acbb9cf1d07654d8c4955ce085fd121a3dfa28ac1a5b93eda23.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/2d/f182d80a1154387300179101a6b96e9d89f61325d9510b2f54b9aa760ba1822d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/2d/f182d80a1154387300179101a6b96e9d89f61325d9510b2f54b9aa760ba1822d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/32/7a89d8b8d6c5168e666634082e742120ed69df7ebb20c57fc4e77bdea68da232.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/32/7a89d8b8d6c5168e666634082e742120ed69df7ebb20c57fc4e77bdea68da232.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/37/101c4fe707d5fd6d7e907e08f0f1e6f4445672c8fcd57758789811801911ea37.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/37/101c4fe707d5fd6d7e907e08f0f1e6f4445672c8fcd57758789811801911ea37.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/37/f929f1d6b68c3e95601a0e86013ddb8db29492ba983d77e59ce7ca397946ba37.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/37/f929f1d6b68c3e95601a0e86013ddb8db29492ba983d77e59ce7ca397946ba37.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/39/126847dd83896512f3e7e992e366b94953550ed19ac52820f1e49faff31df239.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/39/126847dd83896512f3e7e992e366b94953550ed19ac52820f1e49faff31df239.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/3a/fcb93080d13a1b3ff587432812543b42896519c9b6563bced022b737eb4b223a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/3a/fcb93080d13a1b3ff587432812543b42896519c9b6563bced022b737eb4b223a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/3d/b66135c89ba4f84633955dcb89abc9f558a6f45e976c3d297170ecc8b3ca723d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/3d/b66135c89ba4f84633955dcb89abc9f558a6f45e976c3d297170ecc8b3ca723d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/66/a6dcd01f15bd5d45f24942740c667a9f545315078dece459532976a260a15a66.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/66/a6dcd01f15bd5d45f24942740c667a9f545315078dece459532976a260a15a66.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/6f/1de83bc5a56468ff9a2a1448fe955222d26cc280b7d9f97d75091e731cfaaa6f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/6f/1de83bc5a56468ff9a2a1448fe955222d26cc280b7d9f97d75091e731cfaaa6f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/79/a8b5cac6d6f9f3ea7b08223952a83038e81902c098a32f014774ad1d80a49279.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/79/a8b5cac6d6f9f3ea7b08223952a83038e81902c098a32f014774ad1d80a49279.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/8a/110c21333f6a454a0e04bf440497fa918a83344bb00ec675eb07211095eb628a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/8a/110c21333f6a454a0e04bf440497fa918a83344bb00ec675eb07211095eb628a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/8a/f85e0b86e917bb888a8780edcefa9815616a34ce0d2219873cd65e937a4ec28a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/8a/f85e0b86e917bb888a8780edcefa9815616a34ce0d2219873cd65e937a4ec28a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/95/7f7727a79e3d2bef02b2b97ec8c12d55da45fdb7066fb4b53b35532ec62e8a95.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/95/7f7727a79e3d2bef02b2b97ec8c12d55da45fdb7066fb4b53b35532ec62e8a95.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/98/a99537b60c626acfe9e1753980b870d6fdc8252e51a8c3a822e8bb46ca2b7a98.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/98/a99537b60c626acfe9e1753980b870d6fdc8252e51a8c3a822e8bb46ca2b7a98.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/9b/8b8c766ed40836d9b88ae5bd5f2da1b5f4c56ac6476bbdc73593adb2836a329b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/9b/8b8c766ed40836d9b88ae5bd5f2da1b5f4c56ac6476bbdc73593adb2836a329b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/ac/7b3e0ef7580bf6841d5c888994d9b00d76ae8ce8e114cc5817b1c37d46e73aac.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/ac/7b3e0ef7580bf6841d5c888994d9b00d76ae8ce8e114cc5817b1c37d46e73aac.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/ae/d845bfe0261049894abaf4dfe476a05727fff7f727c88e46e9bc9632488e62ae.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/ae/d845bfe0261049894abaf4dfe476a05727fff7f727c88e46e9bc9632488e62ae.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/bc/a3e0ab95f37d029439736e23eacde1912dd30a1c5381ad2b6b045ff2fdfdcabc.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/bc/a3e0ab95f37d029439736e23eacde1912dd30a1c5381ad2b6b045ff2fdfdcabc.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/c7/888d674383aca67ebff65c34f21fb7ae79ff14d13a4a60a0301381b22a3a8ac7.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/c7/888d674383aca67ebff65c34f21fb7ae79ff14d13a4a60a0301381b22a3a8ac7.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/c8/4e0b79e9754334803ee623e96d63439f15d9bea3139b46c87c584808a70ae2c8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/c8/4e0b79e9754334803ee623e96d63439f15d9bea3139b46c87c584808a70ae2c8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/cd/fb622d1df43b4335eaa3be7330ee0c929dd659f14c76bd74a4e4bf217e0aaacd.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/cd/fb622d1df43b4335eaa3be7330ee0c929dd659f14c76bd74a4e4bf217e0aaacd.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/d9/22a465b70f0b3e1f38fd5ee9cf328a745a83b6658dc85c80b7a9ef8b08fe3ad9.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/d9/22a465b70f0b3e1f38fd5ee9cf328a745a83b6658dc85c80b7a9ef8b08fe3ad9.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/db/0a6bea136accd7fd337c779aab4979ad9a4d701ee88edad8e2a8acbcbcf91adb.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/db/0a6bea136accd7fd337c779aab4979ad9a4d701ee88edad8e2a8acbcbcf91adb.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/e4/03a47ed8d84109fc9b17e9956218f90f79609193a65993d9692c09aaf1e212e4.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/e4/03a47ed8d84109fc9b17e9956218f90f79609193a65993d9692c09aaf1e212e4.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/02/f1/654bcce18d1ad8b09b9b2bd53f85f8b37665c7ab0e785d9316db2bba495442f1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/02/f1/654bcce18d1ad8b09b9b2bd53f85f8b37665c7ab0e785d9316db2bba495442f1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/00/7a69fe6818e4362d0cd8a5260b0682b61290f9894b30724c28953c3420509300.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/00/7a69fe6818e4362d0cd8a5260b0682b61290f9894b30724c28953c3420509300.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/09/0af462a240aa97ef2d74e8d47c919eb197cf2518ed76e59131beeafe57016b09.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/09/0af462a240aa97ef2d74e8d47c919eb197cf2518ed76e59131beeafe57016b09.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/0b/c17786ad86bbbcaf9f8b66a68663cf8a8b1b165e6310e374ffeefecfd5d09b0b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/0b/c17786ad86bbbcaf9f8b66a68663cf8a8b1b165e6310e374ffeefecfd5d09b0b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/11/d98992539db7de006128787e2af436278c50836cecb046859a5fceb3785ff311.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/11/d98992539db7de006128787e2af436278c50836cecb046859a5fceb3785ff311.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/17/3e22949ccaf972d70a609fb43301081b2fead4f44f5e8fc37dbbfefb29bb2b17.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/17/3e22949ccaf972d70a609fb43301081b2fead4f44f5e8fc37dbbfefb29bb2b17.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/1e/6dce41d121a59302e2c90ccb8717c0a09dd36ac2c03caadb856ea752aedff31e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/1e/6dce41d121a59302e2c90ccb8717c0a09dd36ac2c03caadb856ea752aedff31e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/1f/9560e4c3887db67dc56437c4caf9f7dcfd9e7b2a0fa547d54461ec2b00a25b1f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/1f/9560e4c3887db67dc56437c4caf9f7dcfd9e7b2a0fa547d54461ec2b00a25b1f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/47/6cb319175271fe27acd294f50f164a3883fc9295090f53c00bc3883dc8dd9347.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/47/6cb319175271fe27acd294f50f164a3883fc9295090f53c00bc3883dc8dd9347.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/55/33c19d9af75dd5f54ce2c7cad86fbe5f69c0352a152c4f43ba6aa72ecf16bb55.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/55/33c19d9af75dd5f54ce2c7cad86fbe5f69c0352a152c4f43ba6aa72ecf16bb55.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/65/de617e2ce297602b0ad09777b0d296846c5ad3964c7731b127e7299907b32365.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/65/de617e2ce297602b0ad09777b0d296846c5ad3964c7731b127e7299907b32365.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/67/cb6967020246e19902240bf7d0575eea92549c242512bd9916460093bf253367.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/67/cb6967020246e19902240bf7d0575eea92549c242512bd9916460093bf253367.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/78/6f2066fc8f5d54036c665e45c6780954eb1894c0c8e75c62cfacae2d10fc9b78.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/78/6f2066fc8f5d54036c665e45c6780954eb1894c0c8e75c62cfacae2d10fc9b78.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/84/8febe76ccb3742a867485d59d840cf8be4d38c9ab66078c202835c1e4b521b84.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/84/8febe76ccb3742a867485d59d840cf8be4d38c9ab66078c202835c1e4b521b84.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/91/1b7347ae4ed7a8513159b628e668ca6f76bbbb06cc8675af58d6eb0a80818b91.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/91/1b7347ae4ed7a8513159b628e668ca6f76bbbb06cc8675af58d6eb0a80818b91.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/9a/5ad085d3d829c5e14a32b7cc01631421043125f6bff5aa133baa5ab9297a039a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/9a/5ad085d3d829c5e14a32b7cc01631421043125f6bff5aa133baa5ab9297a039a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/ac/e235ca5d66a5c4f50f7093466da36dd923f8422e2a7a0c6f7cdef46c37318bac.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/ac/e235ca5d66a5c4f50f7093466da36dd923f8422e2a7a0c6f7cdef46c37318bac.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/c2/976eed50a22c23ae90c553fbc954f6178ee9df246780c662f33052c9d881ebc2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/c2/976eed50a22c23ae90c553fbc954f6178ee9df246780c662f33052c9d881ebc2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/c7/f048ad8f2fbcd6d42e2282624df3ebc06a0a1161cad11c7586f728100f79f3c7.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/c7/f048ad8f2fbcd6d42e2282624df3ebc06a0a1161cad11c7586f728100f79f3c7.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/e8/80818500ab376add6cb4ef2fc28469f0d848b247340a45dfbb25125ffd167be8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/e8/80818500ab376add6cb4ef2fc28469f0d848b247340a45dfbb25125ffd167be8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/ee/61404c9ed635cbca304f13485346719f58dd15948b298b330461e9f54d4f0bee.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/ee/61404c9ed635cbca304f13485346719f58dd15948b298b330461e9f54d4f0bee.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/03/f7/810e17aa0e90d2142ba10a5e63bea9ea7227f21144ce81f54b7804c77fd8a3f7.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/03/f7/810e17aa0e90d2142ba10a5e63bea9ea7227f21144ce81f54b7804c77fd8a3f7.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/09/9ba8eb32f493adc5c77dbd8a96a7a45b4138c5fff38abb80a551df4d8cc2c409.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/09/9ba8eb32f493adc5c77dbd8a96a7a45b4138c5fff38abb80a551df4d8cc2c409.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/0b/146a6b2671c956e38c32e0e0c610355e029e06ed6b8e48f3532ccc3231947c0b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/0b/146a6b2671c956e38c32e0e0c610355e029e06ed6b8e48f3532ccc3231947c0b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/0d/c21044990ffb39d59a1b359f1f5068b18b32eb58d0f51d0bc5215e0af9a9ac0d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/0d/c21044990ffb39d59a1b359f1f5068b18b32eb58d0f51d0bc5215e0af9a9ac0d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/12/3fbf34d406db27fd3413ff519eb278324387d995495ad428701bd6c312bba412.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/12/3fbf34d406db27fd3413ff519eb278324387d995495ad428701bd6c312bba412.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/1a/bdcbb22f07b90c191914be120229b428704f4a08c308759d11e0104229e3641a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/1a/bdcbb22f07b90c191914be120229b428704f4a08c308759d11e0104229e3641a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/26/3a132b95d40356db12fce499f7d2daf72053e544fbec7055be9ca2b5d9321426.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/26/3a132b95d40356db12fce499f7d2daf72053e544fbec7055be9ca2b5d9321426.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/2e/08904470f33897bcd6df63e3fa248b8a445ead5a27c88feea2d351fef47e242e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/2e/08904470f33897bcd6df63e3fa248b8a445ead5a27c88feea2d351fef47e242e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/32/486d5e150b98fde4c1bd390fc2a87e36b1c885c4d4fd86bf447b41f6ecd94c32.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/32/486d5e150b98fde4c1bd390fc2a87e36b1c885c4d4fd86bf447b41f6ecd94c32.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/45/a945c3954ca759490a8da5f948376dc5e978a4e974916118474c35ac29e8a445.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/45/a945c3954ca759490a8da5f948376dc5e978a4e974916118474c35ac29e8a445.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/4b/a3c8fecbb87e9f69ed7a7c3627933f1677d01c44a343f372b0a8e581c4eff44b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/4b/a3c8fecbb87e9f69ed7a7c3627933f1677d01c44a343f372b0a8e581c4eff44b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/4c/28d39360ad26aeb7ef8c5460344d2e9d83807020fe913857a3c10d22853df44c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/4c/28d39360ad26aeb7ef8c5460344d2e9d83807020fe913857a3c10d22853df44c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/69/75993ba3d9c9f70750d2bfb83a9e480116fe177d78a53ff3ee68b83239fdcc69.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/69/75993ba3d9c9f70750d2bfb83a9e480116fe177d78a53ff3ee68b83239fdcc69.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/7b/c02d88ca4358fe065d4288eadb38b109fdfb17a5b5962c7f1e76c3a984828c7b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/7b/c02d88ca4358fe065d4288eadb38b109fdfb17a5b5962c7f1e76c3a984828c7b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/98/86ea133d111ec6565830f6fda1abf4545b5716c8f93a9bf323fc2fac31d62498.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/98/86ea133d111ec6565830f6fda1abf4545b5716c8f93a9bf323fc2fac31d62498.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/ac/d93469abdb9c3c4739921809ffb59a454ae0124ff663c9a413b8855b4c4dd4ac.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/ac/d93469abdb9c3c4739921809ffb59a454ae0124ff663c9a413b8855b4c4dd4ac.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/b3/269144dada781ce1f4844017f80ef9247412e5d0bf7725b015b80cdaae06f4b3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/b3/269144dada781ce1f4844017f80ef9247412e5d0bf7725b015b80cdaae06f4b3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/b5/e7b3b8c0ca6c30006d7b6dcc0118254e9f04698e7ddb4074c342ab1d053b1cb5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/b5/e7b3b8c0ca6c30006d7b6dcc0118254e9f04698e7ddb4074c342ab1d053b1cb5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/c8/e432683f56ef15af963b9217b17b410c77fc89126f80bbfe667141ab52ba9cc8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/c8/e432683f56ef15af963b9217b17b410c77fc89126f80bbfe667141ab52ba9cc8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/ca/a2c1216565051a386280f51d69426eba37e963fe909c7351010784d65bbb64ca.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/ca/a2c1216565051a386280f51d69426eba37e963fe909c7351010784d65bbb64ca.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/cc/01f7376735cb1d97b3ea59fce9c0e20a0e251dd358ddfb16189b87b25ef3e4cc.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/cc/01f7376735cb1d97b3ea59fce9c0e20a0e251dd358ddfb16189b87b25ef3e4cc.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/d4/1b383fcfbb19a6dc0f554029984f4fa4ca8f204a6fc29a79a097a06e495a64d4.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/d4/1b383fcfbb19a6dc0f554029984f4fa4ca8f204a6fc29a79a097a06e495a64d4.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/d5/2218573cfc8b4a9d9fcdb2718a504105880b1283b8cfb67c634f8eeb5bb71cd5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/d5/2218573cfc8b4a9d9fcdb2718a504105880b1283b8cfb67c634f8eeb5bb71cd5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/dc/1b3857bfe116279eae4b2a88cc492b466d896beeda42a00e14d8ed3c31711cdc.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/dc/1b3857bfe116279eae4b2a88cc492b466d896beeda42a00e14d8ed3c31711cdc.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/e0/db0abb7be27e199415609ef3eb82ee96df74d63ec5e8992ada2887b3abbccce0.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/e0/db0abb7be27e199415609ef3eb82ee96df74d63ec5e8992ada2887b3abbccce0.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/e3/971d34e060d7f9ec596288282082ac67d664f69e5e59a1292e08e430723a24e3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/e3/971d34e060d7f9ec596288282082ac67d664f69e5e59a1292e08e430723a24e3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/f0/ed6d82a10f67ff607202cde320fe01b520ce678577e3b6a3c947f33964184cf0.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/f0/ed6d82a10f67ff607202cde320fe01b520ce678577e3b6a3c947f33964184cf0.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/04/fb/e5e822ddcc090fda2bf1c0418ca3de28dbf619bbc7c423cb31d1d6067238c4fb.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/04/fb/e5e822ddcc090fda2bf1c0418ca3de28dbf619bbc7c423cb31d1d6067238c4fb.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/05/eda5fdd2b009c8749478bda5fe014a5d1b8f42a6df43543d05ca2c5ab5383d05.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/05/eda5fdd2b009c8749478bda5fe014a5d1b8f42a6df43543d05ca2c5ab5383d05.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/07/9c1ff1f7aaa8645905133cf12465d7d1f6ac08e521e2762b6cdadf4e5f28e507.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/07/9c1ff1f7aaa8645905133cf12465d7d1f6ac08e521e2762b6cdadf4e5f28e507.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/08/0835b3b74f1f53405038dd9e8044a4bfe970eb6a35b1572adf6dba1fdba38d08.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/08/0835b3b74f1f53405038dd9e8044a4bfe970eb6a35b1572adf6dba1fdba38d08.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/0d/67a20e67b1f8e0668a25932955891200c835ce5d37803d05db057ef450eddd0d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/0d/67a20e67b1f8e0668a25932955891200c835ce5d37803d05db057ef450eddd0d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/0f/366fea545e32d30c6ccd72550fa8304b65c85ca869cf8330947dfd703f1e350f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/0f/366fea545e32d30c6ccd72550fa8304b65c85ca869cf8330947dfd703f1e350f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/11/51eccea424119dbd10fc71a390e82240e8e31a1948f30b24a5c4e0c2c98dad11.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/11/51eccea424119dbd10fc71a390e82240e8e31a1948f30b24a5c4e0c2c98dad11.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/1f/1fe4a36e84e6c952befda8fc4a2eac108fc0c43a06b31ce9d602874255d2951f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/1f/1fe4a36e84e6c952befda8fc4a2eac108fc0c43a06b31ce9d602874255d2951f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/2b/31c3dd877f393e1fac734052090dfe8cae7a1fa6bc5cde9643bc3485944ecd2b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/2b/31c3dd877f393e1fac734052090dfe8cae7a1fa6bc5cde9643bc3485944ecd2b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/31/2bcfcf33729f49f5de2657b6feda198e462064499172212de754ca0cfe770531.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/31/2bcfcf33729f49f5de2657b6feda198e462064499172212de754ca0cfe770531.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/3c/2766f8dcc93039c2ad17c0f9e4715123ee9c3e6fcabc20901120967ec1bc853c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/3c/2766f8dcc93039c2ad17c0f9e4715123ee9c3e6fcabc20901120967ec1bc853c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/43/d1a4cba76c7bb2c8d9c863fdabf1b4597147f5ba0ad4d06c6b0896bc686a6543.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/43/d1a4cba76c7bb2c8d9c863fdabf1b4597147f5ba0ad4d06c6b0896bc686a6543.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/46/a565e1968b5959082f3b527219ac5ff36ef412b1f411f3c1fc65f68c406b2546.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/46/a565e1968b5959082f3b527219ac5ff36ef412b1f411f3c1fc65f68c406b2546.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/4b/cabef1933a1f82b7284d705a5bb780cc42ebb2ab9b52e0b0690478446450ed4b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/4b/cabef1933a1f82b7284d705a5bb780cc42ebb2ab9b52e0b0690478446450ed4b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/62/b9b91b363c01c7da7f23ccd14408c2354337c66f19e1101f75d33048af607d62.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/62/b9b91b363c01c7da7f23ccd14408c2354337c66f19e1101f75d33048af607d62.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/6b/ab872569b1686288210bc738b9b31414898287315e83e006f7b075505344656b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/6b/ab872569b1686288210bc738b9b31414898287315e83e006f7b075505344656b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/6e/f4bd797e9b0f9a1136b9a1c31854379804a1d5c507ff0a30cf895490b5e43d6e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/6e/f4bd797e9b0f9a1136b9a1c31854379804a1d5c507ff0a30cf895490b5e43d6e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/73/caa558ba0a3bbc160ac91b734542fc335bcd0bfb33f1da7c4091f4b943fdad73.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/73/caa558ba0a3bbc160ac91b734542fc335bcd0bfb33f1da7c4091f4b943fdad73.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/79/17948e2b5ded4c6c2be56e0c3906f60b0349985fd90b41c491fcbf8b677f4d79.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/79/17948e2b5ded4c6c2be56e0c3906f60b0349985fd90b41c491fcbf8b677f4d79.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/7f/90c6b5e01cf1a3bd1a58a07fb5d867f5643c703ebef270a19845b948b7531d7f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/7f/90c6b5e01cf1a3bd1a58a07fb5d867f5643c703ebef270a19845b948b7531d7f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/8b/0e23b578bff48a9708b32b6c5d359d1dfb93e0cfcaaef60f07541c9fd84d258b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/8b/0e23b578bff48a9708b32b6c5d359d1dfb93e0cfcaaef60f07541c9fd84d258b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/8d/7aeaae3a4d1beb875855964c5e8243ff2b1660f6a09f0da87343db37c1ee5d8d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/8d/7aeaae3a4d1beb875855964c5e8243ff2b1660f6a09f0da87343db37c1ee5d8d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/90/be92bd6557943673bd76a2bcfae495fbe233cdef426925731e54319f9905ad90.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/90/be92bd6557943673bd76a2bcfae495fbe233cdef426925731e54319f9905ad90.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/91/63446e39023bf133f056cba31fbc58d5e01f4d4b599fd5e1431153d38eed5591.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/91/63446e39023bf133f056cba31fbc58d5e01f4d4b599fd5e1431153d38eed5591.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/99/cc28edacd0326abfe63f12dd4a1f9d4dca66080b0f6de8d5f07b77304f7f6d99.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/99/cc28edacd0326abfe63f12dd4a1f9d4dca66080b0f6de8d5f07b77304f7f6d99.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/af/e8b55cb132940546d49ba0d6c73d1dc52927f6d50918e87b09e0ab03eb4fa5af.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/af/e8b55cb132940546d49ba0d6c73d1dc52927f6d50918e87b09e0ab03eb4fa5af.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/b1/afaf8818b045c28684514be8e89cdfcf5496a7bb0fcfcc96a0450031898c1db1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/b1/afaf8818b045c28684514be8e89cdfcf5496a7bb0fcfcc96a0450031898c1db1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/b8/cbcf8fa797ee87bd29e67c7a4da1d3b091b77cc9b427e4a0eacb08ff139eadb8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/b8/cbcf8fa797ee87bd29e67c7a4da1d3b091b77cc9b427e4a0eacb08ff139eadb8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/c2/b0668465fc9f11e2554ed629d3f77e9363fc57e34ceaa3adac1ea519f48f35c2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/c2/b0668465fc9f11e2554ed629d3f77e9363fc57e34ceaa3adac1ea519f48f35c2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/cc/3e8e1bd3c20a49730831ec23c9932f8a0738f9749e8f52d8238f2814f53abdcc.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/cc/3e8e1bd3c20a49730831ec23c9932f8a0738f9749e8f52d8238f2814f53abdcc.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/ce/ab50cd900a346dc99eb6589dcb19b88dc5498652cc8202cd7df2ace0dd1475ce.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/ce/ab50cd900a346dc99eb6589dcb19b88dc5498652cc8202cd7df2ace0dd1475ce.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/d2/7d4fea5b10cc16c65b5322ebd8537f309b29362e33a9017de55be5e8b34a45d2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/d2/7d4fea5b10cc16c65b5322ebd8537f309b29362e33a9017de55be5e8b34a45d2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/e3/c302f1cb0714cff4850478d80ed276060af497c0d1907985a4d362ac3edb15e3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/e3/c302f1cb0714cff4850478d80ed276060af497c0d1907985a4d362ac3edb15e3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/e9/925331a744c2672c071cb141334992ffac974c598bf189d4af2087c7118275e9.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/e9/925331a744c2672c071cb141334992ffac974c598bf189d4af2087c7118275e9.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/ec/d81e77307518a26e905402af041af8f68d110a3b2ed5f4e11c66095b81e6adec.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/ec/d81e77307518a26e905402af041af8f68d110a3b2ed5f4e11c66095b81e6adec.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/f2/4616d0f8848ea35fc581dd86da5e8142df609b00494d30cdac4c0f6140017df2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/f2/4616d0f8848ea35fc581dd86da5e8142df609b00494d30cdac4c0f6140017df2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/05/fb/0492c3bbb054d92fdf1b47d4fa0c4da65e88da970403d99d263ac1e30a6e95fb.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/05/fb/0492c3bbb054d92fdf1b47d4fa0c4da65e88da970403d99d263ac1e30a6e95fb.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/03/386dd545ab9ec21c1b7ecd1cc399886836dbab48528a10f770e97cb0bffbf603.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/03/386dd545ab9ec21c1b7ecd1cc399886836dbab48528a10f770e97cb0bffbf603.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/07/d32409053f0643a89938e09aab1ccf2e18d987222e9839389890294136901e07.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/07/d32409053f0643a89938e09aab1ccf2e18d987222e9839389890294136901e07.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/1b/3aabafdb9c44e725fc94806548deef38d9173711571348893d3944b19796ee1b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/1b/3aabafdb9c44e725fc94806548deef38d9173711571348893d3944b19796ee1b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/2b/b957ad60302b924ab143b3f962cd5802012d17ddd064a8068365b264a88af62b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/2b/b957ad60302b924ab143b3f962cd5802012d17ddd064a8068365b264a88af62b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/2e/71d0923d23b2bfde5a0b9bd4423f1c2d43e9fc0f6c271fa1a7095040010d462e.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/2e/71d0923d23b2bfde5a0b9bd4423f1c2d43e9fc0f6c271fa1a7095040010d462e.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/2f/b01fedfea76083795a5002c8eb267e7de4aeb903d0243edd35995ec46357262f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/2f/b01fedfea76083795a5002c8eb267e7de4aeb903d0243edd35995ec46357262f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/33/868f7193d9c79abe872a0495ecec4cd75dbc96c60cf019521856be2df7e05633.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/33/868f7193d9c79abe872a0495ecec4cd75dbc96c60cf019521856be2df7e05633.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/37/44407a6455e1fb99ecb7b9ba954462b94796d020b1d24e08826f91a0e3fe3637.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/37/44407a6455e1fb99ecb7b9ba954462b94796d020b1d24e08826f91a0e3fe3637.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/42/d45b927d85fcba674a2818aada3751bcf2ed949b5d43bb0befebed0070947642.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/42/d45b927d85fcba674a2818aada3751bcf2ed949b5d43bb0befebed0070947642.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/44/1dd8354dd5b9076d5f0fb02320fe41c4b3318f36aba80354dc9403d967a0ce44.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/44/1dd8354dd5b9076d5f0fb02320fe41c4b3318f36aba80354dc9403d967a0ce44.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/45/bf55a600d202cba4598a6b1b6b4f7371604b1c92dcfcce522113afa4e21e0645.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/45/bf55a600d202cba4598a6b1b6b4f7371604b1c92dcfcce522113afa4e21e0645.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/49/4108bd7c12a439c8c0e1a59b9950721b894bf4f5c32b81a9b14b1d19a511de49.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/49/4108bd7c12a439c8c0e1a59b9950721b894bf4f5c32b81a9b14b1d19a511de49.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/4b/948a588d2d57b63bac3da0dfeda7d75d949eae0fef972228aa83120a10c90e4b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/4b/948a588d2d57b63bac3da0dfeda7d75d949eae0fef972228aa83120a10c90e4b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/58/bfa0996e4573510c2139299f3b52f273a6781f28c28088ea2d4ce12d216d3e58.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/58/bfa0996e4573510c2139299f3b52f273a6781f28c28088ea2d4ce12d216d3e58.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/66/0a3971201c83dd55caea6c79a4e2889d868d519c4d2fdd72a3e0d4480890a666.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/66/0a3971201c83dd55caea6c79a4e2889d868d519c4d2fdd72a3e0d4480890a666.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/66/a8834d849e825f4091b0f41d4a1a626d331fae651de3818401044aa1570d2e66.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/66/a8834d849e825f4091b0f41d4a1a626d331fae651de3818401044aa1570d2e66.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/6b/562a63663441ecab02cf7379f50ecbe5547e964c41cc894d24351858aa07f66b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/6b/562a63663441ecab02cf7379f50ecbe5547e964c41cc894d24351858aa07f66b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/71/1a81b6b44621dba18ce33137b9597c1504ae23f054c735b8fe8c673e635ad671.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/71/1a81b6b44621dba18ce33137b9597c1504ae23f054c735b8fe8c673e635ad671.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/74/3fe9b0c9b975191d67d06752ae8ce9d2ed97283380250d74dc6d58f3c8c2ce74.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/74/3fe9b0c9b975191d67d06752ae8ce9d2ed97283380250d74dc6d58f3c8c2ce74.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/79/9ab925c5acf8fad2d610a9edede1c9dc61ecd67784fd8bc1204623724368ae79.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/79/9ab925c5acf8fad2d610a9edede1c9dc61ecd67784fd8bc1204623724368ae79.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/7d/0ea235d1ae1e417fdec508400a72da72115663958f714bba575fc2e0b44cfe7d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/7d/0ea235d1ae1e417fdec508400a72da72115663958f714bba575fc2e0b44cfe7d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/7f/ee1f68ed3b61dd30b331555cfcdbd4297ad6ad3d32565806288b3288998dae7f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/7f/ee1f68ed3b61dd30b331555cfcdbd4297ad6ad3d32565806288b3288998dae7f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/80/67083c9d27cf3823305eda4bfb273f253ca6bc40228643550b4e2fc712759e80.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/80/67083c9d27cf3823305eda4bfb273f253ca6bc40228643550b4e2fc712759e80.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/81/bc652f6bfb296442a3df79c321922fdec192f1e2781e672212ab1e614a06a681.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/81/bc652f6bfb296442a3df79c321922fdec192f1e2781e672212ab1e614a06a681.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/83/be9f9eed7769ff81c522e160517c411c3f6ef39f90927feb43bcc48c31ca7e83.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/83/be9f9eed7769ff81c522e160517c411c3f6ef39f90927feb43bcc48c31ca7e83.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/88/6314a4ff84d4ba4c659046fdc0cb770c9ac6a281bac12802a26ad6405f3dfe88.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/88/6314a4ff84d4ba4c659046fdc0cb770c9ac6a281bac12802a26ad6405f3dfe88.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/8d/cf04c9979b01d03b13b68c138ea2223959b97f27ed2ac3db012863099db2b68d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/8d/cf04c9979b01d03b13b68c138ea2223959b97f27ed2ac3db012863099db2b68d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/8f/6011390e2994d030a8bd97901cceb3a9745b85afdce7beedc30b6c4af46e1e8f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/8f/6011390e2994d030a8bd97901cceb3a9745b85afdce7beedc30b6c4af46e1e8f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/92/5aaba6ad215e92fe7cb3fd3b2e553163bf0167b21bb4a3d08a853c63f5ff8692.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/92/5aaba6ad215e92fe7cb3fd3b2e553163bf0167b21bb4a3d08a853c63f5ff8692.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/a2/3b57dd024fa65cd7ace077628d86bdc6d5a41cebf765a0203caec2aa559626a2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/a2/3b57dd024fa65cd7ace077628d86bdc6d5a41cebf765a0203caec2aa559626a2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/af/46702bfa24add0f223bf88274cb118eb540c080d3d06b3374f5253fc4bdb4eaf.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/af/46702bfa24add0f223bf88274cb118eb540c080d3d06b3374f5253fc4bdb4eaf.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/ba/b4b94a66429768314b5969cf2e0da1bf9fce416cb3779f4cc617b4a2a6cb2eba.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/ba/b4b94a66429768314b5969cf2e0da1bf9fce416cb3779f4cc617b4a2a6cb2eba.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/bc/e8d02df7a1f5b0440b01e148ca5c3d0873dfd6a9ab59ba26990c298a664dfebc.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/bc/e8d02df7a1f5b0440b01e148ca5c3d0873dfd6a9ab59ba26990c298a664dfebc.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/be/5269c387e6584a56ba3445ddb2960d0a4f6bd138ecaf83515636aa3a3a3396be.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/be/5269c387e6584a56ba3445ddb2960d0a4f6bd138ecaf83515636aa3a3a3396be.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/c1/07262719b35e34c9bb6b34526d23a09ca124765229e57c08f76086a99952dec1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/c1/07262719b35e34c9bb6b34526d23a09ca124765229e57c08f76086a99952dec1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/c5/396c610b8168bae4766a12dc422b1d30b610edfcf980960475d8d0e7ceff5ec5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/c5/396c610b8168bae4766a12dc422b1d30b610edfcf980960475d8d0e7ceff5ec5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/c9/6db98e259e9bd3adcf272b7cb4b819720ef7bdaec0af23a6290f75a9e74ddec9.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/c9/6db98e259e9bd3adcf272b7cb4b819720ef7bdaec0af23a6290f75a9e74ddec9.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/cf/ebb9db5bb3de988b00fe78bfb939854f360ddd1bc42b8059a71473a6ce4156cf.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/cf/ebb9db5bb3de988b00fe78bfb939854f360ddd1bc42b8059a71473a6ce4156cf.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/df/c1d57df40979ebc0d090f2d51c222c7af8deb87142507d367de26b9b763376df.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/df/c1d57df40979ebc0d090f2d51c222c7af8deb87142507d367de26b9b763376df.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/06/e8/52b941ea03abc85c9b69d450611b0f121728b2b44d15c763ba36ae32fb1b66e8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/06/e8/52b941ea03abc85c9b69d450611b0f121728b2b44d15c763ba36ae32fb1b66e8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/00/ada12b1604f68bcdad044a1ac749e6966fa280f0a027ba64a6f603858648b700.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/00/ada12b1604f68bcdad044a1ac749e6966fa280f0a027ba64a6f603858648b700.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/04/3862783f77d8cc2b6f9bf24eccb752fe74ec3e934d02dd0d0d90976b8586c704.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/04/3862783f77d8cc2b6f9bf24eccb752fe74ec3e934d02dd0d0d90976b8586c704.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/05/1e4f0b8956e186b72668243732c517e5e483931e380060e66fb4a8080c88f705.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/05/1e4f0b8956e186b72668243732c517e5e483931e380060e66fb4a8080c88f705.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/0c/a198f401ca7ecd103bb1bec5244e2700eb86cac48a2ba41626b63f4a81599f0c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/0c/a198f401ca7ecd103bb1bec5244e2700eb86cac48a2ba41626b63f4a81599f0c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/20/5bfef73d9e7a4c7b23a421330ca0f3427ce091c73205259360a2c5a434ee2f20.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/20/5bfef73d9e7a4c7b23a421330ca0f3427ce091c73205259360a2c5a434ee2f20.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/23/82ca0d507d2dca5bc9f8d9b847451b1918b2d4ec9aa886e7b741b44cae0a7723.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/23/82ca0d507d2dca5bc9f8d9b847451b1918b2d4ec9aa886e7b741b44cae0a7723.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/2b/dbcbdfd7cfffc0c7b067779db88ccac222887546edcd9bcdc97355197f1c772b.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/2b/dbcbdfd7cfffc0c7b067779db88ccac222887546edcd9bcdc97355197f1c772b.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/31/04262ab5c33863aa9de6c0d3c2648aad61fc8db14bef19af697d55fba328df31.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/31/04262ab5c33863aa9de6c0d3c2648aad61fc8db14bef19af697d55fba328df31.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/3c/f270e537cf7c018cc40e88ff12330e3de0e3f34035ceece8e38d8e29abd8273c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/3c/f270e537cf7c018cc40e88ff12330e3de0e3f34035ceece8e38d8e29abd8273c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/41/d89027290a9e5491d293df680208e810dd42e3a76e65d9ace67fd3b0a9693f41.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/41/d89027290a9e5491d293df680208e810dd42e3a76e65d9ace67fd3b0a9693f41.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/4d/977420a60cd998d0e19dcafb647c324ca60ffa5c2312b8cc7bf23bb911936f4d.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/4d/977420a60cd998d0e19dcafb647c324ca60ffa5c2312b8cc7bf23bb911936f4d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/4f/a242df8c9b7235b2e9e6f28c0920791f2a02393073ab9446e5493d53951ccf4f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/4f/a242df8c9b7235b2e9e6f28c0920791f2a02393073ab9446e5493d53951ccf4f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/52/a9face9b1f48ce728f94e075f84cc6e21336521a00cf724658993a0c4ef56f52.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/52/a9face9b1f48ce728f94e075f84cc6e21336521a00cf724658993a0c4ef56f52.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/5a/625b5ecec738ffa42be40db71b133fcba9a4e595aad7a6adc55493d70660ff5a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/5a/625b5ecec738ffa42be40db71b133fcba9a4e595aad7a6adc55493d70660ff5a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/5a/e78fc6d7399d47f5fb1d723c39da28df811cf4047174311817ab4834924f9f5a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/5a/e78fc6d7399d47f5fb1d723c39da28df811cf4047174311817ab4834924f9f5a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/5c/94890b31c8367ff8d81a1c4d9e961c31740e062a599dde0b7c2df46c49a7375c.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/5c/94890b31c8367ff8d81a1c4d9e961c31740e062a599dde0b7c2df46c49a7375c.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/60/117047f82a76f8fbdbe7dab66ff75c3f1b8355475561a92a979b7966b4d18760.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/60/117047f82a76f8fbdbe7dab66ff75c3f1b8355475561a92a979b7966b4d18760.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/74/39f6420a1c02c99db0f1fe04560906b1e9f00f456363c25750a51379d56db774.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/74/39f6420a1c02c99db0f1fe04560906b1e9f00f456363c25750a51379d56db774.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/79/fb9f69a9598d4da8468a84912aa00c7f8a18f55608ffb5f23a47aa77d2d87f79.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/79/fb9f69a9598d4da8468a84912aa00c7f8a18f55608ffb5f23a47aa77d2d87f79.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/94/4dab5ea28f2a3909357de56066f62a62f7266234268f06c8a1ac9e80cb71c794.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/94/4dab5ea28f2a3909357de56066f62a62f7266234268f06c8a1ac9e80cb71c794.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/98/41179bc1fedcfbcdfa689099d71258dcf45a9c1176460f091ab84912e8f44798.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/98/41179bc1fedcfbcdfa689099d71258dcf45a9c1176460f091ab84912e8f44798.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/9a/9d5ed62e4de5efdf2c4ea03dcf967314c91560f7e7eda3125025afde798b679a.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/9a/9d5ed62e4de5efdf2c4ea03dcf967314c91560f7e7eda3125025afde798b679a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/9f/b0a6a596b6c8bff55021ae5f87b7cdffb78015f09f64a5cb27d049b656c91f9f.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/9f/b0a6a596b6c8bff55021ae5f87b7cdffb78015f09f64a5cb27d049b656c91f9f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/a2/45dad3821d5ca4b7dc64d5faf99fb3751ae55f8eefbf968f6293cac46a7807a2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/a2/45dad3821d5ca4b7dc64d5faf99fb3751ae55f8eefbf968f6293cac46a7807a2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/a3/6aa4960558c01ceb2625cb31c12d9d73630f8a0ccc4d7ec25c9a012cb1a9b7a3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/a3/6aa4960558c01ceb2625cb31c12d9d73630f8a0ccc4d7ec25c9a012cb1a9b7a3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/a5/dccb6f401cf67d9275aeb989bd93ea22313d30433d3727944e9dd0ce72014fa5.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/a5/dccb6f401cf67d9275aeb989bd93ea22313d30433d3727944e9dd0ce72014fa5.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/a8/1bc9529a2393112ff79c49caaae46575bb9188722262e312842a095a8fedf7a8.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/a8/1bc9529a2393112ff79c49caaae46575bb9188722262e312842a095a8fedf7a8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/a9/0c99f5400ca6467c1aefef7f135ca47c76c281b0cb0404bb03f8231f20f507a9.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/a9/0c99f5400ca6467c1aefef7f135ca47c76c281b0cb0404bb03f8231f20f507a9.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/af/3839f91f06315a5d9d42ac55a9fc510c234a5df5b4844a9ad626270673abe7af.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/af/3839f91f06315a5d9d42ac55a9fc510c234a5df5b4844a9ad626270673abe7af.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/c1/7cb045d628bcdcc410f8db21d6491711d3e87960d3dea8ac871e2ffbcabe3fc1.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/c1/7cb045d628bcdcc410f8db21d6491711d3e87960d3dea8ac871e2ffbcabe3fc1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/d2/deeb4a950d16c976e4c1f80d44f7dc5664cc8715e34594d75ea8a60597b36fd2.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/d2/deeb4a950d16c976e4c1f80d44f7dc5664cc8715e34594d75ea8a60597b36fd2.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/d4/579588007ec40c77a76eaf1fdf11f439a6987cf4bf0945bf19e7fb0ad89f3fd4.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/d4/579588007ec40c77a76eaf1fdf11f439a6987cf4bf0945bf19e7fb0ad89f3fd4.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/d6/597059c1cec56531626b59a4b893c56c2f125928644fb15cd87a7aa6177fe7d6.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/d6/597059c1cec56531626b59a4b893c56c2f125928644fb15cd87a7aa6177fe7d6.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/f3/814a8354de13c1a5102099ce6a708b0c1c7351ed15deb900cf8ef55d72315ff3.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/f3/814a8354de13c1a5102099ce6a708b0c1c7351ed15deb900cf8ef55d72315ff3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11/07/f7/09deae67ea630e42b4d6ff716df336a89af9cef767a806108bf45b858cf507f7.jpg",
+      "PackagePath": "staticwebassets/is_cache/11/07/f7/09deae67ea630e42b4d6ff716df336a89af9cef767a806108bf45b858cf507f7.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1171/493e8769c610744f945680aa1f08729a7a36c53e2fd191ca5ac0cb8d38faf171.jpg",
+      "PackagePath": "staticwebassets/is_cache/1171/493e8769c610744f945680aa1f08729a7a36c53e2fd191ca5ac0cb8d38faf171.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1197/e4d3600319113fa34460059e4a11661cce65b27f8e9b5e201498d23f8c38b197.jpg",
+      "PackagePath": "staticwebassets/is_cache/1197/e4d3600319113fa34460059e4a11661cce65b27f8e9b5e201498d23f8c38b197.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/11be/2b5fe8cc0cd32a2d5283ad3444e071b31ba55fbffd046765ba30c9139bf8d1be.jpg",
+      "PackagePath": "staticwebassets/is_cache/11be/2b5fe8cc0cd32a2d5283ad3444e071b31ba55fbffd046765ba30c9139bf8d1be.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/13b8/005bbd60542a035cc88dc4e9e5aaeb09dd1787e41e02f00f5c8afda5236293b8.jpg",
+      "PackagePath": "staticwebassets/is_cache/13b8/005bbd60542a035cc88dc4e9e5aaeb09dd1787e41e02f00f5c8afda5236293b8.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/15df/b34af7db65334fd1475d7d0db676dc0352e22c5f85a6b200344668cfb85035df.jpg",
+      "PackagePath": "staticwebassets/is_cache/15df/b34af7db65334fd1475d7d0db676dc0352e22c5f85a6b200344668cfb85035df.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/176a/67ceb19e1d6d17319e2f2d575bfba55828ef71433a01876bb6b8ea7a9fa4776a.jpg",
+      "PackagePath": "staticwebassets/is_cache/176a/67ceb19e1d6d17319e2f2d575bfba55828ef71433a01876bb6b8ea7a9fa4776a.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1773/141a2e3c3478c81b61eab77955f4339f2a74662ef8f188841df05587d98bd773.jpg",
+      "PackagePath": "staticwebassets/is_cache/1773/141a2e3c3478c81b61eab77955f4339f2a74662ef8f188841df05587d98bd773.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1790/9327df833f447aafcebd7bb35164993d91a9fcfb71677f2f5c687c8e872ad790.jpg",
+      "PackagePath": "staticwebassets/is_cache/1790/9327df833f447aafcebd7bb35164993d91a9fcfb71677f2f5c687c8e872ad790.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/19c1/b1a586a1adc1de24cb208cb183f823fa68bc39db3398231a17d9cc67688d19c1.jpg",
+      "PackagePath": "staticwebassets/is_cache/19c1/b1a586a1adc1de24cb208cb183f823fa68bc39db3398231a17d9cc67688d19c1.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1a21/b62002155aaa1b0445f0f6fb21bb7c1951dac1a01da58f414ceb8a658d11ba21.jpg",
+      "PackagePath": "staticwebassets/is_cache/1a21/b62002155aaa1b0445f0f6fb21bb7c1951dac1a01da58f414ceb8a658d11ba21.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1b02/5cfaebdf686b1aa4c2f070a26994314431870fdb40bb5ca1b61cf18c1b6c3b02.jpg",
+      "PackagePath": "staticwebassets/is_cache/1b02/5cfaebdf686b1aa4c2f070a26994314431870fdb40bb5ca1b61cf18c1b6c3b02.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1b0d/612cae66191d31985f4436422d1a653da572b4254e001f953e2a7b63052ffb0d.jpg",
+      "PackagePath": "staticwebassets/is_cache/1b0d/612cae66191d31985f4436422d1a653da572b4254e001f953e2a7b63052ffb0d.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1bac/c6e23da5aac514fead7a2163f863444b54a1a5f2125d11b73e2daf251f3a7bac.jpg",
+      "PackagePath": "staticwebassets/is_cache/1bac/c6e23da5aac514fead7a2163f863444b54a1a5f2125d11b73e2daf251f3a7bac.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1c61/844f85ad2ca052f618672caa9b67821cb62678aadd8a5a915a75bf68f5591c61.jpg",
+      "PackagePath": "staticwebassets/is_cache/1c61/844f85ad2ca052f618672caa9b67821cb62678aadd8a5a915a75bf68f5591c61.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1c8a/2236e297d487b398d5f633f4162e99d782de8699dbef195b59d83b1cda003c8a.png",
+      "PackagePath": "staticwebassets/is_cache/1c8a/2236e297d487b398d5f633f4162e99d782de8699dbef195b59d83b1cda003c8a.png"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1ed3/ff7e0c6fd8d12c64ccb91ad014968081b8069401f7ecb8de41fb6bda3bd85ed3.jpg",
+      "PackagePath": "staticwebassets/is_cache/1ed3/ff7e0c6fd8d12c64ccb91ad014968081b8069401f7ecb8de41fb6bda3bd85ed3.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1f3f/5d9934aa8e816fc5901d41da6d65290c79255b7e3483c91a56e304489a2d5f3f.jpg",
+      "PackagePath": "staticwebassets/is_cache/1f3f/5d9934aa8e816fc5901d41da6d65290c79255b7e3483c91a56e304489a2d5f3f.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/1f57/52ab7c2c9fd153fe84fe3fd4ee78885c5c7a15b32b97041905ee54c6c2b3bf57.jpg",
+      "PackagePath": "staticwebassets/is_cache/1f57/52ab7c2c9fd153fe84fe3fd4ee78885c5c7a15b32b97041905ee54c6c2b3bf57.jpg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/0/00000040837638767250.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/0/00000040837638767250.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/0/00000254664275840250.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/0/00000254664275840250.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/1/00000304800234843833.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/1/00000304800234843833.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/2/00000304800544119958.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/2/00000304800544119958.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/3/00000023944493022000.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/3/00000023944493022000.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/4/00000023890057031625.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/4/00000023890057031625.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/4/00000113659886250250.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/4/00000113659886250250.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/4/00000207059538467208.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/4/00000207059538467208.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/5/00000040837725762625.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/5/00000040837725762625.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/5/00000304800234838750.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/5/00000304800234838750.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/6/00000040837834047958.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/6/00000040837834047958.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/6/00000254665236842625.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/6/00000254665236842625.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/6/00000304805985841875.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/6/00000304805985841875.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/is_cache/db/7/00000040837581635916.metastore",
+      "PackagePath": "staticwebassets/is_cache/db/7/00000040837581635916.metastore"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/aos/aos.min.css",
+      "PackagePath": "staticwebassets/libs/aos/aos.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/aos/aos.min.js",
+      "PackagePath": "staticwebassets/libs/aos/aos.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/libs/bootstrap/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_accordion.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_accordion.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_alert.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_alert.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_badge.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_badge.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_breadcrumb.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_breadcrumb.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_button-group.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_button-group.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_buttons.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_buttons.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_card.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_card.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_carousel.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_carousel.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_close.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_close.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_containers.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_containers.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_dropdown.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_dropdown.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_forms.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_forms.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_functions.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_functions.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_grid.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_grid.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_helpers.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_helpers.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_images.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_images.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_list-group.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_list-group.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_maps.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_maps.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_mixins.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_mixins.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_modal.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_modal.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_nav.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_nav.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_navbar.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_navbar.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_offcanvas.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_offcanvas.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_pagination.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_pagination.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_placeholders.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_placeholders.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_popover.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_popover.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_progress.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_progress.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_reboot.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_reboot.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_root.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_root.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_spinners.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_spinners.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_tables.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_tables.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_toasts.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_toasts.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_tooltip.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_tooltip.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_transitions.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_transitions.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_type.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_type.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_utilities.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_utilities.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_variables-dark.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_variables-dark.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/_variables.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/_variables.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/bootstrap-grid.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/bootstrap-grid.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/bootstrap-reboot.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/bootstrap-reboot.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/bootstrap-utilities.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/bootstrap-utilities.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/bootstrap.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/bootstrap.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_floating-labels.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_floating-labels.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_form-check.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_form-check.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_form-control.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_form-control.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_form-range.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_form-range.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_form-select.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_form-select.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_form-text.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_form-text.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_input-group.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_input-group.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_labels.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_labels.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/forms/_validation.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/forms/_validation.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_clearfix.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_clearfix.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_color-bg.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_color-bg.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_colored-links.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_colored-links.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_focus-ring.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_focus-ring.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_icon-link.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_icon-link.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_position.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_position.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_ratio.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_ratio.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_stacks.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_stacks.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_stretched-link.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_stretched-link.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_text-truncation.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_text-truncation.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_visually-hidden.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_visually-hidden.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/helpers/_vr.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/helpers/_vr.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_alert.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_alert.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_backdrop.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_backdrop.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_banner.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_banner.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_border-radius.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_border-radius.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_box-shadow.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_box-shadow.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_breakpoints.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_breakpoints.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_buttons.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_buttons.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_caret.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_caret.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_clearfix.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_clearfix.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_color-mode.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_color-mode.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_color-scheme.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_color-scheme.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_container.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_container.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_deprecate.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_deprecate.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_forms.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_forms.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_gradients.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_gradients.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_grid.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_grid.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_image.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_image.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_list-group.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_list-group.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_lists.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_lists.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_pagination.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_pagination.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_reset-text.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_reset-text.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_resize.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_resize.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_table-variants.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_table-variants.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_text-truncate.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_text-truncate.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_transition.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_transition.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_utilities.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_utilities.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/mixins/_visually-hidden.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/mixins/_visually-hidden.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/jasmine.js",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/jasmine.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/mixins/_auto-import-of-variables-dark.test.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/mixins/_auto-import-of-variables-dark.test.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/mixins/_color-modes.test.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/mixins/_color-modes.test.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/mixins/_media-query-color-mode-full.test.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/mixins/_media-query-color-mode-full.test.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/mixins/_utilities.test.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/mixins/_utilities.test.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/sass-true/register.js",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/sass-true/register.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/sass-true/runner.js",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/sass-true/runner.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/tests/utilities/_api.test.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/tests/utilities/_api.test.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/utilities/_api.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/utilities/_api.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap/scss/vendor/_rfs.scss",
+      "PackagePath": "staticwebassets/libs/bootstrap/scss/vendor/_rfs.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker-standalone.css",
+      "PackagePath": "staticwebassets/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker-standalone.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker.css",
+      "PackagePath": "staticwebassets/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker.min.css",
+      "PackagePath": "staticwebassets/libs/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap4-datetimepicker/build/js/bootstrap-datetimepicker.min.js",
+      "PackagePath": "staticwebassets/libs/bootstrap4-datetimepicker/build/js/bootstrap-datetimepicker.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/bootstrap4-datetimepicker/build/js/moment.min.js",
+      "PackagePath": "staticwebassets/libs/bootstrap4-datetimepicker/build/js/moment.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/libs/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/libs/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/libs/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/jquery/jquery.min.js",
+      "PackagePath": "staticwebassets/libs/jquery/jquery.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/ajax-loader.gif",
+      "PackagePath": "staticwebassets/libs/slick-master/ajax-loader.gif"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/config.rb",
+      "PackagePath": "staticwebassets/libs/slick-master/config.rb"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/fonts/slick.eot",
+      "PackagePath": "staticwebassets/libs/slick-master/fonts/slick.eot"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/fonts/slick.svg",
+      "PackagePath": "staticwebassets/libs/slick-master/fonts/slick.svg"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/fonts/slick.ttf",
+      "PackagePath": "staticwebassets/libs/slick-master/fonts/slick.ttf"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/fonts/slick.woff",
+      "PackagePath": "staticwebassets/libs/slick-master/fonts/slick.woff"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/fonts/slick.woff2",
+      "PackagePath": "staticwebassets/libs/slick-master/fonts/slick.woff2"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/slick-theme.css",
+      "PackagePath": "staticwebassets/libs/slick-master/slick-theme.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/slick.css",
+      "PackagePath": "staticwebassets/libs/slick-master/slick.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/slick-master/slick.min.js",
+      "PackagePath": "staticwebassets/libs/slick-master/slick.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.all.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.all.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.all.min.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.all.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.css",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.d.ts",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.d.ts"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.esm.all.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.esm.all.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.esm.all.min.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.esm.all.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.esm.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.esm.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.esm.min.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.esm.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.min.css",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/sweetalert2/sweetalert2.min.js",
+      "PackagePath": "staticwebassets/libs/sweetalert2/sweetalert2.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/theia/ResizeSeonsor.min.js",
+      "PackagePath": "staticwebassets/libs/theia/ResizeSeonsor.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/theia/theia-sticky-sidebar.min.js",
+      "PackagePath": "staticwebassets/libs/theia/theia-sticky-sidebar.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/toastr.js/toastr.css",
+      "PackagePath": "staticwebassets/libs/toastr.js/toastr.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/toastr.js/toastr.js.map",
+      "PackagePath": "staticwebassets/libs/toastr.js/toastr.js.map"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/toastr.js/toastr.min.css",
+      "PackagePath": "staticwebassets/libs/toastr.js/toastr.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/toastr.js/toastr.min.js",
+      "PackagePath": "staticwebassets/libs/toastr.js/toastr.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/touchspin/touchspin.min.css",
+      "PackagePath": "staticwebassets/libs/touchspin/touchspin.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/libs/touchspin/touchspin.min.js",
+      "PackagePath": "staticwebassets/libs/touchspin/touchspin.min.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/scripts/form.js",
+      "PackagePath": "staticwebassets/scripts/form.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/scripts/productprices.js",
+      "PackagePath": "staticwebassets/scripts/productprices.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/scripts/scripts.js",
+      "PackagePath": "staticwebassets/scripts/scripts.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/scripts/site.js",
+      "PackagePath": "staticwebassets/scripts/site.js"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/ar/styles.min.css",
+      "PackagePath": "staticwebassets/styles/ar/styles.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/ar/styles.min.css.map",
+      "PackagePath": "staticwebassets/styles/ar/styles.min.css.map"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/ar/styles.scss",
+      "PackagePath": "staticwebassets/styles/ar/styles.scss"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/en/styles.min.css",
+      "PackagePath": "staticwebassets/styles/en/styles.min.css"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/en/styles.min.css.map",
+      "PackagePath": "staticwebassets/styles/en/styles.min.css.map"
+    },
+    {
+      "Id": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Front/wwwroot/styles/en/styles.scss",
+      "PackagePath": "staticwebassets/styles/en/styles.scss"
+    },
+    {
+      "Id": "obj/Release/net8.0/win-x64/staticwebassets/msbuild.Front.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/win-x64/staticwebassets/msbuild.Front.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/win-x64/staticwebassets/msbuild.build.Front.props",
+      "PackagePath": "build\\Front.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/win-x64/staticwebassets/msbuild.buildMultiTargeting.Front.props",
+      "PackagePath": "buildMultiTargeting\\Front.props"
+    },
+    {
+      "Id": "obj/Release/net8.0/win-x64/staticwebassets/msbuild.buildTransitive.Front.props",
+      "PackagePath": "buildTransitive\\Front.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,84 @@
+﻿@model ConfigurationLightVM?
+
+@{
+    ViewData["title"] = "Contact Us";
+    ViewData["MenuFooter"] = "true";
+}
+<div
+    class="internal__editor--banner text-center bg-secondary text-black text-center d-flex flex-column gap-10 pb-50 pt-lg-50 pt-100 mt-lg-0 mt-50">
+    <div class="heading">
+        <h2>Contact Us</h2>
+    </div>
+</div>
+<div class="py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-8 col-md-6 order-md-0 order-1">
+                <partial name="_Feedback" model="@(new FeedbackVM())"/>
+            </div>
+            <div class="col-lg-4 col-md-6 order-md-1 order-0 mb-md-0 mb-30">
+                @if (Model != null)
+                {
+                    <div class="d-flex flex-column gap-20">
+                        @if (!string.IsNullOrEmpty(Model.PhoneNumber))
+                        {
+                            <div class="rounded-sm d-flex align-items-center gap-15 border border-light px-20 py-15 card__icon">
+                                <div class="icon d-flex align-items-center justify-content-center rounded-pill bg-primary">
+                                    <img src="~/images/phone.svg" width="28" alt="phone"/>
+                                </div>
+                                <div>
+                                    <span class="fw-medium">Phone Number</span> <br/>
+                                    <span class="fw-light">
+                                    <a href="tel:@Model.PhoneNumber" class="text-decoration-none">@Model.PhoneNumber</a>
+                                </span>
+                                </div>
+                            </div>
+                        }
+                        @if (!string.IsNullOrEmpty(Model.DefaultEmail))
+                        {
+                            <div
+                                class="rounded-sm d-flex align-items-center gap-15 border border-light px-20 py-15 card__icon">
+                                <div class="icon d-flex align-items-center justify-content-center rounded-pill bg-primary">
+                                    <img src="~/images/email.svg" width="28" alt="email"/>
+                                </div>
+                                <div>
+                                    <span class="fw-medium">Email Address</span> <br/>
+                                    <span class="fw-light">
+                                        <a href="mailto:@Model.DefaultEmail" class="text-decoration-none">
+                                           @Model.DefaultEmail
+                                        </a>
+                                    </span>
+                                </div>
+                            </div>
+                        }
+                        @if (!string.IsNullOrEmpty(Model.Location))
+                        {
+                            <div class="rounded-sm d-flex align-items-center gap-15 border border-light px-20 py-15 card__icon">
+                                <div class="icon d-flex align-items-center justify-content-center rounded-pill bg-primary">
+                                    <img src="~/images/location.svg" width="28" alt="location"/>
+                                </div>
+                                <div>
+                                    <span class="fw-medium">Office Address</span> <br/>
+                                    <span class="fw-light">
+                                       @Model.Location
+                                    </span>
+                                </div>
+                            </div>
+                        }
+                     
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts
+
+{
+    <script src="https://www.recaptcha.net/recaptcha/api.js?render=6LcZ0owqAAAAACLtEXoLjSse1uklxEDKpZwl02bN" async
+            defer></script>
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/scripts/form.js"></script>
+}

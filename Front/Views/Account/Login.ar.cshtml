@@ -1,0 +1,59 @@
+﻿@using Application.ViewModels.AccountViewModels
+@model LoginViewModel
+@{
+    ViewData["title"] = "تسجيل الدخول";
+    ViewData["MenuFooter"] = "false";
+
+    var banner = await _configurationService.GetConfigurationWebAsync("ar");
+
+}
+
+<div class="account__page py-lg-0 py-50" style="background-image: url('@banner.LoginBanner?w=1920&h=1080&mode=crop&scale=both&quality=70')">
+    <div class="container-fluid px-lg-60 px-md-50 px-30">
+        <div class="row justify-content-md-center">
+            <div class="col-lg-4 offset-lg-8 col-md-8 bg-white min-vh-100 d-flex py-50 flex-column align-items-center justify-content-center" dir="rtl">
+                <img src="~/images/covery.svg" width="282" class="d-block mx-auto" />
+                <form asp-action="Login" asp-controller="Account" asp-route-returnUrl="" asp-route-language="ar" method="post" class="mt-30 w-100 px-lg-50 px-md-40 px-30">
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger text-center">
+                            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                            {
+                                <p>@error.ErrorMessage</p>
+                            }
+                        </div>
+                    }
+
+                    <div class="mb-20 position-relative">
+                        <label class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/email.svg" alt="email" width="24" />
+                            <span>البريد الإلكتروني</span>
+                        </label>
+                        <input asp-for="Email" placeholder="اكتب بريدك الإلكتروني" class="form-control" />
+                        <span asp-validation-for="Email" class="field-validation-error"></span>
+                    </div>
+                    <div class="mb-5 position-relative">
+                        <label class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/password.svg" alt="password" width="24" />
+                            <span>كلمة المرور</span>
+                        </label>
+                        <input asp-for="Password" placeholder="اكتب كلمة المرور الخاصة بك" class="form-control" />
+                        <span asp-validation-for="Password" class="field-validation-error"></span>
+                    </div>
+                    <div class="text-start">
+                        <a asp-action="ForgetPassword" asp-controller="Account" asp-route-language="ar" class="text-black text-decoration-none">نسيت كلمة المرور؟</a>
+                    </div>
+                    <button type="submit" class="btn btn-black mt-10 w-100">تسجيل الدخول</button>
+                    <div class="text-center mt-10">
+                        ليس لديك حساب؟ <a asp-action="Register" asp-controller="Account" asp-route-language="ar" class="text-black">إنشاء حساب</a>
+                    </div>
+                </form>
+                <div class="d-flex align-items-center w-100 px-lg-50 px-md-40 px-30 position-relative account__or mt-30">
+                    <div class="px-30 w-100 bg-white position-relative z-1">تسجيل الدخول باستخدام</div>
+                </div>
+                <partial name="_ExternalLoginProviders"/>
+
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,82 @@
+﻿@using Data.Service
+@using Domain.Models.ProductAttributes
+@using Microsoft.AspNetCore.Mvc.TagHelpers
+@model Application.ViewModels.Product.ProductDetailsLightVM
+
+
+ @foreach (var mapping in Model.ProductAttributeMappings)
+{
+    if (mapping != null && mapping.AttributeValues != null && mapping.AttributeValues.Any())
+    {
+        switch (mapping.AttributeType)
+        {
+            case AttributeType.Size:
+                <div class="choose__sizes">
+                    <div class="fw-bold mb-10">Choose @mapping.Name</div>
+                    <div class="d-flex gap-10 flex-wrap align-items-center">
+                        @foreach (var value in mapping.AttributeValues)
+                        {
+                            <div class="custom__radio">
+                                <input type="radio" name="size_@mapping.Id" value="@value.Id" id="@value.Name" class="d-none attribute-radio"
+                                @(value.IsPreSelected ? "checked" : "") />
+                                <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill" for="@value.Name">
+                                    @value.Name
+                                </label>
+                            </div>
+                        }
+                    </div>
+                </div>
+                break;
+
+            case AttributeType.ColorSquares:
+                <div class="choose__colors">
+                    <div class="fw-bold mb-10">@_localizer["choose_color"]</div>
+                    <div class="d-flex gap-10 flex-wrap align-items-center">
+                        @foreach (var value in mapping.AttributeValues)
+                        {
+                            <div class="custom__radio">
+                                <input type="radio" name="color_@mapping.Id" value="@value.Id" id="@value.Color" class="d-none attribute-radio"
+                                @(value.IsPreSelected ? "checked" : "") />
+                                <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill"
+                                       for="@value.Color" style="background-color: @value.Color;"></label>
+                            </div>
+                        }
+                    </div>
+                </div>
+                break;
+
+            case AttributeType.ImageSquares:
+                <div class="choose__attributes">
+                    <div class="fw-bold mb-10">Choose @mapping.Name</div>
+                    <div class="d-flex gap-10 flex-wrap align-items-center">
+                        @foreach (var value in mapping.AttributeValues)
+                        {
+                            <div class="custom__radio">
+                                <input type="radio" name="attribute_@mapping.Id" value="@value.Id" id="@value.Name" class="d-none attribute-radio"
+                                @(value.IsPreSelected ? "checked" : "") />
+                                <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill m-10" for="@value.Name">
+                                    <img src="@Config.AssetsURL@value.Picture?w=50&h=50&mode=crop&scale=both&quality=70" alt="@value.Name" class="rounded-pill" />
+                                </label>
+                            </div>
+                        }
+                    </div>
+                </div>
+                break;
+
+            case AttributeType.Dropdown:
+                <div class="select__attribute d-flex flex-column">
+                    <div class="fw-bold mb-10">Choose @mapping.Name</div>
+                    <select class="form-select px-5 attribute-dropdown">
+                        @foreach (var value in mapping.AttributeValues)
+                        {
+                            <option value="@value.Id" selected="@(value.IsPreSelected ? "selected" : null)">@value.Name</option>
+                        }
+                    </select>
+                </div>
+                break;
+
+            default:
+                break;
+        }
+    }
+}

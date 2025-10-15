@@ -1,0 +1,99 @@
+﻿@using Microsoft.AspNetCore.Mvc.TagHelpers
+@model Application.ViewModels.AccountViewModels.ExternalLoginViewModel
+@{
+    ViewData["Title"] = "مستخدم جديد";
+    ViewData["MenuFooter"] = "false";
+
+    var banner = await _configurationService.GetConfigurationWebAsync("ar");
+
+}
+
+<div class="account__page py-lg-0 py-50">
+    <div class="container-fluid px-lg-60 px-md-50 px-30" style="background-image: url('@banner.LoginBanner?w=1920&h=1080&mode=crop&scale=both&quality=70')">
+        <div class="row justify-content-md-center">
+            <div class="col-lg-4 offset-lg-8 col-md-8 bg-white min-vh-100 d-flex py-50 flex-column align-items-center justify-content-center">
+                <div class="form__box p-40">
+
+                    <div class="heading text-center">
+                        <h2>تسجيل</h2>
+                    </div>
+
+                    <div class="desc text-center mt-20 mb-20">
+                        لقد قمت بتسجيل الدخول بنجاح باستخدام <strong>@ViewData["LoginProvider"]</strong>.
+                        يرجى إدخال عنوان بريد إلكتروني لهذا الموقع أدناه والنقر على زر التسجيل لإكمال تسجيل الدخول.
+                    </div>
+
+                    <form asp-route-language="ar" asp-action="ExternalLoginConfirmation" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                        <div class="mb-20 position-relative">
+                            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                                <img src="~/images/user.svg" alt="user" width="24" />
+                                <span>الاسم الكامل</span>
+                            </label>
+                            <input asp-for="FullName" placeholder="اكتب اسمك الكامل" class="form-control" />
+                            <span asp-validation-for="FullName" class="field-validation-error"></span>
+                        </div>
+
+                        <div class="mb-20 position-relative">
+                            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                                <img src="~/images/email.svg" alt="email" width="24" />
+                                <span>عنوان البريد الإلكتروني</span>
+                            </label>
+                            <input value="@Model.Email" readonly="" placeholder="أدخل عنوان البريد الإلكتروني" class="form-control" />
+                            <span asp-validation-for="Email" class="field-validation-error"></span>
+                        </div>
+
+                        <div class="mb-20 position-relative">
+                            <label asp-for="MobileNumber" class="form-label d-flex align-items-center gap-10 mb-10">
+                                <img src="~/images/user.svg" alt="email" width="24" />
+                                <span>@Html.DisplayNameFor(m => m.Email)</span>
+                            </label>
+                            <input asp-for="MobileNumber" class="form-control" placeholder="اكتب رقم الهاتف" />
+                            <small class="text-danger"> <span asp-validation-for="MobileNumber"></span> </small>
+                        </div>
+
+                        <hr />
+                        <div class="heading mb-20">
+                            <h5>أضف كلمة مرور لتسجيل الدخول بدون استخدام حساب اجتماعي (اختياري)</h5>
+                        </div>
+
+                        <div class="mb-20 position-relative">
+                            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                                <img src="~/images/password.svg" alt="password" width="24" />
+                                <span>كلمة المرور</span>
+                            </label>
+                            <input asp-for="Password" placeholder="كلمة المرور" class="form-control" />
+                            <span asp-validation-for="Password" class="field-validation-error"></span>
+                        </div>
+
+                        <div class="mb-20 position-relative">
+                            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                                <img src="~/images/password.svg" alt="password" width="24" />
+                                <span>تأكيد كلمة المرور</span>
+                            </label>
+                            <input asp-for="ConfirmPassword" placeholder="تأكيد كلمة المرور" class="form-control" />
+                            <span asp-validation-for="ConfirmPassword" class="field-validation-error"></span>
+                        </div>
+                       
+                        @Html.HiddenFor(e => e.EnableVerification)
+
+                        @Html.HiddenFor(e => e.Email)
+                        @Html.HiddenFor(e => e.Provider)
+                        @Html.HiddenFor(e => e.IdToken)
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary w-100">تسجيل</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

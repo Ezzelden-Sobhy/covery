@@ -1,0 +1,271 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>aspnet-Front-01DE6CCD-DA7E-4987-9CA8-73DFA47AD14B</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="8.0.8" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.8">
+        <PrivateAssets>all</PrivateAssets>
+        <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      </PackageReference>
+      <PackageReference Include="X.PagedList" Version="10.2.1" />
+        <PackageReference Include="X.PagedList.Mvc.Core" Version="10.2.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\IoC\IoC.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <_ContentIncludedByDefault Remove="Areas\Identity\Pages\_ViewStart.cshtml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="Views\Account\ForgetPassword.ar.cshtml" />
+      <None Include="Views\Account\ForgetPassword.cshtml" />
+      <None Include="Views\Account\Login.ar.cshtml" />
+      <None Include="Views\Account\Login.cshtml" />
+      <None Include="Views\Account\Register.ar.cshtml" />
+      <None Include="Views\Account\Register.cshtml" />
+      <None Include="Views\Cart\Index.ar.cshtml" />
+      <None Include="Views\Cart\Index.cshtml" />
+      <None Include="Views\Checkout\Index.ar.cshtml" />
+      <None Include="Views\Checkout\Index.cshtml" />
+      <None Include="Views\Products\Index.ar.cshtml" />
+      <None Include="Views\Products\Index.cshtml" />
+      <None Include="Views\Products\ProductDetails.ar.cshtml" />
+      <None Include="Views\Products\ProductDetails.cshtml" />
+      <None Include="Views\Profile\Addresses.ar.cshtml" />
+      <None Include="Views\Profile\Addresses.cshtml" />
+      <None Include="Views\Profile\ChangePassword.ar.cshtml" />
+      <None Include="Views\Profile\ChangePassword.cshtml" />
+      <None Include="Views\Profile\Index.ar.cshtml" />
+      <None Include="Views\Profile\Index.cshtml" />
+      <None Include="Views\Profile\Notification.ar.cshtml" />
+      <None Include="Views\Profile\Notification.cshtml" />
+      <None Include="Views\Profile\Orders.cshtml" />
+      <None Include="Views\Profile\Payment.ar.cshtml" />
+      <None Include="Views\Profile\Payment.cshtml" />
+      <None Include="Views\Profile\Settings.ar.cshtml" />
+      <None Include="Views\Profile\Settings.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\Editor.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\FileUploader.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\Hidden.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\Map.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\MiniEditor.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\PicUploader.cshtml" />
+      <None Include="Views\Shared\DisplayTemplates\Video.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\BirthDate.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\BirthDate.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Date.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Date.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\DateTime.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\DateTime.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Editor.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\FileUploader.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\FileUploader.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\FutureDate.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\FutureDate.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Map.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Map.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\MiniEditor.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\MultiUploader.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Password.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\PicUploader.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\PicUploader.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Tag.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Textarea.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Time.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Time.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Video.ar.cshtml" />
+      <None Include="Views\Shared\EditorTemplates\Video.cshtml" />
+      <None Include="wwwroot\favicon\.DS_Store" />
+      <None Include="wwwroot\images\area.svg" />
+      <None Include="wwwroot\images\arrow-down.svg" />
+      <None Include="wwwroot\images\arrow-right.svg" />
+      <None Include="wwwroot\images\bg-plus.svg" />
+      <None Include="wwwroot\images\birthday.svg" />
+      <None Include="wwwroot\images\building.svg" />
+      <None Include="wwwroot\images\cart-menu.svg" />
+      <None Include="wwwroot\images\cart.svg" />
+      <None Include="wwwroot\images\check.svg" />
+      <None Include="wwwroot\images\close-menu.svg" />
+      <None Include="wwwroot\images\close.svg" />
+      <None Include="wwwroot\images\covery-circle.svg" />
+      <None Include="wwwroot\images\covery.svg" />
+      <None Include="wwwroot\images\edit.svg" />
+      <None Include="wwwroot\images\email-solid.svg" />
+      <None Include="wwwroot\images\email.svg" />
+      <None Include="wwwroot\images\facebook.svg" />
+      <None Include="wwwroot\images\filter.svg" />
+      <None Include="wwwroot\images\flat.svg" />
+      <None Include="wwwroot\images\free.svg" />
+      <None Include="wwwroot\images\gender.svg" />
+      <None Include="wwwroot\images\globe.svg" />
+      <None Include="wwwroot\images\location.svg" />
+      <None Include="wwwroot\images\nationality.svg" />
+      <None Include="wwwroot\images\new-order.svg" />
+      <None Include="wwwroot\images\notifications.svg" />
+      <None Include="wwwroot\images\orders.svg" />
+      <None Include="wwwroot\images\password.svg" />
+      <None Include="wwwroot\images\payment.svg" />
+      <None Include="wwwroot\images\phone.svg" />
+      <None Include="wwwroot\images\pin.svg" />
+      <None Include="wwwroot\images\profile.svg" />
+      <None Include="wwwroot\images\safe.svg" />
+      <None Include="wwwroot\images\search.svg" />
+      <None Include="wwwroot\images\settings.svg" />
+      <None Include="wwwroot\images\shipping.svg" />
+      <None Include="wwwroot\images\star-circle.svg" />
+      <None Include="wwwroot\images\star.svg" />
+      <None Include="wwwroot\images\stroke-heart.svg" />
+      <None Include="wwwroot\images\trash-red.svg" />
+      <None Include="wwwroot\images\trash.svg" />
+      <None Include="wwwroot\images\user.svg" />
+      <None Include="wwwroot\is_cache\.DS_Store" />
+      <None Include="wwwroot\libs\aos\aos.min.js" />
+      <None Include="wwwroot\libs\bootstrap\js\bootstrap.bundle.min.js" />
+      <None Include="wwwroot\libs\bootstrap\scss\bootstrap-grid.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\bootstrap-reboot.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\bootstrap-utilities.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\bootstrap.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_floating-labels.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_form-check.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_form-control.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_form-range.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_form-select.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_form-text.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_input-group.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_labels.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\forms\_validation.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_clearfix.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_color-bg.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_colored-links.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_focus-ring.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_icon-link.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_position.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_ratio.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_stacks.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_stretched-link.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_text-truncation.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_visually-hidden.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\helpers\_vr.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_alert.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_backdrop.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_banner.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_border-radius.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_box-shadow.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_breakpoints.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_buttons.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_caret.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_clearfix.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_color-mode.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_color-scheme.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_container.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_deprecate.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_forms.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_gradients.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_grid.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_image.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_list-group.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_lists.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_pagination.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_reset-text.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_resize.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_table-variants.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_text-truncate.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_transition.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_utilities.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\mixins\_visually-hidden.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\jasmine.js" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\mixins\_auto-import-of-variables-dark.test.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\mixins\_color-modes.test.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\mixins\_media-query-color-mode-full.test.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\mixins\_utilities.test.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\sass-true\register.js" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\sass-true\runner.js" />
+      <None Include="wwwroot\libs\bootstrap\scss\tests\utilities\_api.test.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\utilities\_api.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\vendor\_rfs.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_accordion.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_alert.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_badge.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_breadcrumb.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_button-group.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_buttons.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_card.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_carousel.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_close.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_containers.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_dropdown.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_forms.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_functions.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_grid.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_helpers.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_images.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_list-group.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_maps.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_mixins.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_modal.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_nav.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_navbar.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_offcanvas.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_pagination.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_placeholders.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_popover.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_progress.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_reboot.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_root.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_spinners.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_tables.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_toasts.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_tooltip.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_transitions.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_type.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_utilities.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_variables-dark.scss" />
+      <None Include="wwwroot\libs\bootstrap\scss\_variables.scss" />
+      <None Include="wwwroot\libs\jquery\jquery.min.js" />
+      <None Include="wwwroot\libs\slick-master\config.rb" />
+      <None Include="wwwroot\libs\slick-master\fonts\slick.svg" />
+      <None Include="wwwroot\libs\slick-master\fonts\slick.woff2" />
+      <None Include="wwwroot\libs\slick-master\slick.min.js" />
+      <None Include="wwwroot\libs\theia\ResizeSeonsor.min.js" />
+      <None Include="wwwroot\libs\theia\theia-sticky-sidebar.min.js" />
+      <None Include="wwwroot\libs\touchspin\touchspin.min.js" />
+      <None Include="wwwroot\scripts\scripts.js" />
+      <None Include="wwwroot\styles\ar\styles.min.css.map" />
+      <None Include="wwwroot\styles\ar\styles.scss" />
+      <None Include="wwwroot\styles\en\styles.min.css.map" />
+      <None Include="wwwroot\styles\en\styles.scss" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Update="Views\Shared\_EditAddresses.cshtml">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      </Content>
+      <Content Update="Views\Shared\_SectionAds.ar.cshtml">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      </Content>
+      <Content Update="Views\Shared\_WithProductSlider.ar.cshtml">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      </Content>
+      <Content Update="wwwroot\scripts\productprices.js">
+        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      </Content>
+    </ItemGroup>
+
+</Project>

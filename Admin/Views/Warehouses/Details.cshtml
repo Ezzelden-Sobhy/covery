@@ -1,0 +1,209 @@
+﻿@using Application.ViewModels.Warehouse
+@model WarehouseVM
+
+@{
+    ViewData["Title"] = "Details";
+    ViewData["Main"] = "Warehouses";
+    var categories = ViewBag.Categories as IEnumerable<WarehouseCategoryVM>;
+    var warehouseId = ViewBag.warehouseId;
+}
+
+<div class="content-wrapper">
+    <div class="page-title row">
+        <div class="col-lg-6">
+            <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+        </div>
+        <div class="col-lg-6 text-right">
+            <a asp-action="AddProductToWarehouse" asp-controller="Warehouses" asp-route-Id="@warehouseId" class="btn btn-primary">Add Product To Warehouse</a>
+        </div>
+    </div>
+    <div class="card main-card w-100">
+
+
+
+        <div class="card-body">
+            <div class="categories">
+                <div class="row align-items-center justify-content-between mb-2">
+                    <div class="col-lg-6">
+                        <div class="page-title mb-0">Categories</div>
+                    </div>
+                    <div class="col-lg-3 text-end">
+                        <input type="text" id="searchText" class="form-control" placeholder="Enter product name " />
+                    </div>
+                </div>
+
+                <div class="categories__list">
+                    @if (categories != null)
+                    {
+                        foreach (var category in categories)
+                        {
+                            <a href="javascript:void(0)" class="category__card d-flex flex-column" data-category-id="@category.Id">
+                                <img src="@category.Picture" width="300" height="150" alt="@category.Name" />
+                                <small><strong>@category.Name</strong></small>
+                            </a>
+                        }
+                    }
+                </div>
+            </div>
+            <hr />
+            <div class="products mt-3" style="display: none">
+                <div class="row align-items-center justify-content-between my-2">
+                    <div class="col-lg-6">
+                        <div class="page-title mb-0">Products</div>
+                    </div>
+                </div>
+                <div id="productsContainer" id="searchResults"></div>
+            </div>
+
+            <hr />
+
+            <div class="product__details mt-3"></div>
+        </div>
+
+
+
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function ()
+        {
+            function enableDragScroll($element)
+            {
+                let isDown = false;
+                let startX, scrollLeft;
+
+                $element.on('mousedown', function (e)
+                {
+                    isDown = true;
+                    $element.addClass('active');
+                    startX = e.pageX - $element.offset().left;
+                    scrollLeft = $element.scrollLeft();
+                });
+
+                $element.on('mouseleave mouseup', function ()
+                {
+                    isDown = false;
+                    $element.removeClass('active');
+                });
+
+                $element.on('mousemove', function (e)
+                {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - $element.offset().left;
+                    const walk = (x - startX) * 2;
+                    $element.scrollLeft(scrollLeft - walk);
+                });
+            }
+
+            function initializeDragScroll()
+            {
+                enableDragScroll($('.categories__list'));
+                enableDragScroll($('.products__list'));
+            }
+
+            function performAjaxRequest(url, data, successCallback, errorCallback)
+            {
+                $.ajax({
+                    url: url,
+                    type: 'GET',
+                    data: data,
+                    success: successCallback,
+                    error: errorCallback || function (xhr, status, error)
+                    {
+                        console.error('Ajax error:', error);
+                    }
+                });
+            }
+
+            function handleCategoryClick()
+            {
+                $('.category__card').on('click', function ()
+                {
+                    const categoryId = $(this).data('category-id');
+
+                    $(".products").css("display", "block");
+                    $('.category__card').removeClass('active');
+                    $(this).addClass('active');
+
+                    performAjaxRequest(
+                        '@Url.Action("GetProductsByCategoryId", "Warehouses")',
+                        { categoryId: categoryId },
+                        function (response)
+                        {
+                            $('#productsContainer').html(response);
+                            $('#productsContainer .products__list').css("display", "flex");
+                        }
+                    );
+                });
+            }
+
+            function handleProductClick()
+            {
+                $(document).on('click', '.product__card', function ()
+                {
+                    const productId = $(this).data('product-id');
+                    const warehouseId = @warehouseId;
+
+                    $('.product__card').removeClass('active');
+                    $(this).addClass('active');
+
+                    performAjaxRequest(
+                        '@Url.Action("GetAssignedWarehouseStockByProductId", "Warehouses")',
+                        { warehouseId: warehouseId, productId: productId },
+                        function (response)
+                        {
+                            $('.product__details').html(response).css("display", "block");
+                        }
+                    );
+                });
+            }
+
+            function handleSearch()
+            {
+                $('#searchText').on('input', function ()
+                {
+                    const searchText = $(this).val();
+                    const activeCategoryId = $('.category__card.active').data('category-id') || null;
+
+                    const requestData = { searchText: searchText };
+                    if (activeCategoryId)
+                    {
+                        requestData.categoryId = activeCategoryId;
+                    }
+
+                    if (searchText.length > 0)
+                    {
+                        performAjaxRequest(
+                            '@Url.Action("GetProductsByCategoryId", "Warehouses")',
+                            requestData,
+                            function (response)
+                            {
+                                $(".products").css("display", "block");
+                                $('#productsContainer').html(response);
+                                $('#productsContainer .products__list').css("display", "flex");
+                            }
+                        );
+                    } else
+                    {
+                        $('#productsContainer').empty();
+                    }
+                });
+            }
+
+
+
+            function initializeEventHandlers()
+            {
+                initializeDragScroll();
+                handleCategoryClick();
+                handleProductClick();
+                handleSearch();
+            }
+
+            initializeEventHandlers();
+        });
+    </script>
+}

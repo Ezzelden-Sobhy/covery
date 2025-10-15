@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "LXEhFQjNmAjvBxQuI3TtcAaI0Z2mxLrmaunQQqGIEHU=",
+  "Source": "API",
+  "BasePath": "_content/API",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "API/wwwroot",
+      "Source": "API",
+      "ContentRoot": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/wwwroot/",
+      "BasePath": "_content/API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

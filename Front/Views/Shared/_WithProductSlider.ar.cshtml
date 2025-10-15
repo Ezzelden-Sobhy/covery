@@ -1,0 +1,19 @@
+﻿@using Application.ViewModels.HomePage
+@model IEnumerable<SectionProductLightVM>
+
+<div>
+    <div class="d-flex align-items-center justify-content-between">
+        <div class="heading">
+            <h2 class="mb-0"> مع المنتج</h2>
+        </div>
+    </div>
+    <div class="products__slider--ar">
+        @foreach (var product in Model)
+        {
+            <div class="py-30">
+                <partial name="_ProductCard.ar" model="product" />
+
+            </div>
+        }
+    </div>
+</div>

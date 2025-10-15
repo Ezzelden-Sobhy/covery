@@ -1,0 +1,90 @@
+﻿@using Application.ViewModels
+@using Application.ViewModels.TopFilter
+@model ProductPageDto
+
+
+
+
+@if(Model.Products != null && Model.Products.Any())
+{
+    <div class="top__filter p-20 rounded-sm d-flex gap-30 flex-wrap align-items-center justify-content-between">
+        @* <div class="fw-semibold">
+                    Showing @Model.CurrentPage of @(Math.Ceiling((double)Model.Total / Model.PageSize.Value)) pages (@Model.Total items)
+        </div> *@
+        <button class="bg-transparent p-0 border-0 d-xl-none d-flex gap-10 align-items-center" id="btnFilter"><i class="fa-solid fa-filter"></i> <span>Filters</span></button>
+        <form id="filterForm" method="get">
+            <div class="d-flex gap-20">
+                <div class="d-flex align-items-center gap-10">
+                    <div>Sort By</div>
+                    <select class="form-select text-third" name="sortBy" asp-for="SortBy" onchange="submitForm()">
+                        <option value="@SortBy.Arranged">Arranged</option>
+                        <option value="@SortBy.PriceLowToHigh">Price: Low to High</option>
+                        <option value="@SortBy.PriceHighToLow">Price: High to Low</option>
+                        <option value="@SortBy.Newest">Newest</option>
+                        <option value="@SortBy.Oldest">Oldest</option>
+                    </select>
+                </div>
+                <div class="d-flex align-items-center gap-10">
+                    <div>Display</div>
+                    <select class="form-select text-third" name="PageSize" asp-for="PageSize" onchange="submitForm()">
+                        @foreach (var size in Model.AvailablePageSizes)
+                        {
+                            if (size == Model.PageSize)
+                            {
+                                <option value="@size" selected>@size PER PAGE</option>
+                            }
+                            else
+                            {
+                                <option value="@size">@size PER PAGE</option>
+                            }
+                        }
+                    </select>
+                </div>
+            </div>
+            <input type="hidden" name="catIds" value="@string.Join(",", ViewBag.catIds ?? new List<int>())" />
+            <input type="hidden" name="setId" value="@ViewBag.setId" />
+            <input type="hidden" name="search" value="@ViewBag.Search" />
+            <input type="hidden" name="t" value="@ViewBag.t" />
+
+        </form>
+    </div>
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+    function submitForm()
+    {
+        document.getElementById("filterForm").submit();
+    }
+</script>

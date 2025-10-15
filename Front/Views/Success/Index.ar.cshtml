@@ -1,0 +1,29 @@
+﻿@using Application.ViewModels.Order
+@using Domain.Models.Order
+@model OrderVM
+
+@{
+    ViewData["title"] = "تم النجاح";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency as string ?? "جنيه";
+    var language = ViewBag.language ?? "ar";
+}
+
+
+<div class="success__page">
+    <div class="container-fluid align-items-center px-lg-60 px-md-30 px-20">
+        <div class="align-items-center justify-content-center text-center mt-10">
+            <img src="~/images/success.svg" width="135" height="135" alt="success" />
+            <div class="heading">
+                <h1 class="fw-bold text-capitalize my-10">تم تنفيذ طلبك بنجاح</h1>
+            </div>
+            <p>نشكرك على اختيارك لـ Covery Egypt! استمتع بشرائك.</p>
+        </div>
+
+        <partial name="_TrackOrder.ar" model="Model" />
+
+        <div class="align-items-center justify-content-center text-center mb-10">
+            <a asp-action="Index" asp-controller="Home" asp-route-language="ar" class="btn btn-primary fw-semibold">العودة الي الرئيسية</a>
+        </div>
+    </div>
+</div>

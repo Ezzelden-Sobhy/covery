@@ -1,0 +1,335 @@
+﻿@using Application.ViewModels.Attributes
+@using Domain.Models.ProductAttributes
+@model ProductAttributeCombinationViewModel
+
+@{
+    ViewData["Title"] = "Edit";
+    ViewData["Main"] = "Products";
+}
+<style>
+    .choose__sizes .custom__radio, .choose__colors .custom__radio, .choose__attributes .custom__radio {
+         min-width: unset !important; 
+         max-width: unset !important; 
+         min-height: unset !important; 
+         max-height: unset !important; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .choose__sizes .custom__radio label, .choose__colors .custom__radio label, .choose__attributes .custom__radio label {
+        min-width: unset !important;
+        max-width: unset !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        background: #999;
+        cursor: pointer;
+        position: relative;
+        transition: .1s all ease-in-out;
+        padding: 10px;
+    }
+</style>
+
+<div class="content-wrapper">
+    <div class="page-title mb-4">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+    </div>
+    <div class="card main-card w-100">
+        <div class="card-body">
+            <form asp-action="Edit" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group row">
+                    <label asp-for="CombinationValuesNames" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="CombinationValuesNames" class="form-control" />
+                        <small><span asp-validation-for="CombinationValuesNames" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                
+                <div class="form-group row">
+                    <label asp-for="SKU" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="SKU" class="form-control" />
+                        <small><span asp-validation-for="SKU" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                @Html.HiddenFor(m => m.ProductId)
+                @Html.HiddenFor(m => m.Id)
+
+                @if (Model.ProductAttributeMappings != null || Model.ProductAttributeMappings.Any())
+                  {
+                     @foreach (var mapping in Model.ProductAttributeMappings)
+                {
+                    <div class="form-group">
+                        @switch (mapping.AttributeType)
+                        {
+                            case AttributeType.Size:
+                                <div class="form-group row">
+                                        <label class="col-xl-2 col-lg-3 col-form-label">Choose @mapping.ProductAttribute.EnName</label>
+                                    <div class="col-xl-10 col-lg-9">
+                                            <div class="d-flex flex-wrap align-items-center choose__sizes" data-toggle="buttons">
+                                            @foreach (var value in mapping.AttributeValues)
+                                            {
+                                                var isChecked = Model.SelectedAttributeValueIds.Contains(value.Id) ? "active" : "";
+                                                var isSelected = Model.SelectedAttributeValueIds.Contains(value.Id) ? "checked" : "";
+
+                                                <div class="custom__radio">
+                                                        <input type="radio" class="d-none attribute-radio" name="SelectedSizeId_@mapping.Id"
+                                                               value="@value.Id" id="size_@value.Id" autocomplete="off" @isSelected />
+                                                        <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill  @isChecked" for="size_@value.Id">
+                                                            @value.EnName
+                                                        </label>
+                                                </div>
+                                               
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                break;
+
+                            case AttributeType.ColorSquares:
+                                    <div class="form-group row">
+                                        <label class="col-xl-2 col-lg-3 col-form-label">Choose Color</label>
+                                        <div class="col-xl-10 col-lg-9">
+                                            <div class="d-flex flex-wrap align-items-center choose__colors">
+                                            @foreach (var value in mapping.AttributeValues)
+                                            {
+                                                var isChecked = Model.SelectedAttributeValueIds.Contains(value.Id) ? "active" : "";
+                                                var isSelected = Model.SelectedAttributeValueIds.Contains(value.Id) ? "checked" : "";
+
+
+                                                    <div class="custom__radio">
+                                                        <input type="radio" name="SelectedColorId_@mapping.Id" value="@value.Id" id="color_@value.Id" class="d-none attribute-radio" @isSelected />
+                                                        <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill @isChecked" for="color_@value.Id" style="background-color: @value.Color;">
+                                                        </label>
+                                                    </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                break;
+
+                            case AttributeType.ImageSquares:
+                                    <div class="form-group row">
+                                        <label class="col-xl-2 col-lg-3 col-form-label">Choose @mapping.ProductAttribute.EnName</label>
+                                        <div class="col-xl-10 col-lg-9">
+                                            <div class="d-flex flex-wrap align-items-center choose__attributes">
+                                            @foreach (var value in mapping.AttributeValues)
+                                            {
+                                                var isChecked = Model.SelectedAttributeValueIds.Contains(value.Id) ? "active" : "";
+                                                var isSelected = Model.SelectedAttributeValueIds.Contains(value.Id) ? "checked" : "";
+
+                                                <div class="custom__radio">
+                                                        <input type="radio" name="SelectedAttributeId_@mapping.Id" value="@value.Id" id="image_@value.Id" class="d-none attribute-radio" @isSelected />
+                                                        <label class="d-flex align-items-center justify-content-center fw-bold rounded-pill @isChecked" for="image_@value.Id">
+                                                            <img src="@Config.AssetsURL@value.Picture?w=50&h=50&mode=crop&scale=both&quality=70" alt="@value.EnName" class="rounded-pill " width="50" height="50" />
+                                                        </label>
+                                                    </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                break;
+
+                            case AttributeType.Dropdown:
+                                <div class="form-group row">
+                                    <label class="col-xl-2 col-lg-3 col-form-label">Choose @mapping.ProductAttribute.EnName</label>
+                                    <div class="col-xl-10 col-lg-9">
+                                            <select class="form-control attribute-select" name="SelectedDropdownId_@mapping.Id">
+                                                <option value="">Select</option>
+                                                @foreach (var value in mapping.AttributeValues)
+                                                 {
+                                                    if (Model.SelectedAttributeValueIds.Contains(value.Id))
+                                                    {
+                                                        <option value="@value.Id" selected="selected">@value.EnName</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="@value.Id">@value.EnName</option>
+                                                    }
+                                                 }
+                                            </select>
+                                        </div>
+                                </div>
+                                break;
+
+                            default:
+                                break;
+                        }
+                    </div>
+                }
+                 }
+                <!-- Hidden inputs container -->
+                <div id="selectedAttributeValues"></div>
+
+
+                <div class="form-group row">
+                    <label asp-for="Price" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Price" class="form-control" />
+                        <small><span asp-validation-for="Price" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+
+
+                <div class="form-group  row">
+                    <label asp-for="Published" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="Published" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="Published"></label>
+                        </label>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-end">
+                    <input type="submit" class="btn btn-primary" value="Save" />
+                    <a asp-action="Index" asp-route-productId="@Model.ProductId" class="btn btn-secondary d-inline-block ml-3">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        function collectSelectedValues() {
+            var selectedValues = [];
+
+            $('input[type="radio"].attribute-radio:checked').each(function () {
+                selectedValues.push($(this).val());
+            });
+
+            $('select.attribute-select').each(function () {
+                var selectedValue = $(this).val();
+                if (selectedValue && selectedValue.trim() !== "") {
+                    selectedValues.push(selectedValue);
+                }
+            });
+
+            $('#selectedAttributeValues input').remove();
+
+            selectedValues.forEach(function (value) {
+                $('<input>').attr({
+                    type: 'hidden',
+                    name: 'SelectedAttributeValueIds',
+                    value: value
+                }).appendTo('#selectedAttributeValues');
+            });
+        }
+
+        collectSelectedValues();
+
+        $(document).on('click', '.custom__radio label', function (e) {
+            e.preventDefault();
+            var $label = $(this);
+            var $radio = $('#' + $label.attr('for'));
+
+            if ($radio.prop('checked')) {
+                $radio.prop('checked', false);
+            }
+            else {
+                var $group = $label.closest('.d-flex');
+                $group.find('input[type="radio"]').prop('checked', false);
+                $radio.prop('checked', true);
+            }
+
+            collectSelectedValues();
+        });
+
+        $('select.attribute-select').on('change', collectSelectedValues);
+    });
+
+</script>
+
+@* <style>
+
+    .btn-group-toggle .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn-group-toggle .btn.active {
+            background-color: #007bff;
+            color: #fff;
+            border-color: #007bff;
+        }
+
+    .choose__colors .btn {
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border-radius: 50%;
+        border: 2px solid transparent;
+    }
+
+        .choose__colors .btn.active {
+            border-color: #007bff;
+        }
+
+    .choose__attributes .btn {
+        width: 60px;
+        height: 60px;
+        padding: 0;
+        border-radius: 50%;
+        border: 2px solid transparent;
+    }
+
+        .choose__attributes .btn.active {
+            border-color: #007bff;
+        }
+
+    .choose__sizes .btn {
+        padding: 10px 20px;
+        border-radius: 50px;
+    }
+
+        .choose__sizes .btn.active {
+            background-color: #007bff;
+            color: #fff;
+            border-color: #007bff;
+        }
+
+    .rounded-pill {
+        cursor: pointer;
+    }
+
+        .rounded-pill img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+</style> *@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

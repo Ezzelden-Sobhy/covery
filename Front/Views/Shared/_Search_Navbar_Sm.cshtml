@@ -1,0 +1,36 @@
+﻿@using Application.ViewModels.Enums
+@inject ICategoryService _categoryService
+
+@{
+    var categorySearch = await _categoryService.GetTopCategoryAsync("en", TopCategory.IncludeInSearch);
+    var searchValue = Context.Request.Query["search"].ToString();
+
+}
+
+
+
+<form class="d-lg-none d-flex position-relative bg-white rounded-pill ps-15" method="get"
+      asp-action="Index" asp-controller="Products" role="search" onsubmit="return validateSearch()">
+    @if (categorySearch != null && categorySearch.Any())
+    {
+        <select class="border-0 bg-transparent py-15" name="catIds">
+            <option value="">All</option>
+            @foreach (var item in categorySearch)
+            {
+                <option value="@item.Id">@item.Name</option>
+            }
+        </select>
+        <span class="line"></span>
+        <div class="position-relative">
+            <input id="searchInput" class="border-0 bg-transparent py-15 ps-15 w-100" type="search"
+                   name="search" placeholder="Search" aria-label="Search" value="@searchValue"/>
+            <!-- Error message-->
+            <span id="searchError" class="text-danger d-block" style="display:none;"></span>
+        </div>
+        <button
+            class="btn__search d-flex align-items-center justify-content-center rounded-pill bg-primary position-absolute p-0 border-0"
+            type="submit">
+            <img src="~/images/search.svg" alt="search" width="22"/>
+        </button>
+    }
+</form>

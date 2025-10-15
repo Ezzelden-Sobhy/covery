@@ -1,0 +1,136 @@
+﻿@using Application.ViewModels
+@using Application.ViewModels.Enums
+@inject ICategoryService _categoryService
+@inject IConfigurationService _configurationService;
+
+@{
+    var categories = await _categoryService.GetTopCategoryAsync("ar", TopCategory.IncludeInFooter);
+    var configuration = await _configurationService.GetConfigurationWebAsync("ar");
+}
+
+<footer class="footer pt-50 pb-30 text-white">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="d-flex flex-wrap gap-30 justify-content-between">
+            <div class="intro__footer">
+                <a asp-action="Index" asp-controller="Home" asp-route-language="ar">
+                    <img src="~/images/covery.svg" width="195" class="logo" alt="covery" />
+                </a>
+                <div class="desc mt-15">
+                    @if (configuration != null)
+                    {
+                        @if (!string.IsNullOrEmpty(configuration.FooterBrief))
+                        {
+                            <p class="mb-0">
+                                @configuration.FooterBrief
+                            </p>
+                        }
+
+                    }
+                </div>
+            </div>
+            <div>
+                <div class="fw-bold">
+                    الصفحات
+                </div>
+                <div class="links d-flex flex-column gap-20 mt-30">
+                    <a asp-action="Index" asp-controller="Home" asp-route-language="ar">الرئيسية</a>
+                    @if (categories != null || categories.Any())
+                    {
+                        foreach (var item in categories)
+                        {
+                            <a asp-action="Products" asp-controller="Products" asp-route-language="en" asp-route-categoryId="@item.Id">@item.Name</a>
+                        }
+                    }
+                </div>
+            </div>
+            <div>
+                <div class="fw-bold">
+                    خدمة العملاء
+                </div>
+                <div class="links d-flex flex-column gap-20 mt-30">
+                    <a asp-action="Index" asp-controller="AboutUs" asp-route-language="ar">معلومات عنا</a>
+                    <a asp-action="Index" asp-controller="RefundPolicy" asp-route-language="ar">سياسة الاستبدال والاسترجاع</a>
+                    <a asp-action="Index" asp-controller="PrivacyPolicy" asp-route-language="ar">سياسة الخصوصية</a>
+                    <a asp-action="Index" asp-controller="ContactUs" asp-route-language="ar">اتصل بنا</a>
+                </div>
+            </div>
+            <div class="intro__footer">
+                <div class="fw-bold">
+                    تواصل معانا
+                </div>
+                @if (configuration != null)
+                {
+                    <div class="links d-flex flex-column gap-20 mt-30">
+                        @if (!string.IsNullOrEmpty(configuration.PhoneNumber))
+                        {
+                            <div class="d-flex align-items-center gap-15">
+                                <img src="~/images/phone.svg" width="24" alt="phone" />
+                                <a href="tel:@configuration.PhoneNumber" dir="ltr">@configuration.PhoneNumber</a>
+                            </div>
+                        }
+                        @if (!string.IsNullOrEmpty(configuration.DefaultEmail))
+                        {
+                            <div class="d-flex align-items-center gap-15">
+                                <img src="~/images/email.svg" width="24" alt="phone" />
+                                <a href="mailto:@configuration.DefaultEmail">
+                                    @configuration.DefaultEmail
+                                </a>
+                            </div>
+                        }
+                        @if (!string.IsNullOrEmpty(configuration.Location))
+                        {
+                            <div class="d-flex align-items-center gap-15">
+                                <img src="~/images/location.svg" width="24" alt="phone" />
+                                <span>@configuration.Location </span>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+            <div>
+                <div class="fw-bold">
+                    اشترك
+                </div>
+                <partial name="_Subscribe.ar" model="new SubscriberVM()" />
+
+                <div class="mt-30">
+                    <img src="~/images/payment-methods.png" alt="payment methods" class="img-fluid" />
+                </div>
+                <div class="fw-bold mt-30">التواصل الاجتماعي</div>
+
+
+                @if (configuration != null)
+                {
+                    <div class="d-flex flex-wrap gap-15 mt-15 social__media">
+                        @if (!string.IsNullOrEmpty(configuration.Facebook))
+                        {
+                            <a href="@configuration.Facebook" target="_blank">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        }
+                        @if (!string.IsNullOrEmpty(configuration.Twitter))
+                        {
+                            <a href="@configuration.Twitter" target="_blank">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        }
+                        @if (!string.IsNullOrEmpty(configuration.Instagram))
+                        {
+                            <a href="@configuration.Instagram" target="_blank">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        }
+                        @if (!string.IsNullOrEmpty(configuration.LinkedIn))
+                        {
+                            <a href="@configuration.LinkedIn" target="_blank">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        }
+                    </div>
+                }
+
+
+            </div>
+        </div>
+    </div>
+</footer>

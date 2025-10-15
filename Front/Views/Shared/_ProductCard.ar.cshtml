@@ -1,0 +1,177 @@
+﻿@using Application.ViewModels.HomePage
+@model SectionProductLightVM?
+
+@{
+    var enableCart = await _configurationService.EnableCartAsync();
+    var favouriteActive = (Model is { IsFavorite: true } ? "active" : "");
+    var favouriteTooltip = (Model is { IsFavorite: true } ? "Remove from Favorite" : "Add To Favorite");
+    var addToCartActive = (Model is { IsInCart: true } ? "bg-primary" : "bg-secondary");
+    var addToCart = (Model is { IsInCart: true } ? "Remove From Cart" : "Add To Cart");
+    var disableBuyButton = Model?.DisableBuyButton ?? false;
+    var disableFavlistButton = Model?.DisableFavlistButton ?? false;
+    var language = Html.Language();
+    var currency = await _configurationService.GetCurrencyAsync(language);
+}
+
+@if (Model != null)
+{
+    <div
+        class="product__card position-relative p-15 rounded border border-light h-100 d-flex flex-column justify-content-between">
+        @if (!disableFavlistButton)
+        {
+            <button class="btn__fovarite position-absolute @(favouriteActive)" data-bs-toggle="tooltip"
+                    data-bs-title="@(favouriteTooltip)" data-product-id="@Model.Id"
+                    onclick="toggleFavorite(this)"></button>
+        }
+
+        <a asp-action="ProductDetails" asp-controller="Products" asp-route-language="ar" asp-route-Id="@Model.Id"
+           class="d-block text-black text-decoration-none">
+            @if (!string.IsNullOrWhiteSpace(Model.Picture))
+            {
+                <img src="@($"{Model.Picture}?w=292&h=292&mode=crop&scale=both&quality=70")"
+                     class="img-fluid rounded w-100" alt="@Model.Name"/>
+            }
+
+            <div class="d-flex align-items-center justify-content-between gap-10 text-grey category__rate mt-25">
+                <div class="d-flex overflow-hidden gap-5 text-sm">
+                    @if (Model.CategoryName != null && Model.CategoryName.Any())
+                    {
+                        @foreach (var Item in Model.CategoryName)
+                        {
+                            <span class="badge text-bg-light">
+                                @Item
+                            </span>
+                        }
+                    }
+                </div>
+
+                <div class="rate d-flex align-items-center gap-5">
+                    <img src="~/images/star.svg" alt="star" width="15"/>
+                    <span>(@Model.Rating)</span>
+                </div>
+            </div>
+
+            <div class="product__name mt-10">
+                @Model.Name
+            </div>
+
+            <div class="price fw-bold text-end" dir="rtl">
+                @if (Model.OldPrice.HasValue)
+                {
+                    <span class="text-muted"><sub><del>@Model.OldPrice.Value.ToString("0.00") @currency</del></sub></span>
+                }
+                <span>@($"{Model.ProductPrice:0.00} {currency}")</span>
+            </div>
+        </a>
+
+        @if (Model.AvailableInStock)
+        {
+            @if (Model.HasProductAttributesCombine)
+            {
+                <a asp-action="ProductDetails" asp-controller="Products" asp-route-language="ar"
+                   asp-route-Id="@Model.Id"
+                   class="bg-primary text-black border-0 d-flex align-items-center justify-content-between gap-5 fw-semibold p-20 mx-auto rounded-pill mt-20 w-100 text-decoration-none">
+                    @_localizer["Select Option"]
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            }
+            else if (enableCart && !disableBuyButton)
+            {
+                <button
+                    class="btn__cart border-0 d-flex align-items-center justify-content-center @(addToCartActive) gap-5 fw-semibold p-20 mx-auto rounded-pill mt-20 w-100"
+                    onclick="addToCart(this)" data-product-id="@Model.Id">
+                    <img src="~/images/cart.svg" alt="cart" width="16"/>
+                    <span>@_localizer["Add To Cart"]</span>
+                </button>
+            }
+        }
+        else
+        {
+            <div class="alert alert-info mb-0 mt-25 w-100 text-center">
+                @_localizer["Out of stock"]
+            </div>
+        }
+
+
+    </div>
+}
+
+
+
+
+<script>
+
+
+    function addToCart(button) {
+        var productId = $(button).data('product-id');
+        var model = {
+            ProductId: productId,
+        };
+
+        $.ajax({
+            type: "POST",
+            url: '@Url.Action("AddToCart", "Cart")',
+            contentType: "application/json; charset=utf-8",
+            data: JSON.stringify(model),
+            success: function (response) {
+                toastr.options = {
+                    "closeButton": true,
+                    "progressBar": true,
+                    "timeOut": "3000",
+                    "extendedTimeOut": "1000",
+                    "showDuration": "300",
+                    "hideDuration": "1000",
+                    "positionClass": "toast-top-right",
+                    "toastClass": "custom-toast" // Apply custom class here
+
+                };
+
+                if (response.Result === "Success") {
+                    toastr.success('تم تحديث السلة بنجاح!', 'تم بنجاح');
+                    updateCartCount();
+                } else if (response === "UserNotAuthenticated") {
+                    toastr.warning('يرجى تسجيل الدخول لإضافة العناصر إلى السلة.', 'مطلوب تسجيل الدخول');
+                } else if (response === "InvalidData") {
+                    toastr.error('البيانات غير صالحة. يرجى التحقق من اختيارك.', 'بيانات غير صالحة');
+                } else {
+                    toastr.error('فشل في إضافة المنتج إلى السلة.', 'خطأ');
+                }
+            },
+            error: function (xhr, status, error) {
+                console.log('Error status:', status);
+                console.log('Error thrown:', error);
+                console.log('Response Text:', xhr.responseText);
+                console.log('Status Code:', xhr.status);
+                toastr.error('حدث خطأ في معالجة طلبك. حاول مرة أخرى لاحقًا.', 'خطأ');
+            }
+        });
+    }
+
+
+    function toggleFavorite(button) {
+        var productId = $(button).data('product-id');
+
+        $.ajax({
+            type: "POST",
+            url: '@Url.Action("ChangeFavoriteStatus", "Products")',
+            data: {Id: productId},
+            success: function (response) {
+                if (response.success) {
+                    $(button).toggleClass('active');
+                    var isActive = $(button).hasClass('active');
+                    var tooltip = isActive ? 'Remove from Favorite' : 'Add To Favorite';
+                    $(button).attr('data-bs-title', tooltip);
+                    $(button).tooltip('hide').attr('data-bs-original-title', tooltip).tooltip('show');
+                } else if (response === "UserNotAuthenticated") {
+                    toastr.warning('يرجى تسجيل الدخول لإضافة المنتج إلى المفضلات.', 'مطلوب تسجيل الدخول');
+                }
+            },
+            error: function () {
+                alert('There was an error processing your request.');
+            }
+        });
+    }
+
+
+</script>
+

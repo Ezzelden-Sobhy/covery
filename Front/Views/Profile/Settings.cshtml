@@ -1,0 +1,38 @@
+﻿@using Domain.Models.Constants
+@model Application.ViewModels.Users.UserSettingsVm?
+@{
+    ViewData["title"] = "Settings";
+    ViewData["MenuFooter"] = "true";
+}
+
+<div class="profile__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu" />
+            </div>
+            <div class="col-lg-9">
+                <div class="d-flex flex-column gap-20">
+
+                    <form asp-controller="Profile" asp-action="Settings" method="post">
+                        <div class="d-flex flex-wrap gap-20 align-items-center justify-content-between p-50 border border-light rounded-sm">
+                            <div>
+                                <span class="fw-medium">Language</span>
+                                <br />
+                                <span class="text-grey">Select your language</span>
+                            </div>
+                            <select class="form-select" asp-for="Language" asp-items="@Html.GetEnumSelectList<LanguageType>()"  name="language" onchange="this.form.submit()">
+                            </select>
+                        </div>
+                    </form>
+                 
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+

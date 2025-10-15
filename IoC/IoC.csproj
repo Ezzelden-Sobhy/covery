@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="AutoMapper" Version="13.0.1" />
+		<PackageReference Include="DataTables.AspNet.AspNetCore" Version="2.0.2" />
+        <PackageReference Include="HtmlSanitizer" Version="8.1.870" />
+		<PackageReference Include="Imageflow.AllPlatforms" Version="0.12.0" />
+		<PackageReference Include="Imageflow.NativeRuntime.osx-arm64" Version="2.1.0-rc11" />
+		<PackageReference Include="Imageflow.Net" Version="0.13.2" />
+        <PackageReference Include="Imageflow.Server" Version="0.8.3" />
+        <PackageReference Include="Imageflow.Server.HybridCache" Version="0.8.3" />
+        <PackageReference Include="JqueryDataTables.ServerSide.AspNetCoreWeb" Version="4.0.0" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.Facebook" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="8.0.8" />
+        
+
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application\Application.csproj" />
+    </ItemGroup>
+</Project>

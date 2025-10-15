@@ -1,0 +1,268 @@
+﻿@using Domain.Models.Constants
+<a asp-controller="Home" asp-action="Index" asp-route-embassyId="" class="logo">
+    <img src="@Config.BaseS3URL/images/shared/logo.svg" alt="Logo">
+</a>
+<div class="sidebar">
+    <div class="sidebar-scroll">
+        <ul class="sidebar-menu">
+            <li class="@(Html.Controller().ToLower() == "home"? "active":"")">
+               
+            @if (User.IsInRole("Admin"))
+            {
+
+                <li class="@Html.IsSelected("Configurations,Users,ErrorMessages ",  "Index,Edit,Create")">
+                    <a href="javascript:void(0)" class="has-arrow">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Settings</span>
+                    </a>
+                    <ul>
+
+                        <li class="@Html.IsSelected("Configurations", "Index,Edit,Create")"> <a asp-controller="Configurations" asp-action="Index"> <span>Configurations</span></a> </li>
+
+                        <li class="@Html.IsSelected("CustomNotifications", "Index,Edit,Create")">
+                            <a asp-controller="CustomNotifications" asp-action="Index">
+                                <span>Custom Notifications</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="Nationalities" asp-action="Index">
+                                <span>Nationalities</span>
+                            </a>
+                        </li>
+
+                     
+
+                        <li>
+                            <a asp-controller="States" asp-action="Index">
+                                <span>States</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="City" asp-action="Index">
+                                <span>Cities</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="TaxCategories" asp-action="Index">
+                                <span>Tax Category</span>
+                            </a>
+                        </li>
+
+                        <li class="@(Html.GetId("blockType") == BlockType.AboutUs.ToString() ?"active":"" )">
+                            <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.AboutUs">
+                                <span>@_localizer[BlockType.AboutUs.DisplayName()]</span>
+                            </a>
+                        </li>
+                        <li class="@(Html.GetId("blockType") == BlockType.Contactus.ToString() ?"active":"" )">
+                            <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.Contactus">
+                                <span>@_localizer[BlockType.Contactus.DisplayName()]</span>
+                            </a>
+                        </li>
+                        <li class="@(Html.GetId("blockType") == BlockType.PrivacyPolicy.ToString() ?"active":"" )">
+                            <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.PrivacyPolicy">
+                                <span>@_localizer[BlockType.PrivacyPolicy.DisplayName()]</span>
+                            </a>
+                        </li>
+                        <li class="@(Html.GetId("blockType") == BlockType.RefundPolicy.ToString() ?"active":"" )">
+                            <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.RefundPolicy">
+                                <span>@_localizer[BlockType.RefundPolicy.DisplayName()]</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:void(0)" class="has-arrow">
+                                <i class="aria-hidden="true"></i><span>Emails Template</span>
+                            </a>
+                            <ul>
+                                <li class="@(Html.GetId("blockType") == BlockType.ForgotPassword.ToString() ? "active" : "")">
+                                    <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.ForgotPassword">
+                                        <span>@_localizer[BlockType.ForgotPassword.DisplayName()]</span>
+                                    </a>
+                                </li>
+                                <li class="@(Html.GetId("blockType") == BlockType.SendOTP.ToString() ? "active" : "")">
+                                    <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.SendOTP">
+                                        <span>@_localizer[BlockType.SendOTP.DisplayName()]</span>
+                                    </a>
+                                </li>
+                                <li class="@(Html.GetId("blockType") == BlockType.FeedbackEmailToAdmin.ToString() ? "active" : "")">
+                                    <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.FeedbackEmailToAdmin">
+                                        <span>@_localizer[BlockType.FeedbackEmailToAdmin.DisplayName()]</span>
+                                    </a>
+                                </li>
+                                <li class="@(Html.GetId("blockType") == BlockType.FeedbackEmailToUser.ToString() ? "active" : "")">
+                                    <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.FeedbackEmailToUser">
+                                        <span>@_localizer[BlockType.FeedbackEmailToUser.DisplayName()]</span>
+                                    </a>
+                                </li>
+                                <li class="@(Html.GetId("blockType") == BlockType.NotifyUserForPayment.ToString() ? "active" : "")">
+                                    <a asp-controller="Blocks" asp-action="Index" asp-route-blockType="@BlockType.NotifyUserForPayment">
+                                        <span>@_localizer[BlockType.NotifyUserForPayment.DisplayName()]</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="@Html.IsSelected("Users", "Index,Edit,Create")">
+                            <a asp-controller="Users" asp-action="Index" >
+                                <span>
+                                    Manage Users
+                                </span>
+                            </a>
+                        </li>
+
+
+
+                    </ul>
+                </li>
+                
+                <li >
+                    <a href="javascript:void(0)" class="has-arrow">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Odoo Settings</span>
+                    </a>
+                    <ul>
+                        <li>
+                            <a asp-controller="OdooAttributes" asp-action="Index">
+                                <span>Odoo Products Attributes</span>
+                            </a>
+                        </li>
+                     
+                        <li>
+                            <a asp-controller="OdooProducts" asp-action="Index">
+                                <span>Odoo Products List</span>
+                            </a>
+                        </li>
+                     
+                        <li>
+                            <a asp-controller="OdooCategories" asp-action="Index">
+                                <span>Odoo Categories List</span>
+                            </a>
+                        </li>
+                     
+                        <li>
+                            <a asp-controller="OdooShippingMethods" asp-action="Index">
+                                <span>Odoo Shipping Methods</span>
+                            </a>
+                        </li>
+                     
+                    </ul>
+                </li>
+
+                <li>
+                    <a asp-controller="HomeBanners" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i>  <span>Home Banners</span>
+                    </a>
+                </li>
+
+
+                <li >
+                    <a asp-controller="Brands" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i>  <span>Brands</span>
+                    </a>
+                </li>
+
+
+
+                <li>
+                    <a asp-controller="Categories" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i> <span>Our Categories</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="Products" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Our Products</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a asp-controller="ProductAttributes" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Product Attributes</span>
+                    </a>
+                </li>
+
+
+                <li >
+                    <a href="javascript:void(0)" class="has-arrow">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Product Review</span>
+                    </a>
+                    <ul>
+                        <li>
+                            <a asp-controller="ProductReviews" asp-action="Index">
+                                <span>Product Reviews</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a asp-controller="ReviewTips" asp-action="Index">
+                                <span>Review Advice</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+                
+               
+                <li class="@Html.IsSelected("Orders", "Details,Index")">
+                    <a asp-controller="Orders" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Orders</span>
+                    </a>
+                </li>
+                
+                <li class="@Html.IsSelected("ReturnOrderRequests", "Index")">
+                    <a asp-controller="ReturnOrderRequests" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Return Order Requests</span>
+                    </a>
+                </li>
+                <li class="@Html.IsSelected("Warehouses", "Index,Edit,Create,Details,AddProductToWarehouse")">
+                    <a asp-controller="Warehouses" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Warehouses</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Tips" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span> Product Tips</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Tags" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Tags</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Sections" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Sections</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="CouponCodes" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Coupon Codes</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Feedback" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Feedbacks</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Subscribers" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Subscribers</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Logs" asp-action="Index">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>Logs</span>
+                    </a>
+                </li>
+                <li>
+                    <a asp-controller="Logs" asp-action="SQS">
+                        <i class="fa  fa-gears" aria-hidden="true"></i><span>SQS Logs</span>
+                    </a>
+                </li>
+
+            }
+
+
+
+        </ul>
+    </div>
+</div>

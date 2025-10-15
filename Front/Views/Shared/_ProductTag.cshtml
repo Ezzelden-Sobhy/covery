@@ -1,0 +1,43 @@
+﻿@using Application.ViewModels.Category
+@model IEnumerable<SelectListVM>
+
+@if (Model != null && Model.Any())
+{
+    <div class="d-flex flex-wrap gap-10 mt-10 tag__filter">
+        @foreach (var item in Model)
+        {
+            <a asp-controller="Products" asp-action="Index" asp-route-t="@item.Id" class="text-decoration-none text-black text-sm tag__link">@item.Name</a>
+        }
+    </div>
+}
+else
+{
+    <div class="text-muted mt-10 tag__filter">No tags available</div>
+}
+
+
+
+
+
+<script>
+    $(document).ready(function ()
+    {
+        loadProductTags();
+
+        function loadProductTags()
+        {
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("GeProductTags", "Products")',
+                success: function (response)
+                {
+                    $('.tag__filter').html(response);
+                },
+                error: function (xhr, status, error)
+                {
+                    console.error("Error loading product tags: " + error);
+                }
+            });
+        }
+    });
+</script>

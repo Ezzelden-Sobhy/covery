@@ -1,0 +1,216 @@
+﻿@using Application.ViewModels.Order
+@using Data.Service
+@using Domain.Models.Order
+@model OrderVM
+@{
+    ViewData["title"] = "تتبع الطلب";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency as string ?? "جنيه مصري";
+}
+
+<div class="track__order py-50" dir="rtl">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-15">
+            <div class="heading">
+                <h1 class="mb-0">
+                    الطلب #@Model.Id
+                </h1>
+            </div>
+            <small class="bg-secondary rounded-pill px-10">@Model.CreatedOnUtc.ToString("dd MMM yyyy")</small>
+        </div>
+
+        @if (Model.OrderStatus == OrderStatus.Canceled)
+        {
+            <div class="alert alert-danger mt-30 text-center">
+                لقد تم إلغاء طلبك.
+            </div>
+        }
+        else if (Model.OrderStatus == OrderStatus.Returned || Model.OrderStatus == OrderStatus.Refund)
+        {
+            <div class="alert alert-danger mt-30 text-center">
+                تم استرجاع طلبك.
+            </div>
+        }
+
+        else if (Config.OrderTrackProcess(Model.OrderStatus))
+        {
+            <div class="track__process d-flex justify-content-between mt-50">
+                @{
+                    var statusIndex = (int)Model.OrderStatus - 1;
+                    var steps = new[] { "تم تقديم الطلب", "تم تأكيد الطلب", "جاري التوصيل", "تم التوصيل" };
+                }
+                @for (int i = 0; i < steps.Length; i++)
+                {
+                    <div class="item__process d-flex flex-column gap-10 align-items-center justfiy-content-center text-center @(i <= statusIndex ? "active" : "")">
+                        <div class="icon d-flex algin-items-center justify-content-center">
+                            <img src="~/images/@GetStatusImage(i, statusIndex)"
+                                 width="38" alt="@steps[i]" class="object-fit-contain" />
+                        </div>
+                        <div>@steps[i]</div>
+                    </div>
+                }
+            </div>
+
+            @* <div class="alert alert-info mt-30"> *@
+            @*     @GetStatusMessageAr(Model.OrderStatus) *@
+            @* </div> *@
+        }
+
+
+
+        <div class="mt-50">
+            <div class="heading">
+                <h2 class="mb-0">المنتجات (@Model.Items.Count)</h2>
+            </div>
+
+            <div class="d-flex flex-column gap-20 mt-30">
+                <div class="d-flex flex-column gap-15">
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="p-10 border border-light rounded-sm position-relative">
+                            <div class="row align-items-md-center align-items-end">
+                                <div class="col-md-4">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="bg-light rounded-sm">
+                                            @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                            {
+                                                <img alt="@item.ProductName" src="@item.Picture"
+                                                     class="object-fit-contain img-fluid rounded-sm"
+                                                     style="width: 120px; height: 120px; object-fit: contain;" />
+                                            }
+
+                                        </div>
+                                        <div>
+                                            <div class="fw-bold">@item.ProductName</div>
+                                            @if (!string.IsNullOrEmpty(item.CombinationValuesNames))
+                                            {
+                                                <div class="text-muted">
+                                                    @item.CombinationValuesNames
+                                                </div>
+                                            }
+                                            @if (item.CategoryName?.Any() == true)
+                                            {
+                                                <div class="text-muted">
+                                                    @string.Join(", ", item.CategoryName)
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-2 col-6">
+                                    <div>السعر</div>
+                                    <div class="fw-bold">
+                                        @item.Price.ToString("N2") @currency
+                                    </div>
+                                </div>
+
+                                <div class="col-md-2 col-6">
+                                    <div>الكمية</div>
+                                    @item.Quantity.ToString()
+                                </div>
+                                <div class="col-md-2">
+                                    <div>المجموع الفرعي</div>
+                                    <div class="fw-bold">
+                                        @item.TotalItemPrice.ToString("N2") @currency
+                                    </div>
+                                </div>
+                                <div class="col-md-2 text-center d-flex flex-column gap-10">
+                                    <a asp-action='ProductDetails' asp-controller='Products'
+                                       asp-route-language='ar' asp-route-Id="@item.ProductId"
+                                       class='btn btn-black'>تفاصيل المنتج</a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Summary Section -->
+        <div class="mt-50 border-top pt-30">
+            <div class="row justify-content-end">
+                <div class="col-md-4">
+                    <div class="d-flex flex-column gap-10">
+                        <h4>تفاصيل العنوان:</h4>
+
+                        <div class="">
+                            <div><b>الاسم:</b> @Model?.UserAddress?.Name</div>
+                            <div><b>رقم الهاتف:</b> @Model?.UserAddress?.MobileNumber</div>
+                            <div><b>المبنى:</b> @Model?.UserAddress?.Building</div>
+                            <div><b>المنطقة:</b> @Model?.UserAddress?.Area</div>
+                            <div><b>المدينة:</b> @Model?.UserAddress?.City?.EnName</div>
+                            <div><b>المحافظة:</b> @Model?.UserAddress?.State?.EnName</div>
+                            <div><b>الرمز البريدي:</b> @Model?.UserAddress?.PinCode</div>
+                            <div><b>ملاحظة:</b><br /> @Model?.UserAddress?.Note</div>
+                            <div><b>سطر العنوان:</b><br /> @Model?.UserAddress?.GetAddressDetails()</div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex flex-column gap-10">
+                        <div class="d-flex justify-content-between">
+                            <span>المجموع الفرعي:</span>
+                            <span>@Model.Subtotal.ToString("N2") @currency</span>
+                        </div>
+                        @if (Model.TotalPriceAfterDiscount != null && Model.TotalPriceAfterDiscount != 0 && Model.DiscountAmount != null && Model.DiscountAmount != 0)
+                        {
+                            <div class="d-flex justify-content-between">
+                                <span>السعر الإجمالي بعد الخصم:</span>
+                                <span>@Model.TotalPriceAfterDiscount.ToString("N2") @currency</span>
+                            </div>
+                        }
+                        @if (Model.DiscountAmount != null && Model.DiscountAmount != 0)
+                        {
+                            <div class="d-flex justify-content-between">
+                                <span>الخصم:</span>
+                                <span>-@Model.DiscountAmount.ToString("N2") @currency</span>
+                            </div>
+                        }
+                        <div class="d-flex justify-content-between">
+                            <span>الضريبة:</span>
+                            <span>@Model.VAT.ToString("N2") @currency</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span>التوصيل:</span>
+                            <span>@Model.DeliveryPrice.ToString("N2") @currency</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between fw-bold">
+                            <span>الإجمالي النهائي:</span>
+                            <span>@Model.GrandTotal.ToString("N2") @currency</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    string GetStatusImage(int stepIndex, int currentStatusIndex)
+    {
+        // Use same images as English version
+        var images = new[] {
+            "order-placed.svg",
+            "order-confirmed.svg",
+            "out-for-delivery.svg",
+            "delivered.svg"
+        };
+        return stepIndex <= currentStatusIndex ? images[stepIndex] : images[stepIndex];
+    }
+
+    string GetStatusMessageAr(OrderStatus status)
+    {
+        return status switch
+        {
+            OrderStatus.Pending => "تم استلام طلبك وهو قيد المعالجة.",
+            OrderStatus.Confirmed => "تم تأكيد طلبك وهو قيد التحضير للشحن.",
+            OrderStatus.OutForDelivery => "تم شحن طلبك وهو في طريقه إليك!",
+            OrderStatus.Delivered => "تم تسليم طلبك بنجاح.",
+            _ => "جاري معالجة طلبك حاليًا وسيتم التواصل معك قريبًا لاستلام الطلب. شكرًا لك."
+        };
+    }
+}

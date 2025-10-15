@@ -1,0 +1,57 @@
+﻿@using Domain.Models.Category
+@model IEnumerable<Category>
+
+@{
+    int index = 0;
+}
+
+<div class="offcanvas offcanvas-end p-30" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="offcanvas-body">
+            <div class="accordion" id="accordionExample">
+                @foreach (var item in Model)
+                {
+                    if (item.ParentCategory == null && item.Subcategories != null && item.Subcategories.Any())
+                    {
+                        <div class="accordion-item">
+                            <div class="accordion-header d-flex align-items-center justify-content-between">
+                                <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-catIds="@item.Id" class="accordion-link w-100 m-5">
+                                    @item.EnName
+                                </a>
+                                <button class="accordion-button @(index == 0 ? "" : "collapsed")" type="button" data-bs-toggle="collapse" data-bs-target="#collapse@(index)" aria-expanded="@(index == 0 ? "true" : "false")" aria-controls="collapse@(index)">
+                                </button>
+                            </div>
+                            <div id="collapse@(index)" class="accordion-collapse collapse @(index == 0 ? "show" : "")" data-bs-parent="#accordionExample">
+                                <div class="accordion-body p-10 d-flex flex-column gap-10">
+                                    @foreach (var subItem in item.Subcategories)
+                                    {
+                                        <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-catIds="@subItem.Id" class="nav__link">
+                                            @subItem.EnName
+                                        </a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                        index++; 
+                    }
+                    else if (item.ParentCategory == null && (item.Subcategories == null || !item.Subcategories.Any()))
+                    {
+                        <div class="accordion-item">
+                            <div class="accordion-header d-flex align-items-center justify-content-between">
+                                <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-catIds="@item.Id" class="accordion-link w-100 m-5">
+                                    @item.EnName
+                                </a>
+                            </div>
+                        </div>
+                        index++; 
+                    }
+                }
+            </div>
+        </div>
+    }
+</div>

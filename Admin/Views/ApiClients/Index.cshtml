@@ -1,0 +1,133 @@
+﻿@model IEnumerable<ApiClient>
+
+@{
+
+    ViewData["Title"] = _localizer["API Clients"];
+}
+
+
+<div class="content-wrapper">
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+    </div>
+    <div class="card main-card w-100">
+
+                <div class="card-body">
+                    <a asp-action="Create" class="btn btn-primary my_btn btn-create btn-sm">@_localizer["Create API Client"]</a>
+                    <table class="table table-striped table-bordered datatable" style="width:100%">
+                        <thead>
+                        <tr>
+                            <th></th>
+
+                            <th>
+                                @Html.DisplayNameFor(model => model.Name)
+                            </th>
+                            <th class="d-none">
+                                @Html.DisplayNameFor(model => model.Id)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.APIType)
+                            </th>
+
+                            <th>
+                                @Html.DisplayNameFor(model => model.Client)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.ClientId)
+                            </th>
+
+                            <th>
+                                @Html.DisplayNameFor(model => model.ClientToken)
+                            </th>
+
+                            <th>
+                                @Html.DisplayNameFor(model => model.Active)
+                            </th>
+
+                            <th>
+                                @Html.DisplayNameFor(model => model.FullAccess)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.SlidingExpiration)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.AccessTokenExpiry)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.RefreshTokenExpiry)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.DisplayOrder)
+                            </th>
+                            <th>
+                                @Html.DisplayNameFor(model => model.Hidden)
+                            </th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        @if (Model != null && Model.Count() > 0)
+                        {
+                            foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        <div class="dropdown data-table-dropdown">
+                                            <button type="button" class="btn btn-sm btn-secondary btn-sm dropdown-toggle" data-toggle="dropdown"
+                                                    aria-haspopup="true" aria-expanded="false">
+                                                @_localizer["Action"]
+                                            </button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                                <a class="dropdown-item" asp-action="Edit" asp-route-id="@item.Id"> @_localizer["Edit"] </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Name)
+                                    </td>
+                                    <td class="d-none">
+                                        @Html.DisplayFor(modelItem => item.Id)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.APIType)
+                                    </td>
+
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Client)
+                                    </td>
+                                    <td>
+                                        <label onclick='Copy( "@item.ClientId" )'>@item.ClientId</label>
+                                    </td>
+                                    <td>
+                                        <label onclick='Copy( "@item.ClientToken" )'>@item.ClientToken</label>
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Active)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.FullAccess)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.SlidingExpiration)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.AccessTokenExpiry)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.RefreshTokenExpiry)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.DisplayOrder)
+                                    </td>
+                                    <td>
+                                        @Html.DisplayFor(modelItem => item.Hidden)
+                                    </td>
+                                    
+                                </tr>
+                            }
+                        }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>

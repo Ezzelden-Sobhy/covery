@@ -1,0 +1,4 @@
+﻿@model DateTime
+<input type="text" class="form-control   dateSeparator" data-date-format="yyyy/mm/dd" 
+       asp-for="@Model"
+       value="@(Model > DateTime.MinValue ? string.Format("{0:yyyy/MM/dd}", Model) : null)" />

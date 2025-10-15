@@ -1,0 +1,28 @@
+﻿@using Application.ViewModels
+@model IEnumerable<KeyValue>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">No products found for this category.</div>
+}
+else
+{
+    <div class="products__list">
+        @foreach (var product in Model)
+        {
+            <a href="javascript:void(0)" class="product__card d-flex flex-column" data-product-id="@product.Id">
+                @if (!string.IsNullOrEmpty(product.Image))
+                {
+                    <img src="@product.Image" width="120" height="120" alt="@product.Name" />
+                }
+                else
+                {
+                    <div class="placeholder-image" style="width:120px;height:120px;">No Image</div>
+                }
+                <small><strong>@(string.IsNullOrEmpty(product.Name) ? "Unnamed Product" : product.Name)</strong></small>
+            </a>
+        }
+    </div>
+}
+
+

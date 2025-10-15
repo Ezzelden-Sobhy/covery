@@ -1,0 +1,5 @@
+﻿@model Application.ViewModels.Users.UserAddressVM
+<select class="form-select" asp-for="CityId"  asp-items="@ViewBag.Cities">
+    <option value=""> @_localizer["Select City"]</option>
+</select>
+<input type="hidden" id="city_Id" value="@Model?.CityId"/>

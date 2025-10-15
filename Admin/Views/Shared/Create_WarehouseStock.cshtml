@@ -1,0 +1,117 @@
+﻿@model IEnumerable<Application.ViewModels.Warehouse.WarehouseStockDto>
+@{
+    var warehouseId = ViewBag.warehouseId;
+}
+
+<div id="stockContainer">
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-warning" role="alert">
+            No product attributes are available.
+        </div>
+    }
+    else
+    {
+        <div class="container-fluid p-0">
+            <div class="row">
+                @foreach (var stock in Model)
+                {
+                    <div class="col-md-6 mb-3 stock-item" data-name="@stock.ProductName" data-attributes="@stock.CombinationValuesNames">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <form asp-action="CreateStockForProductAttributeCombination" asp-route-warehouseId="@ViewBag.warehouseId" method="post" class="create-stock-form">
+                                    <input type="hidden" name="ProductAttributeCombinationId" value="@stock.ProductAttributeCombinationId" />
+                                    <input type="hidden" name="warehouseId" value="@warehouseId" />
+                                    <input type="hidden" name="ProductId" value="@stock.ProductId" />
+                                    <div class="row">
+                                        @if (stock.CombinationValuesNames != null)
+                                        {
+                                            <div class="col-md-6 mb-1">
+                                                <p class="card-text">Product Attributes: <strong>@stock.CombinationValuesNames</strong></p>
+                                            </div>
+                                        }
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Odoo Product Id: <strong>@stock.OdooProductId</strong></p>
+                                        </div>
+                                        
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Odoo Variant Id: <strong>@stock.OdooVariantId</strong></p>
+                                        </div>
+                                        
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Odoo OdooSKU: <strong>@stock.OdooSKU</strong></p>
+                                        </div>
+                                        
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Product Name: <strong>@stock.ProductName</strong></p>
+                                        </div>
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Price: <strong>@stock.Price$</strong></p>
+                                        </div>
+                                        <div class="col-md-6 mb-1">
+                                            <p class="card-text">Published: <strong>@stock.Published</strong></p>
+                                        </div>
+                                        <div class="col-md-6 mb-1">
+                                            <input type="number" name="StockQuantity" placeholder="Enter Stock Quantity:" class="form-control" required />
+                                        </div>
+                                    </div>
+                                    <div class="text-right mt-2">
+                                        <button type="submit" class="btn btn-primary">Add to Warehouse</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+</div>
+
+
+<script>
+    $(document).ready(function () {
+        $('.create-stock-form').on('submit', function (e) {
+            e.preventDefault();
+            var form = $(this);
+
+            $.ajax({
+                url: form.attr('action'),
+                type: form.attr('method'),
+                data: form.serialize(),
+                success: function (response) {
+                    if (response.success) {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Success',
+                            text: response.message,
+                            timer: 1000,
+                            showConfirmButton: false
+                        });
+
+                        form.find('button[type="submit"]').prop('disabled', true).text('Added');
+                        form.find('input[name="StockQuantity"]').prop('disabled', true);
+                    } else {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Error',
+                            text: response.message,
+                            confirmButtonText: 'OK'
+                        });
+                    }
+                },
+                error: function (xhr, status, error) {
+                    const errorMessage = xhr.responseJSON && xhr.responseJSON.message
+                        ? xhr.responseJSON.message
+                        : 'An unexpected error occurred.';
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: errorMessage,
+                        confirmButtonText: 'OK'
+                    });
+                }
+            });
+        });
+    });
+</script>

@@ -1,0 +1,15 @@
+﻿@using Domain.Models
+@using Embassy_Booking.Admin
+@using Microsoft.AspNetCore.Identity
+@using Microsoft.Extensions.Localization
+@using Microsoft.Extensions.Options
+@using reCAPTCHA.AspNetCore
+@inject UserManager<ApplicationUser> _userMnager
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@addTagHelper *, JqueryDataTables.ServerSide.AspNetCoreWeb
+@inject IOptions<RecaptchaSettings> RecaptchaSettings
+@using IoC
+@using Microsoft.AspNetCore.Mvc.TagHelpers
+@using Data.Service
+@inject IStringLocalizer<SharedResource> _localizer
+@inject UserManager<ApplicationUser> _userManager

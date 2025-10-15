@@ -1,0 +1,9 @@
+﻿@model DateTime?
+@{
+    DateTime.TryParse(ViewData["value"]?.ToString(), out var t);
+}
+
+
+<input type="text" class="form-control datetimepicker  datetimepicker-input" data-date-format="hh:mm a"
+       asp-for="@Model"
+       value="@(Model > DateTime.MinValue ? string.Format(new System.Globalization.CultureInfo("en-GB"), "{0: hh:mm tt}", Model) : t > DateTime.MinValue ? string.Format(new System.Globalization.CultureInfo("en-GB"), "{0: hh:mm tt}", t) : string.Format(new System.Globalization.CultureInfo("en-GB"), "{0: hh:mm tt}", new DateTime()))" />

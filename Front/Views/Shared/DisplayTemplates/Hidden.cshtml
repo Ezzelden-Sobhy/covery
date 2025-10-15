@@ -1,0 +1,11 @@
+﻿@model bool
+@{ 
+
+    string modelName = ViewData.TemplateInfo.GetFullHtmlFieldName(string.Empty);
+}
+
+    <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+        <input type="checkbox" id="NoImage" disabled name="NoImage" @(Model ? "checked" : "") class="custom-control-input">
+        <span class="custom-control-label"></span>
+        <label class="custom-control-description" for="@modelName"></label>
+    </label>

@@ -1,0 +1,23 @@
+﻿@using Domain.Models.Product
+@model RelatedProducts
+
+<div class="modal-body">
+    <div class="col-12">
+
+
+        <div class="form-group row">
+            <label asp-for="DisplayOrder" class="col-12 col-form-label"></label>
+            <div class="col-12">
+                <input class="form-control" type="number" asp-for="DisplayOrder" />
+            </div>
+        </div>
+
+        @Html.HiddenFor(e => e.Id)
+        @Html.HiddenFor(e => e.ParentProductId)
+        @Html.HiddenFor(e => e.RelatedProductId)
+    </div>
+</div>
+<div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+    <button type="button" data-send="#Edit-Photo" class="btn btn-primary">Save changes</button>
+</div>

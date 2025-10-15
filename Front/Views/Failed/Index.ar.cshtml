@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["title"] = "فشل طلبك";
+    ViewData["MenuFooter"] = "true";
+}
+
+<div class="failed__page">
+    <div class="container d-flex flex-column align-items-center justify-content-center text-center">
+        <img src="~/images/failed.svg" width="135" height="135" alt="success" />
+        <div class="heading">
+            <h1 class="fw-bold text-capitalize my-10">فشل طلبك</h1>
+        </div>
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <p>@TempData["ErrorMessage"]</p>
+        }
+        else
+        {
+            <p>لقد حدث خطأ ما!!</p>
+        }
+        <a asp-action="Index" asp-controller="Home" asp-route-language="ar" class="btn btn-primary fw-semibold">العودة الي الرئيسية</a>
+    </div>
+</div>

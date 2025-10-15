@@ -1,0 +1,4 @@
+﻿@model DateTime
+    
+<input type="text" asp-for="@Model" class="input-group birthdate ar"
+       value="@(Model > DateTime.MinValue ? string.Format("{0:yyyy-MMM-dd}", Model) :string.Format("{0:yyyy-MMM-dd}", DateTime.UtcNow))" />

@@ -1,0 +1,48 @@
+﻿@using Application.ViewModels.HomePage
+@using X.PagedList.Mvc.Core
+@model IEnumerable<SectionCategoryLightVM>?
+
+@{
+    var count = ViewBag.Count;
+    var PageSize = ViewBag.PageSize;
+
+    var catIds = ViewBag.catIds;
+    var setId = ViewBag.setId;
+    var search = ViewBag.Search;
+
+}
+
+@if (Model != null && Model.Any())
+{
+
+    <div class="row mt-30">
+        @foreach (var item in Model)
+        {
+            <div class="col-lg-6 col-xl-4 mb-30">
+
+                <a asp-action="Index" asp-controller="Products" asp-route-language="ar" asp-route-catIds="@item.Id" class="position-relative d-block rounded overflow-hidden category__card">
+                    <img src="@item.Picture?w=640&h=300&mode=pad&scale=both&quality=70" class="img-fluid w-100" alt="@item.Name" />
+                </a>
+
+            </div>
+        }
+    </div>
+
+    if (count > PageSize)
+    {
+        <div class="col-12 d-flex justify-content-center">
+
+            @Html.PagedListPager((IPagedList)Model, p => Url.Action("Index", new { p, catIds, setId, search }),
+                    new PagedListRenderOptions
+    {
+        LiElementClasses = new string[] { "page-item" },
+        PageClasses = new string[] { "page-link" },
+        LinkToPreviousPageFormat = "<i class='fa fa-angle-left' aria-hidden='true'></i>",
+        LinkToNextPageFormat = "<i class='fa fa-angle-right' aria-hidden='true'></i> ",
+        MaximumPageNumbersToDisplay = 4
+    })
+
+
+        </div>
+    }
+}

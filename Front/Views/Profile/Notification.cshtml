@@ -1,0 +1,79 @@
+﻿@using Application.ViewModels
+@using X.PagedList.Mvc.Core
+@model IPagedList<NotificationDto>?
+
+@{
+    ViewData["title"] = "Notification";
+    ViewData["MenuFooter"] = "true";
+    var count = ViewBag.Count;
+    var PageSize = ViewBag.PageSize;
+}
+
+<div class="profile__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu"/>
+            </div>
+            <div class="col-lg-9">
+
+                @if (Model != null)
+                {
+                    <div class="d-flex flex-column gap-20">
+                        @foreach (var notification in Model)
+                        {
+                            <div class="p-50 border border-light rounded-sm">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-8">
+                                        <div class="d-flex gap-15 align-items-center">
+                                            <div
+                                                class="icon d-flex align-items-center justify-content-center rounded-pill">
+                                                <img src="~/images/orders.svg" width="28" height="28" alt="orders"
+                                                     class="object-fit-contain"/>
+                                            </div>
+                                            <div>
+                                                <span class="fw-medium">@notification.Title</span> <br/>
+                                                <span class="text-light">@notification.Content</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 text-end">
+                                        <span>@notification.CreatedAt.ToString("dd/MM/yyyy")</span> <br/>
+                                        <span>@notification.CreatedAt.ToString("hh:mm tt")</span>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    <nav aria-label="" class="mt-30">
+
+                        @if (Model.TotalItemCount > PageSize)
+                        {
+                            <div class="col-12 d-flex justify-content-center">
+                                @Html.PagedListPager(Model, page => Url.Action("Notification", new { language = ViewBag.Language, page, pageSize = ViewBag.PageSize }),
+                                    new PagedListRenderOptions
+                                    {
+                                        LiElementClasses = new string[] { "page-item" },
+                                        PageClasses = new string[] { "page-link" },
+                                        LinkToPreviousPageFormat = "<i class='fa fa-angle-left' aria-hidden='true'></i>",
+                                        LinkToNextPageFormat = "<i class='fa fa-angle-right' aria-hidden='true'></i>",
+                                        MaximumPageNumbersToDisplay = 4
+                                    })
+                            </div>
+                        }
+                    </nav>
+                }
+
+
+                @if (count == 0)
+                {
+                        <div class="alert alert-info">
+                            <span>No notifications available at this time.</span>
+                        </div>
+                }
+            </div>
+
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,43 @@
+﻿
+@using Data.Service
+@model Application.ViewModels.Product.ProductDetailsLightVM?
+
+
+@if (Model != null && (Model.Picture != null || (Model.ProductGalleries != null && Model.ProductGalleries.Any())))
+{
+    <div class="col-2">
+        <div class="slider__product--nav--ar">
+
+            @if (Model.Picture != null)
+            {
+                <div>
+                    <img src="@Config.AssetsURL@Model.Picture?w=132&h=132&mode=pad&scale=both&quality=70" alt="product" class="img-fluid rounded border border-light"/>
+                </div>
+            }
+
+            @foreach (var Item in Model.ProductGalleries)
+            {
+                <div>
+                    <img src="@Config.AssetsURL@Item.Picture?w=132&h=132&mode=pad&scale=both&quality=70" alt="product" class="img-fluid rounded border border-light"/>
+                </div>
+            }
+
+        </div>
+    </div>
+    <div class="col-10">
+        <div class="slider__product--for--ar">
+            @if (Model.Picture != null)
+            {
+                <div>
+                    <img src="@Config.AssetsURL@Model.Picture??w=738&h=738&scale=both&quality=70" alt="product" class="img-fluid rounded border border-light w-100"/>
+                </div>
+            }
+            @foreach (var Item in Model.ProductGalleries)
+            {
+                <div>
+                    <img src="@Config.AssetsURL@Item.Picture??w=738&h=738&scale=both&quality=70" alt="product" class="img-fluid rounded border border-light w-100"/>
+                </div>
+            }
+        </div>
+    </div>
+}

@@ -1,0 +1,21 @@
+﻿@using Application.ViewModels
+@model BlockVM?
+
+
+@{
+    ViewData["title"] = "Exchange and Refund Policy";
+    ViewData["MenuFooter"] = "true";
+}
+<div class="internal__editor--banner text-center bg-secondary text-black text-center d-flex flex-column gap-10 pb-50 pt-lg-50 pt-100">
+    <div class="heading">
+        <h2>Exchange and Refund Policy </h2>
+    </div>
+</div>
+<div class="internal__editor--pages py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        @if (Model != null && Model.Content != null)
+        {
+            @Html.Raw(Model.Content)
+        }
+    </div>
+</div>

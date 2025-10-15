@@ -1,0 +1,208 @@
+﻿@using Application.ViewModels.Invoices
+@model IEnumerable<CategoryDatatableVM>
+
+@{
+
+    ViewData["Title"] = "Our Categories";
+
+    var enableSqs = (bool)ViewData["EnableSQSBTN"];
+
+}
+
+
+<div class="content-wrapper">
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+    </div>
+    <div class="card main-card w-100">
+
+        <div class="card-body">
+            <div class="w-100 text-left">
+                <a asp-action="Create" class="btn btn-primary my_btn btn-create btn-sm mr-3"><i class="fa fa-plus" aria-hidden="true"></i> @_localizer["Create New"]</a>
+                @if (enableSqs)
+                {
+                    <a asp-action="SendSQS" class="btn btn-info my_btn btn-create btn-sm"><i class="fa fa-upload" aria-hidden="true"></i> @_localizer["Send Categories To Odoo"]</a>
+                }
+                
+                <a  onclick="UpdateFilterData(this)" href="#" type="button" class="btn btn-info my_btn btn-create btn-sm mx-2"> <span class="d-none fa fa-refresh fa-spin fa-fw"></span>   Update Filter All Categories Data</a>
+
+               
+            </div>
+
+            <table class="table table-striped table-bordered datatable" style="width:100%">
+                <thead>
+                    <tr>
+                        <th></th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.EnName)
+                        </th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.ArName)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.EnWebPicture)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.ArWebPicture)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.EnMobilePicture)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.ArMobilePicture)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.ParentCategoryName)
+                        </th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.DisplayOrder)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.IncludeInTopMenu)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.IncludeInSearch)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.IncludeInFooter)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Hidden)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.OdooCategoryId)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.CreatedOnUtc)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.UpdatedOnUtc)
+                        </th>
+                        
+                        <th>
+                            Update Filter Data
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if(Model.Any() || Model != null)
+                    {
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="dropdown data-table-dropdown">
+                                        <button type="button" class="btn btn-sm btn-secondary btn-sm dropdown-toggle"
+                                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            Action
+                                        </button>
+                                        <div class="dropdown-menu dropdown-menu-right">
+                                            <a class="dropdown-item" asp-action="Edit" asp-route-Id="@item.Id"> Edit </a>
+                                            <a class="dropdown-item" onclick='DeleteRow("/@Html.Controller()/JsonDelete/@item.Id")'>Delete </a>
+
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.EnName)
+                                </td>
+
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.ArName)
+                                </td>
+
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.EnWebPicture)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.ArWebPicture)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.EnMobilePicture)
+                                </td>
+                                <th>
+                                    @Html.DisplayFor(modelItem => item.ArMobilePicture)
+                                </th>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.ParentCategoryName)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.DisplayOrder)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.IncludeInTopMenu)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.IncludeInSearch)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.IncludeInFooter)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Hidden)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.OdooCategoryId)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.CreatedOnUtc)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.UpdatedOnUtc)
+                                </td>
+                                
+                                <td>
+                                    <button class="btn btn-primary btn-sm "  onclick="UpdateFilterData(this,'@item.Id')">
+                                       <span class="d-none fa fa-refresh fa-spin fa-fw"></span>
+                                        Update Filter Data
+                                    </button>
+                                </td>
+                            </tr>
+                        }
+                    }
+ 
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts
+{
+    <script>
+        $(function (){
+            
+            //create UpdateFilterData function to call the action
+            window.UpdateFilterData = function ($this,id) {
+                var attr = $($this).attr('disabled');
+                if (attr) {
+                    return;
+                }
+               $($this).attr('disabled', true);
+               $($this).find('span').removeClass("d-none");
+
+                $.ajax({
+                    url: '/Categories/UpdateCategoryFilter',
+                    type: 'POST',
+                    data: { id: id },
+                    success: function (data) {
+                        if (data === "Updated") {
+                            swal("Filter Updated!", "Filter Data Updated Successfully", "success");
+                        } else {
+                            swal("Filter Not Updated!", "Error Updating Filter Data", "error");
+
+                        }
+
+                        $($this).removeAttr('disabled');
+                        $($this).find('span').addClass("d-none");
+                    }
+                });
+                
+            }
+        })
+    </script>
+}

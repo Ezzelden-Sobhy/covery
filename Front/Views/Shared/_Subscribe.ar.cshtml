@@ -1,0 +1,107 @@
+﻿@using Application.ViewModels
+@model SubscriberVM
+
+<div class="mt-30 position-relative form__subscribe">
+    <form id="formContact" method="post">
+        @Html.AntiForgeryToken()
+
+        <input class="form-control pe-10" type="email" asp-for="Email" placeholder="البريد الإلكتروني" />
+        <span asp-validation-for="Email" class="form-text text-danger" style="color: red;"></span>
+        <button type="submit" id="form_btn" class="btn btn-primary h-100 d-flex align-items-center justify-content-center position-absolute top-50 start-0 translate-middle-y">
+            <img src="~/images/arrow-right.svg" alt="arrow" width="13" class="flip" />
+        </button>
+    </form>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    $(document).ready(function () {
+        $('#formContact').on('submit', function (e) {
+            e.preventDefault();
+            
+            var formData = $(this).serialize();
+            var email = $('[name="Email"]').val();
+
+
+            // Disable submit button to prevent duplicate submissions
+            $('#form_btn').attr('disabled', 'disabled');
+
+            $.ajax({
+                url: '@Url.Action("Subscribe", "Home", new { language = "ar" })',
+                type: 'POST',
+                data: formData,
+                success: function (response) {
+                    if (response === "Success") {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'تم الاشتراك بنجاح',
+                            text: 'شكراً لاشتراكك.',
+                            confirmButtonText: 'موافق'
+                        });
+                    } else if (response === "Exist") {
+                        Swal.fire({
+                            icon: 'info',
+                            title: 'البريد موجود بالفعل',
+                            text: 'هذا البريد الإلكتروني مشترك بالفعل.',
+                            confirmButtonText: 'موافق'
+                        });
+                    } else if (response === "Failed") {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'خطأ في الاشتراك',
+                            text: 'حدث خطأ أثناء الاشتراك، حاول مرة أخرى.',
+                            confirmButtonText: 'موافق'
+                        });
+                    } else if (response === "InvalidData") {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'بيانات غير صالحة',
+                            text: 'يرجى إدخال بيانات صالحة.',
+                            confirmButtonText: 'موافق'
+                        });
+                    }
+
+                    // Re-enable submit button
+                    $('#form_btn').removeAttr('disabled');
+                },
+                error: function () {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'خطأ',
+                        text: 'حدث خطأ غير متوقع.',
+                        confirmButtonText: 'موافق'
+                    });
+
+                    // Re-enable submit button
+                    $('#form_btn').removeAttr('disabled');
+                }
+            });
+        });
+    });
+</script>

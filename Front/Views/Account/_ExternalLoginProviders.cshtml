@@ -1,0 +1,26 @@
+﻿
+
+@inject SignInManager<ApplicationUser> SignInManager
+
+@{
+    var schemes = await SignInManager.GetExternalAuthenticationSchemesAsync();
+    var loginProviders = schemes.ToList();
+    if (loginProviders.Count == 0)
+    {
+    
+    }
+    else
+    {
+        <form asp-controller="Account" asp-route-language="@Html.Language()" asp-action="ExternalLogin" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" role="form" class="mt-10 d-flex flex-column gap-10 w-100 px-lg-50 px-md-40 px-30">
+            @foreach (var provider in loginProviders)
+            {
+                <button class="btn btn-outline-grey d-flex align-items-center justify-content-center gap-10 w-100" name="provider" value="@provider.Name"> 
+                    <img src="~/images/@(provider.Name.ToLower()).png" width="26" alt="@(provider.Name.ToLower())" />
+                    <span>@_localizer[$"Log In with {provider.Name}"]</span>
+                </button>
+            }
+        </form>
+    }
+}
+
+

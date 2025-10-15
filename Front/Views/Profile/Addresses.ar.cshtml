@@ -1,0 +1,177 @@
+﻿@using Application.ViewModels.Users
+@using Domain.Models.Constants
+@model IEnumerable<UserAddressVM>?
+@{
+    ViewData["title"] = "العناوين";
+    ViewData["MenuFooter"] = "true";
+}
+
+<div class="profile__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu" />
+            </div>
+            <div class="col-lg-9">
+                <div class="row">
+                    @if (Model != null)
+                    {
+                        @foreach (var Item in Model)
+                        {
+                            <div class="col-lg-6 mb-20">
+
+                                <div class="d-flex flex-wrap gap-10 align-items-center justify-content-between p-50 border border-light rounded-sm">
+                                    @if (@Item.Area is not null)
+                                    {
+                                        <h5 class="mb-0 fw-bold"> @Item.Area </h5>
+                                    }
+                                    else
+                                    {
+                                        <h5 class="mb-0 fw-bold"> @Item.CityName </h5>
+                                    }
+                                    <div>
+                                        @Item.Building
+                                    </div>
+                                    <div class="d-flex align-items-cneter gap-10">
+                                        <img src="~/images/phone.svg" width="18" alt="phone" />
+                                        <span>@Item.MobileNumber</span>
+                                    </div>
+
+                                    <div class="mt-10 row w-100">
+                                        <div class="col-6">
+                                            <button class="btn btn-black d-flex align-items-center justify-content-center gap-10 w-100" onclick="editAddress(@Item.Id)">
+                                                <img src="~/images/edit.svg" width="22" alt="edit" />
+                                                <span>تحديث</span>
+                                            </button>
+                                        </div>
+
+                                        <div class="col-6">
+                                            <form asp-controller="Profile" asp-action="RemoveAddresses" method="post" class="d-inline" onsubmit="event.preventDefault(); DeleteRow('@Url.Action("RemoveAddresses", "Profile", new { id = Item.Id })', 'ar')">
+                                                <input type="hidden" name="Id" value="@Item.Id" />
+                                                <button class="btn btn-outline-black d-flex align-items-center justify-content-center gap-10 w-100">
+                                                    <img src="~/images/trash.svg" width="25" alt="edit" />
+                                                    <span>حذف</span>
+                                                </button>
+                                            </form>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+
+                    <div class="col-lg-6">
+                        <button class="d-flex flex-wrap flex-column text-center gap-20 align-items-center px-50 py-70 bg-white border border-light rounded-sm w-100" data-bs-toggle="modal" data-bs-target="#newAddressModal">
+                            <img src="~/images/bg-plus.svg" width="40" alt="plus" />
+                            <div class="heading">
+                                <h2 class="mb-0">أضف عنوان جديد</h2>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--create  Modal -->
+<div class="modal fade" id="newAddressModal" tabindex="-1" aria-labelledby="newAddressModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">Add a new address</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <partial name="_AddAddresses" model="new UserAddressVM { Language = Languages.ArabicLanguage }" />
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Edit Modal -->
+<div class="modal fade" id="EditAddressModal" tabindex="-1" aria-labelledby="EditAddressModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">تحديث</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <partial name="_EditAddresses.ar" model="new UserAddressVM()" />
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+@section Scripts
+{
+
+
+    <script>
+        function loadTime(){
+            const dateTimePicker = $(".datetime__picker");
+            if (dateTimePicker.length > 0) {
+                dateTimePicker.datetimepicker({
+                    useCurrent: false,
+                    format: "hh:mm A",
+                });
+            }
+        }
+        function editAddress(addressId)
+        {
+            $.ajax({
+                url: '/ar/Profile/GetUserAddresses',
+                type: 'GET',
+                data: { id: addressId },
+                success: function (data)
+                {
+                    $('#EditAddressModal .modal-body').html(data);
+                    $('#EditAddressModal').modal('show');
+
+                    loadCitiesEdit($("#StateIdEdit").val(), $("#city_Id_edit").val(), "cities_div_Edit");
+                    $('#StateIdEdit').change(function (){ loadCities($("#StateIdEdit").val(),null, "cities_div_Edit"); });
+                    loadTime();
+                },
+                error: function (xhr, status, error)
+                {
+                    console.error("Error: ", error);
+                }
+            });
+        }
+
+    </script>
+    <script>
+        $(function (){
+            $('#StateId').change(function (){ loadCities($("#StateId").val(), null, "cities_div"); });
+        });
+
+        function loadCities(stateId, cityId, cities_div){
+            $.get('/ar/Profile/GetCitiesByStatId', {  stateId, cityId }, function (data) {
+                $('#' +  cities_div).html(data);
+            });
+        }
+
+        function loadCitiesEdit(stateId, cityId, cities_div){
+            $.get('/ar/Profile/GetEditCitiesByStatId', {  stateId, cityId }, function (data) {
+                console.log(data);
+                $('#' +  cities_div).html(data);
+            });
+        }
+
+    </script>
+
+}
+
+
+

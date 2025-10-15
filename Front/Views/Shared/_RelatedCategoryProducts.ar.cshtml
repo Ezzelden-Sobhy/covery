@@ -1,0 +1,29 @@
+﻿@using Application.ViewModels.Product
+@model ProductDetailsLightVM
+
+<div>
+    <div class="d-flex align-items-center justify-content-between">
+        <div class="heading">
+            <h2 class="mb-0">منتجات ذات  صلة</h2>
+        </div>
+        @* <a href="@ViewBag.CategoryIdsUrl" class="text-black">   @_localizer["see_more"] </a> *@
+
+    </div>
+    <div class="products__slider--ar">
+        @if (Model != null && Model.ProductCategories != null)
+        {
+            @foreach (var product in Model.ProductCategories)
+            {
+                ViewData["favouriteActive"] = product.IsFavorite ? "active" : "";
+                ViewData["favouriteTooltip"] = product.IsFavorite ? @_localizer["remove_from_favorite"] : @_localizer["add_to_favorite"];
+
+                ViewData["addToCartActive"] = product.IsInCart ? "bg-primary" : "bg-secondary";
+                ViewData["addToCart"] = product.IsInCart ? @_localizer["remove_from_card"] : @_localizer["add_to_card"];
+
+                <div class="py-30">
+                    <partial name="_ProductCard.ar" model="product" />
+                </div>
+            }
+        }
+    </div>
+</div>

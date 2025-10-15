@@ -1,0 +1,623 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/API.csproj": {}
+  },
+  "projects": {
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/API.csproj",
+        "projectName": "API",
+        "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/API.csproj",
+        "packagesPath": "/Users/ezzelden/.nuget/packages/",
+        "outputPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ezzelden/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/IoC.csproj": {
+                "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/IoC.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Ardalis.ApiEndpoints": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            },
+            "Asp.Versioning.Mvc": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "Asp.Versioning.Mvc.ApiExplorer": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/Application.csproj",
+        "projectName": "Application",
+        "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/Application.csproj",
+        "packagesPath": "/Users/ezzelden/.nuget/packages/",
+        "outputPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ezzelden/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/Data.csproj": {
+                "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/Data.csproj"
+              },
+              "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj": {
+                "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AWSSDK.Core": {
+              "target": "Package",
+              "version": "[3.7.400.53, )"
+            },
+            "AWSSDK.Extensions.NETCore.Setup": {
+              "target": "Package",
+              "version": "[3.7.301, )"
+            },
+            "AWSSDK.S3": {
+              "target": "Package",
+              "version": "[3.7.406.2, )"
+            },
+            "AWSSDK.SQS": {
+              "target": "Package",
+              "version": "[3.7.400.53, )"
+            },
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "Hangfire": {
+              "target": "Package",
+              "version": "[1.8.14, )"
+            },
+            "QRCoderNetCore": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            },
+            "RestSharp": {
+              "target": "Package",
+              "version": "[112.1.0, )"
+            },
+            "SkiaSharp": {
+              "target": "Package",
+              "version": "[2.88.8, )"
+            },
+            "SkiaSharp.QrCode": {
+              "target": "Package",
+              "version": "[0.7.0, )"
+            },
+            "SkiaSharp.Svg": {
+              "target": "Package",
+              "version": "[1.59.1, )"
+            },
+            "X.PagedList": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            },
+            "X.PagedList.Mvc.Core": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/Data.csproj",
+        "projectName": "Data",
+        "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/Data.csproj",
+        "packagesPath": "/Users/ezzelden/.nuget/packages/",
+        "outputPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Data/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ezzelden/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj": {
+                "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AWSSDK.Core": {
+              "target": "Package",
+              "version": "[3.7.400.53, )"
+            },
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "DataTables.AspNet.AspNetCore": {
+              "target": "Package",
+              "version": "[2.0.2, )"
+            },
+            "DotNetCore.NPOI": {
+              "target": "Package",
+              "version": "[1.2.3, )"
+            },
+            "EPPlus": {
+              "target": "Package",
+              "version": "[7.3.0, )"
+            },
+            "Hangfire": {
+              "target": "Package",
+              "version": "[1.8.14, )"
+            },
+            "Hangfire.AspNetCore": {
+              "target": "Package",
+              "version": "[1.8.14, )"
+            },
+            "Hangfire.PostgreSql": {
+              "target": "Package",
+              "version": "[1.20.9, )"
+            },
+            "Imageflow.Server.Storage.S3": {
+              "target": "Package",
+              "version": "[0.8.3, )"
+            },
+            "JqueryDataTables.ServerSide.AspNetCoreWeb": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "MaxMind.GeoIP2": {
+              "target": "Package",
+              "version": "[5.2.0, )"
+            },
+            "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.AspNetCore.Identity.UI": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[8.0.4, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "reCAPTCHA.AspNetCore": {
+              "target": "Package",
+              "version": "[3.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj",
+        "projectName": "Domain",
+        "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/Domain.csproj",
+        "packagesPath": "/Users/ezzelden/.nuget/packages/",
+        "outputPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ezzelden/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "HtmlSanitizer": {
+              "target": "Package",
+              "version": "[8.1.870, )"
+            },
+            "JqueryDataTables.ServerSide.AspNetCoreWeb": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.4.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "UoN.ExpressiveAnnotations.NetCore": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            },
+            "X.PagedList": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            },
+            "jose-jwt": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/IoC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/IoC.csproj",
+        "projectName": "IoC",
+        "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/IoC.csproj",
+        "packagesPath": "/Users/ezzelden/.nuget/packages/",
+        "outputPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/IoC/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ezzelden/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/Application.csproj": {
+                "projectPath": "/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Application/Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "DataTables.AspNet.AspNetCore": {
+              "target": "Package",
+              "version": "[2.0.2, )"
+            },
+            "HtmlSanitizer": {
+              "target": "Package",
+              "version": "[8.1.870, )"
+            },
+            "Imageflow.AllPlatforms": {
+              "target": "Package",
+              "version": "[0.12.0, )"
+            },
+            "Imageflow.NativeRuntime.osx-arm64": {
+              "target": "Package",
+              "version": "[2.1.0-rc11, )"
+            },
+            "Imageflow.Net": {
+              "target": "Package",
+              "version": "[0.13.2, )"
+            },
+            "Imageflow.Server": {
+              "target": "Package",
+              "version": "[0.8.3, )"
+            },
+            "Imageflow.Server.HybridCache": {
+              "target": "Package",
+              "version": "[0.8.3, )"
+            },
+            "JqueryDataTables.ServerSide.AspNetCoreWeb": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.Facebook": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.AspNetCore.Authentication.Google": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.AspNetCore.Authentication.OpenIdConnect": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.12, 8.0.12]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

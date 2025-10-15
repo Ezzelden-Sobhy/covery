@@ -1,0 +1,44 @@
+﻿@if (User.Identity is { IsAuthenticated: true } && !User.IsInRole(nameof(UserType.Guest)))
+{
+    <div class="nav-item dropdown d-lg-none d-inline-block">
+        <button type="button" class="nav-link" id="accountDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            @* @(user != null ? user.Email : "") *@
+            <img src="~/images/user.svg" width="25" height="25" alt="user" class="object-fit-contain" />
+        </button>
+        <ul class="dropdown-menu rounded-sm" aria-labelledby="accountDropdown">
+            <li>
+                <a class="dropdown-item d-flex align-items-center gap-10 p-10" asp-action="Index" asp-controller="Profile" asp-route-language="en">
+                    <img src="~/images/user.svg" width="15" height="15" alt="user" class="object-fit-contain" />
+                    <span>Profile</span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="dropdown-item d-flex align-items-center gap-10 p-10" asp-action="Orders" asp-controller="Profile" asp-route-language="en">
+                    <img src="~/images/orders.svg" width="15" height="15" alt="user" class="object-fit-contain" />
+                    <span>Orders</span>
+                </a>
+            </li>
+            <li>
+                <a class="dropdown-item d-flex align-items-center gap-10 p-10" asp-action="ChangePassword" asp-controller="Profile" asp-route-language="en">
+                    <img src="~/images/password.svg" width="15" height="15" alt="password" class="object-fit-contain" />
+                    <span>Change Password</span>
+                </a>
+            </li>
+            <li>
+                <form asp-controller="Account" asp-action="Logout" asp-route-language="en" method="post" class="w-100">
+                    <button type="submit" class="btn btn-secondary w-100 text-center p-10 rounded-sm">
+                        @_localizer["Sign Out"]
+                    </button>
+                </form>
+            </li>
+        </ul>
+    </div>
+}
+else
+{
+    <a asp-action="Login" asp-controller="Account" class="nav-link d-lg-none d-inline-block">
+        @* @_localizer["Login or Register"] *@
+        <img src="~/images/user.svg" width="25" height="25" alt="user" class="object-fit-contain" />
+    </a>
+}

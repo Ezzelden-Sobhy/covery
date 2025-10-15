@@ -1,0 +1,11 @@
+﻿@model DateTime
+<div class="input-group date datetimepicker" data-target-input="nearest" style="direction:rtl">
+    <input type="text" class="form-control " data-date-format="YYYY-MM-DD"
+           asp-for="@Model"
+           value="@(Model > DateTime.MinValue ? string.Format("{0:yyyy-MM-dd}", Model) : null)"/>
+    <div class="input-group-addon input-group-append" data-target=".datetimepicker" data-toggle="datetimepicker">
+        <div class="input-group-text">
+            <i class="fa fa-calendar"></i>
+        </div>
+    </div>
+</div>

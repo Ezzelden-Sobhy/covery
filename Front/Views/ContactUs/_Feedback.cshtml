@@ -1,0 +1,77 @@
+﻿@using reCAPTCHA.AspNetCore.Templates
+@model FeedbackVM
+
+<form id="formContact" asp-controller="ContactUs" asp-action="ContactForm" asp-route-language="@Html.Language()">
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Name" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/user.svg" alt="user" width="24"/>
+                    <span>Full Name</span>
+                </label>
+                <input type="text" asp-for="Name" placeholder="Enter your name" class="form-control"/>
+                <span asp-validation-for="Name"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Email" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/email.svg" alt="email" width="24"/>
+                    <span>Email Address</span>
+                </label>
+                <input asp-for="Email" type="email" placeholder="Enter your email address" class="form-control"/>
+                <span asp-validation-for="Email"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Mobile" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/phone.svg" alt="mobile" width="24"/>
+                    <span>Mobile</span>
+                </label>
+                <input asp-for="Mobile" placeholder="Enter your mobile" class="form-control"/>
+                <span asp-validation-for="Mobile"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Subject" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/subject.svg" alt="subject" width="24"/>
+                    <span>Subject</span>
+                </label>
+                <input asp-for="Subject" type="text" placeholder="Enter the subject" class="form-control"/>
+                <span asp-validation-for="Subject"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="ProductNumber" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/cart-menu.svg" alt="product number" width="24"/>
+                    <span>Product Number (if available)</span>
+                </label>
+                <input asp-for="ProductNumber" type="text" placeholder="Enter the product number" class="form-control"/>
+                <span asp-validation-for="ProductNumber"></span>
+
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="mb-30 position-relative">
+                <label asp-for="Message" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/message.svg" alt="message" width="24"/>
+                    <span>Message</span>
+                </label>
+                <textarea asp-for="Message" rows="5" class="form-control" placeholder="Enter your message"></textarea>
+                <span asp-validation-for="Message"></span>
+            </div>
+        </div>
+        <div>
+            @(Html.Recaptcha<RecaptchaV3HiddenInput>(RecaptchaSettings?.Value))
+        </div>
+        <div class="col-12 mt-10">
+            <button type="button" id="form_btn" class="btn btn-primary px-50">Send</button>
+        </div>
+    </div>
+</form>

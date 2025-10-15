@@ -1,0 +1,316 @@
+﻿@using Application.ViewModels.Order
+@using Domain.Models.Order
+@model IEnumerable<UserOrdersVM>
+@{
+    ViewData["title"] = "Orders";
+    ViewData["MenuFooter"] = "true";
+    var date = DateTime.UtcNow;
+}
+
+<div class="profile__page update__profile py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-lg-3 mb-lg-0 mb-30">
+                <partial name="_ProfileMenu"/>
+            </div>
+            <div class="col-lg-9">
+                <div class="heading">
+                    <h2 class="mb-0">Track My Orders</h2>
+                </div>
+
+                @if (Model.Any())
+                {
+                    <div class="d-flex flex-column gap-20 mt-30">
+                        @foreach (var order in Model)
+                        {
+                            var allowReturnOrder = (order.ReturnOrderDuration <= 0 || order.CreatedOnUtc.AddDays(order.ReturnOrderDuration) > date);
+
+                            <div class="d-flex align-items-center justify-content-between flex-wrap gap-15">
+                                <div class="h4 mb-0 fw-semibold">Order #@order.Id</div>
+                                <small
+                                    class="bg-secondary rounded-pill px-10">@order.CreatedOnUtc.ToString("dd MMM yyyy")</small>
+                            </div>
+                            <div class="d-flex flex-column gap-15">
+                                @foreach (var item in order.Items)
+                                {
+                                    <div class="p-10 border border-light rounded-sm position-relative">
+                                        <div class="row align-items-md-center align-items-end">
+                                            <div class="col-md-4">
+                                                <div class="d-flex gap-10 align-items-center">
+                                                    <div class="bg-light rounded-sm">
+                                                        @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                                        {
+                                                            <img alt="@item.ProductName"
+                                                                 src="@Url.Content(item.Picture)"
+                                                                 class="object-fit-contain img-fluid rounded-sm"
+                                                                 style="width: 120px; height: 120px; object-fit: contain;"/>
+                                                        }
+
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-bold">@item.ProductName</div>
+                                                        <div class="text-muted m-5">
+                                                            @(item.CategoryName != null ? string.Join(", ", item.CategoryName) : "")
+                                                        </div>
+                                                        <div class="status">
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-2 col-6">
+                                                <div>Price</div>
+                                                <div class="fw-bold">
+                                                    @item.Price.ToString("N2")
+                                                </div>
+                                            </div>
+                                            <div class="col-md-2 col-6">
+                                                <div>Quantity</div>
+                                                @item.Quantity
+                                            </div>
+                                            <div class="col-md-2">
+                                                <div>Subtotal</div>
+                                                <div class="fw-bold">
+                                                    @item.TotalItemPrice.ToString("N2")
+                                                </div>
+                                            </div>
+                                            <div class="col-md-2 text-center d-flex flex-column gap-10">
+                                                @if (order.OrderStatus == OrderStatus.Delivered)
+                                                {
+                                                    <a asp-action="TrackOrder" asp-controller="Profile"
+                                                       asp-route-orderId="@order.Id" asp-route-language="en"
+                                                       class="btn btn-black">View Order</a>
+
+                                                    @if (item is { AllowCustomerReviews: true, Reviewed: false })
+
+                                                    {
+                                                        <button data-bs-toggle="modal"
+                                                                data-bs-target="#reviewModal-@item.Id"
+                                                                class="btn btn-outline-black">Write Review
+                                                        </button>
+                                                    }
+
+
+                                                    @if (!item.NotReturnable && allowReturnOrder)
+                                                    {
+                                                        <a asp-action="ReturnOrder" asp-controller="Profile"
+                                                           asp-route-orderId="@order.Id" asp-route-language="en"
+                                                           class="link-underline">Return Order</a>
+                                                    }
+                                                }
+                                                @if (order.OrderStatus == OrderStatus.Returned)
+                                                {
+                                                    <a asp-action="TrackOrder" asp-controller="Profile"
+                                                       asp-route-orderId="@order.Id" asp-route-language="en"
+                                                       class="btn btn-black">View Order</a>
+
+                                                    @if (item is { AllowCustomerReviews: true, Reviewed: false })
+                                                    {
+                                                        <button data-bs-toggle="modal"
+                                                                data-bs-target="#reviewModal-@item.Id"
+                                                                class="btn btn-outline-black">Write Review
+                                                        </button>
+                                                    }
+                                                }
+                                                @if (order.OrderStatus != OrderStatus.Delivered)
+                                                {
+                                                    @if (order.OrderStatus == OrderStatus.Pending)
+                                                    {
+                                                        <a asp-action="TrackOrder" asp-controller="Profile"
+                                                           asp-route-orderId="@order.Id" asp-route-language="en"
+                                                           class="btn btn-black">Track Order</a>
+
+                                                        <form method="post" asp-controller="Profile"
+                                                              asp-action="CancelOrder" asp-route-language="en">
+                                                            <input type="hidden" name="orderId" value="@order.Id"/>
+                                                            <input type="hidden" name="orderStatus"
+                                                                   value="@OrderStatus.Canceled"/>
+                                                            <button type="submit" class="btn btn-outline-black w-100">
+                                                                Cancel Order
+                                                            </button>
+                                                        </form>
+                                                    }
+                                                    else if (order.OrderStatus == OrderStatus.Canceled)
+                                                    {
+                                                        <a asp-action="TrackOrder" asp-controller="Profile"
+                                                           asp-route-orderId="@order.Id" asp-route-language="en"
+                                                           class="btn btn-black">View Order</a>
+                                                        <button class="btn btn-outline-black" disabled>Cancel Order
+                                                        </button>
+                                                    }
+                                                    else if (order.OrderStatus == OrderStatus.Confirmed || order.OrderStatus == OrderStatus.OutForDelivery)
+                                                    {
+                                                        <a asp-action="TrackOrder" asp-controller="Profile"
+                                                           asp-route-orderId="@order.Id" asp-route-language="en"
+                                                           class="btn btn-black">Track Order</a>
+
+                                                        <button class="btn btn-outline-black" disabled>Cancel Order
+                                                        </button>
+                                                    }
+                                                }
+
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="modal fade" id="reviewModal-@item.Id" tabindex="-1" aria-hidden="true">
+                                        <div class="modal-dialog">
+                                            <div class="modal-content">
+                                                <form class="submit-review-form" id="submitReview-@item.Id"
+                                                      method="post">
+                                                    <div class="modal-body">
+                                                        <div class="heading">
+                                                            <h4 class="mb-0">Submit Review</h4>
+                                                        </div>
+
+                                                        <!-- Hidden input for ProductId -->
+                                                        <input type="hidden" name="ProductId" value="@item.ProductId">
+                                                        <input type="hidden" name="OrderItemId" value="@item.Id">
+                                                        <input type="hidden" name="OrderId" value="@order.Id">
+
+                                                        <!-- Rating Input -->
+                                                        <div class="form-group mb-5">
+                                                            <div class="star__rating">
+                                                                @for (int i = 5; i >= 1; i--)
+                                                                {
+                                                                    <input type="radio"
+                                                                           id="sr-@item.Id-@i"
+                                                                           name="Rate"
+                                                                           value="@i"
+                                                                           required>
+                                                                    <label for="sr-@item.Id-@i">★</label>
+                                                                }
+                                                            </div>
+                                                        </div>
+
+                                                        <!-- Review Text -->
+                                                        <div class="form-group mb-20">
+                                                            <textarea class="form-control"
+                                                                      name="Note"
+                                                                      rows="4"
+                                                                      placeholder="Write your review"
+                                                                      required></textarea>
+                                                        </div>
+                                                    </div>
+
+                                                    <!-- Modal Footer -->
+                                                    <div class="modal-footer">
+                                                        <button type="button"
+                                                                class="btn btn-secondary"
+                                                                data-bs-dismiss="modal">
+                                                            Close
+                                                        </button>
+                                                        <button type="submit"
+                                                                class="btn btn-primary">
+                                                            Submit Review
+                                                        </button>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <div class="row mt-20">
+                        <div class="alert alert-info">
+                            You don't have any orders.
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script>
+    $(document).ready(function () {
+        $('.submit-review-form').on('submit', function (e) {
+            e.preventDefault();
+
+            var productId = $(this).find('input[name="ProductId"]').val();
+            var orderItemId = $(this).find('input[name="OrderItemId"]').val();
+            var orderId = $(this).find('input[name="OrderId"]').val();
+            var rate = $(this).find('input[name="Rate"]:checked').val();
+            var note = $(this).find('textarea[name="Note"]').val();
+
+            var submitButton = $(this).find('button[type="submit"]');
+            submitButton.prop('disabled', true);
+
+            var formData = {
+                ProductId: productId,
+                OrderItemId: orderItemId,
+                OrderId: orderId,
+                Rate: rate,
+                Note: note?.trim()
+            };
+
+            $.ajax({
+                url: '@Url.Action("SubmitReview", "Products", new { language = "en" })',
+                type: 'POST',
+                data: JSON.stringify(formData),
+                contentType: 'application/json',
+                dataType: 'json',
+                success: function (response) {
+                    submitButton.prop('disabled', false);
+
+                    if (response === "Success") {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Review submitted successfully',
+                            text: 'Thank you for your review.',
+                            confirmButtonText: 'OK'
+                        }).then((result) => {
+                            if (result.isConfirmed) {
+                                location.reload();
+                            }
+                        });
+                    } else if (response === "Failed") {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Error submitting review',
+                            text: 'There was an error submitting your review, please try again.',
+                            confirmButtonText: 'OK'
+                        });
+                    } else if (response === "InvalidData") {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Invalid Data',
+                            text: 'Message is required.',
+                            confirmButtonText: 'OK'
+                        });
+                    } else if (response === "Usernotauthenticated") {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'User Not Authenticated',
+                            text: 'You should log in first to submit a review.',
+                            confirmButtonText: 'OK'
+                        });
+                    } else {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Unexpected Response',
+                            text: 'Received an unexpected response from the server.',
+                            confirmButtonText: 'OK'
+                        });
+                    }
+                },
+                error: function (xhr, status, error) {
+                    submitButton.prop('disabled', false);
+                    console.error('Error details:', xhr.responseText, status, error);
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'An unexpected error occurred. Please try again later.',
+                        confirmButtonText: 'OK'
+                    });
+                }
+            });
+        });
+    });</script>

@@ -1,0 +1,729 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Admin
+build_property.RootNamespace = Admin
+build_property.ProjectDir = /Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = true
+build_property.MSBuildProjectDirectory = /Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooAttributes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb0F0dHJpYnV0ZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooShippingMethods/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb1NoaXBwaW5nTWV0aG9kcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ReturnOrderRequests/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV0dXJuT3JkZXJSZXF1ZXN0cy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ReturnOrderRequests/_LogsPrintTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = 
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV0dXJuT3JkZXJSZXF1ZXN0cy9fTG9nc1ByaW50VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ApiClients/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBpQ2xpZW50cy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ApiClients/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBpQ2xpZW50cy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ApiClients/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXBpQ2xpZW50cy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Blocks/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvY2tzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Blocks/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvY2tzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Blocks/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvY2tzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Brands/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQnJhbmRzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Brands/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQnJhbmRzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Brands/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQnJhbmRzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Categories/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0ZWdvcmllcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Categories/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0ZWdvcmllcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Categories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0ZWdvcmllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/City/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2l0eS9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/City/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2l0eS9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/City/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2l0eS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Configurations/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29uZmlndXJhdGlvbnMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Configurations/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29uZmlndXJhdGlvbnMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Configurations/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29uZmlndXJhdGlvbnMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CouponCategories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ291cG9uQ2F0ZWdvcmllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CouponCodes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ291cG9uQ29kZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CouponCodes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ291cG9uQ29kZXMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CouponCodes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ291cG9uQ29kZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CouponProducts/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ291cG9uUHJvZHVjdHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CustomNotifications/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tTm90aWZpY2F0aW9ucy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CustomNotifications/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tTm90aWZpY2F0aW9ucy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/CustomNotifications/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tTm90aWZpY2F0aW9ucy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ErrorMessages/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JNZXNzYWdlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ErrorMessages/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JNZXNzYWdlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ErrorMessages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JNZXNzYWdlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Feedback/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRmVlZGJhY2svSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/HomeBanners/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZUJhbm5lcnMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/HomeBanners/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZUJhbm5lcnMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/HomeBanners/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZUJhbm5lcnMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Logs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTG9ncy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Logs/SQS.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTG9ncy9TUVMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Logs/_LogsPrintTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTG9ncy9fTG9nc1ByaW50VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Manage/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTWFuYWdlL0NoYW5nZVBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Manage/_StatusMessage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTWFuYWdlL19TdGF0dXNNZXNzYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Manage/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTWFuYWdlL19WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Nationalities/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmF0aW9uYWxpdGllcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Nationalities/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmF0aW9uYWxpdGllcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Nationalities/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmF0aW9uYWxpdGllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooAttributes/Values.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb0F0dHJpYnV0ZXMvVmFsdWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooCategories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb0NhdGVnb3JpZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooProducts/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb1Byb2R1Y3RzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooProducts/Lines.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb1Byb2R1Y3RzL0xpbmVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/OdooProducts/Variants.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT2Rvb1Byb2R1Y3RzL1ZhcmlhbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Orders/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXJzL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Orders/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXJzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Orders/OrderFilter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXJzL09yZGVyRmlsdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/PredefinedProductAttributeValues/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJlZGVmaW5lZFByb2R1Y3RBdHRyaWJ1dGVWYWx1ZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/PredefinedProductAttributeValues/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJlZGVmaW5lZFByb2R1Y3RBdHRyaWJ1dGVWYWx1ZXMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/PredefinedProductAttributeValues/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJlZGVmaW5lZFByb2R1Y3RBdHRyaWJ1dGVWYWx1ZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeCombination/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZUNvbWJpbmF0aW9uL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeCombination/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZUNvbWJpbmF0aW9uL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeCombination/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZUNvbWJpbmF0aW9uL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeMappings/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZU1hcHBpbmdzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeMappings/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZU1hcHBpbmdzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeMappings/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZU1hcHBpbmdzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZXMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeValues/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZVZhbHVlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeValues/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZVZhbHVlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductAttributeValues/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEF0dHJpYnV0ZVZhbHVlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductGalleries/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEdhbGxlcmllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductGalleries/_Gallery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdEdhbGxlcmllcy9fR2FsbGVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductReviews/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFJldmlld3MvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductReviews/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFJldmlld3MvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductReviewTips/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFJldmlld1RpcHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductReviewTips/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFJldmlld1RpcHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductReviewTips/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFJldmlld1RpcHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Products/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Products/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Products/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductTips/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFRpcHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductTips/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFRpcHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ProductTips/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdFRpcHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/RelatedProducts/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVsYXRlZFByb2R1Y3RzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/RelatedProducts/_RelatedProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVsYXRlZFByb2R1Y3RzL19SZWxhdGVkUHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ReviewTips/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV2aWV3VGlwcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ReviewTips/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV2aWV3VGlwcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/ReviewTips/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV2aWV3VGlwcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/SectionCategories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvbkNhdGVnb3JpZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/SectionCategories/_SectionCategories.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvbkNhdGVnb3JpZXMvX1NlY3Rpb25DYXRlZ29yaWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/SectionProducts/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvblByb2R1Y3RzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/SectionProducts/_SectionProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvblByb2R1Y3RzL19TZWN0aW9uUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Sections/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvbnMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Sections/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvbnMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Sections/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2VjdGlvbnMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/Components/InitFloara/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvSW5pdEZsb2FyYS9EZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/Create_WarehouseStock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NyZWF0ZV9XYXJlaG91c2VTdG9jay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/Color.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvQ29sb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/FileUploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvRmlsZVVwbG9hZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/Map.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvTWFwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/Pic350_230Uploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvUGljMzUwXzIzMFVwbG9hZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/PicUploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvUGljVXBsb2FkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/DisplayTemplates/Video.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Rpc3BsYXlUZW1wbGF0ZXMvVmlkZW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/BirthDate.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9CaXJ0aERhdGUuYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/BirthDate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9CaXJ0aERhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Color.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9Db2xvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Date.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlLmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Date.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/DateTime.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlVGltZS5hci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/DateTime.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlVGltZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Editor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9FZGl0b3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/ExcludeDates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9FeGNsdWRlRGF0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/FileUploader.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9GaWxlVXBsb2FkZXIuYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/FileUploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9GaWxlVXBsb2FkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Icon.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9JY29uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Iframe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9JZnJhbWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Map.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NYXAuYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Map.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NYXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/MiniEditor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NaW5pRWRpdG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Multi350_230Uploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NdWx0aTM1MF8yMzBVcGxvYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/MultiUploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NdWx0aVVwbG9hZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Pic350_230Uploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9QaWMzNTBfMjMwVXBsb2FkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/PicUploader.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9QaWNVcGxvYWRlci5hci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/PicUploader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9QaWNVcGxvYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/StartDate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9TdGFydERhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Tag.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UYWcuYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Tag.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UYWcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Tagify.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UYWdpZnkuYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Tagify.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UYWdpZnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Textarea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UZXh0YXJlYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Time.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UaW1lLmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Time.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9UaW1lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Video.ar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9WaWRlby5hci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/EditorTemplates/Video.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9WaWRlby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_LayoutMini.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXRNaW5pLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_main-header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19tYWluLWhlYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_main-sidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19tYWluLXNpZGViYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_ProductsList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Qcm9kdWN0c0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Shared/_WarehouseStock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19XYXJlaG91c2VTdG9jay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/States/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3RhdGVzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/States/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3RhdGVzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/States/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3RhdGVzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Subscribers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU3Vic2NyaWJlcnMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tags/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGFncy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tags/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGFncy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tags/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGFncy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/TaxCategories/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGF4Q2F0ZWdvcmllcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/TaxCategories/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGF4Q2F0ZWdvcmllcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/TaxCategories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGF4Q2F0ZWdvcmllcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tips/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGlwcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tips/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGlwcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Tips/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVGlwcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/UserAddresses/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlckFkZHJlc3Nlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/UserAddresses/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlckFkZHJlc3Nlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/UserAddresses/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlckFkZHJlc3Nlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/UserAddresses/_Cities.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlckFkZHJlc3Nlcy9fQ2l0aWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Users/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlcnMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Users/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlcnMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Users/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlcnMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Users/_LogsHistoryPrintTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlcnMvX0xvZ3NIaXN0b3J5UHJpbnRUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Users/_UsersPrintTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlcnMvX1VzZXJzUHJpbnRUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/AddProductToWarehouse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9BZGRQcm9kdWN0VG9XYXJlaG91c2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/OdooTransactions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9PZG9vVHJhbnNhY3Rpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/Warehouses/_OdooTransactionsPrintTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2FyZWhvdXNlcy9fT2Rvb1RyYW5zYWN0aW9uc1ByaW50VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/ezzelden/Work/ezz/WORK/DEVE/Workspace/Projects/DEVE/Covery_Egypt/Covery_Egypt/Admin/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

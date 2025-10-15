@@ -1,0 +1,19 @@
+﻿@model string
+@{
+
+    var picture = Model;
+    if (Model != null && !Model.StartsWith(Config.ImageflowS3Key))
+    {
+        picture =  Config.AssetsURL + picture.TrimStart('/');
+    }
+}
+
+
+@if (!String.IsNullOrWhiteSpace(picture))
+{
+    <img data-toggle="tooltip"
+         src="@picture?h=100&w=100&autorotate=true&mode=pad&bgcolor=white&format=jpg"
+         class="img-fluid "
+         style="width: 150px; height: 120px; object-fit: cover;"
+         title="<img src='@picture?h=300&autorotate=true&mode=pad&bgcolor=white&format=jpg' class='img-fluid' />" />
+}

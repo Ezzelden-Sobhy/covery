@@ -1,0 +1,13 @@
+﻿@model string
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDbAJibbgXRG4ZZ7MGOvd4eqU0FXnkjarc"
+        type="text/javascript"></script>
+<fieldset class="gllpLatlonPicker ar">
+    <div class="d-flex justify-content-around">
+        <input type="text" class="gllpSearchField form-control" placeholder="اكتب الموقع هنا">
+        <input type="text" class="gllpLinkField form-control" placeholder="او ادخل رابط جوجل هنا">
+        <input type="button" class="gllpCurrentLocation btn btn-sm btn-default" value="او اضغط هنا لموقعك الحالي">
+    </div>
+    <div class="gllpMap form-control" style="height: 300px">Google Maps</div>
+    <input type="hidden" class="gllpZoom" value="12" />
+    <input type="hidden" class="gllLatLng" asp-for="@Model" />
+</fieldset>

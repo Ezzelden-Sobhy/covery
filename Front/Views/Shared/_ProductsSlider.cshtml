@@ -1,0 +1,52 @@
+﻿@using Application.ViewModels.HomePage
+@model SectionLightVM
+
+
+@if (Model != null && Model.SectionProducts != null && Model.SectionProducts.Any())
+{
+    <div>
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="heading">
+                <h2 class="mb-0">@Model.Name</h2>
+            </div>
+            <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-setId="@Model.Id" class="text-black">See More</a>
+        </div>
+
+
+        <div class="products__slider ">
+            @foreach (var product in Model.SectionProducts)
+            {
+                <div class="py-30">
+                    <partial name="_ProductCard" model="product" />
+
+@*                     <script>
+                        function updatePriceInCardProduct(productId)
+                        {
+                            $.ajax({
+                                url: '@Url.Action("CalculatePrice", "Products")',
+                                type: 'POST',
+                                contentType: 'application/json',
+                                data: JSON.stringify({
+                                    productId: productId
+                                }),
+                                success: function (result)
+                                {
+                                    $(`#updatePriceInCardProduct[data-product-id="${productId}"]`).html(result);
+                                },
+                                error: function (xhr, status, error)
+                                {
+                                    console.error('Error updating price:', error);
+                                }
+                            });
+                        }
+                        updatePriceInCardProduct('@product.Id');  
+                    </script> *@
+
+                </div>
+            }
+        </div>
+    </div>
+
+}
+
+

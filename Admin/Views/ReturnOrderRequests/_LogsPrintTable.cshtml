@@ -1,0 +1,115 @@
+﻿@model IEnumerable<Domain.Models.Order.Return.ReturnOrderDatatable>
+
+<link rel="stylesheet" href="/css/en/bootstrap.min.css">
+
+
+<table class="table table-striped table-bordered datatable" style="width:100%">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OdooReturnStatus)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.OrderId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.OdooOrderId)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.OdooCreditNoteId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ReturnItemCount)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.Email)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.Mobile)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.Address)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.Note)
+            </th>
+
+        
+            <th>
+                @Html.DisplayNameFor(model => model.CreatedOnUtc)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.UpdatedOnUtc)
+            </th>
+
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Id)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Status)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.OdooReturnStatus)
+                </td>
+               
+                    <td>
+                        @Html.DisplayFor(modelItem => item.OrderId)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.OdooOrderId)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(modelItem => item.OdooCreditNoteId)
+                    </td>
+                    
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ReturnItemCount)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Email)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Mobile)
+                    </td>
+                    
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Address)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Note)
+                    </td>
+
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CreatedOnUtc)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.UpdatedOnUtc)
+                    </td>
+                
+             
+            </tr>
+        }
+    </tbody>
+</table>

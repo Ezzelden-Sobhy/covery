@@ -1,0 +1,104 @@
+﻿@using Application.ViewModels.HomePage
+@model BannerVM
+@{
+    ViewData["Title"] = "Create";
+    ViewData["Main"] = "Home Banners";
+
+}
+
+
+<div class="content-wrapper">
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+    </div>
+    <div class="card main-card w-100">
+        <div class="card-body">
+            <form asp-action="Create">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+
+
+                <div class="form-group row">
+                    <label asp-for="ArName" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="ArName" class="form-control" />
+                        <small><span asp-validation-for="ArName" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="EnName" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="EnName" class="form-control" />
+                        <small><span asp-validation-for="EnName" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="ArPicture" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(e => e.ArPicture)
+                        <small><span asp-validation-for="ArPicture" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="EnPicture" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(e => e.EnPicture)
+                        <small><span asp-validation-for="EnPicture" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="MobileArPicture" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(e => e.MobileArPicture)
+                        <small><span asp-validation-for="MobileArPicture" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="MobileEnPicture" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(e => e.MobileEnPicture)
+                        <small><span asp-validation-for="MobileEnPicture" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+                <div class="form-group row">
+                    <label asp-for="WebsiteURL" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="WebsiteURL" class="form-control" />
+                        <small><span asp-validation-for="WebsiteURL" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+              
+
+                <div class="form-group row">
+                    <label asp-for="DisplayOrder" class="col-md-2 col-form-label"></label>
+                    <div class="col-md-10">
+                        <input asp-for="DisplayOrder" type="text" class="touchspin touchspin-sm" value="10">
+                        <small><span asp-validation-for="DisplayOrder" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group  row">
+                    <label asp-for="Hidden" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="Hidden" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="Hidden"></label>
+                        </label>
+                    </div>
+                </div>
+                <input type="hidden" asp-for="CreatedOnUtc" value="@Extantion.AddUtcTime()" />
+                <input type="hidden" asp-for="UpdatedOnUtc" value="@Extantion.AddUtcTime()" />
+
+                <div class="d-flex justify-content-end">
+                    <input type="submit" class="btn btn-primary" value="Save" />
+                    <a asp-action="Index" class="btn btn-secondary d-inline-block ml-3">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

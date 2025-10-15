@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Locked out";
+    ViewData["MenuFooter"] = "false";
+}
+
+<div class="container">
+    <div class="row  d-flex align-items-center justify-content-center">
+
+
+        <div class="col-xl-4 col-lg-5 col-md-6 col-sm-8 col-12">
+            <form class="internal-form">
+                <h1>@ViewData["Title"]</h1>
+
+                <div class="p_form">
+                    <div class="form-group col-12">
+                        <p>
+                            This account has been locked out, please try again later.
+                        </p>
+                    </div>
+
+                    <div class="form-group1 col-12">
+
+                        <label class="col-form-label d-inline-block">Back to login ?</label>
+                        <a asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" class="d-inline-block">  |  Login now</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

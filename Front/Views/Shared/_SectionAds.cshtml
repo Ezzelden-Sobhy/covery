@@ -1,0 +1,52 @@
+﻿@using Application.ViewModels.HomePage
+@model SectionLightVM?
+
+@if (Model != null && Model.Picture != null && Model.MobilePicture != null)
+{
+    <a href="@Model.URL" target="_blank" onclick="incrementClickCount(@Model.Id)">
+        <img src="@Model.Picture?w=1800&h=400&mode=pad&scale=both&quality=70" class="img-fluid w-100 rounded d-md-block d-none" alt="@Model.Name" />
+        <img src="@Model.MobilePicture?w=1000&h=1000&mode=pad&scale=both&quality=70" class="img-fluid w-100 rounded d-md-none d-block" alt="@Model.Name" />
+    </a>
+}
+else
+{
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    function incrementClickCount(id)
+    {
+        fetch(`@Url.Action("IncrementClickCount", "Home")?id=${id}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            }
+        })
+            .then(response =>
+            {
+                if (response.ok)
+                {
+                    console.log('Click count updated successfully.');
+                } else
+                {
+                    throw new Error('Network response was not ok');
+                }
+            })
+            .catch(error =>
+            {
+                console.error('There was a problem with the fetch operation:', error);
+            });
+    }
+</script>

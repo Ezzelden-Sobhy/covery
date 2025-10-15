@@ -1,0 +1,71 @@
+﻿@{
+    var user = await _userManager.GetUserAsync(User);
+}
+
+<div class="profile__menu border border-light rounded-sm p-xxl-50 p-xl-40 p-lg-30 p-md-20 p-15 h-100 d-flex flex-column justify-content-between gap-30">
+   <div>
+        <div>Hello !</div>
+        <div class="heading">
+            <h1>@(user != null ? user?.UserInfo?.FullName : "")</h1>
+        </div>
+        <hr class="my-30 opacity-100" />
+        <div class="d-flex flex-column gap-30 links">
+            <a asp-action="Favorites" asp-controller="Profile" class="@Html.IsSelected("Profile", "Favorites") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/stroke-heart.svg" width="25" height="25" class="object-fit-contain" alt="favorites" />
+                </div>
+                <span>Favorites</span>
+            </a>
+            <a asp-action="Orders" asp-controller="Profile" class="@Html.IsSelected("Profile", "Orders") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/orders.svg" width="25" height="25" class="object-fit-contain" alt="orders" />
+                </div>
+                <span>Orders</span>
+            </a>
+            <a asp-action="Addresses" asp-controller="Profile" class="@Html.IsSelected("Profile", "Addresses") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/location.svg" width="25" height="25" class="object-fit-contain" alt="location" />
+                </div>
+                <span>Addresses</span>
+            </a>
+@*             <a asp-action="Payment" asp-controller="Profile" aps-route-language="en" class="@Html.IsSelected("Profile", "Payment") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/payment.svg" width="25" height="25" class="object-fit-contain" alt="payment" />
+                </div>
+                <span>Payment </span>
+            </a> *@
+            <a asp-action="Index" asp-controller="Profile" aps-route-language="en" class="@Html.IsSelected("Profile", "Index") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/profile.svg" width="25" height="25" class="object-fit-contain" alt="profile" />
+                </div>
+                <span>Profile </span>
+            </a>
+            <a asp-action="ChangePassword" asp-controller="Profile" aps-route-language="en" class="@Html.IsSelected("Profile", "ChangePassword") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/password.svg" width="25" height="25" class="object-fit-contain" alt="password" />
+                </div>
+                <span>Change Password </span>
+            </a>
+            <a asp-action="Notification" asp-controller="Profile" aps-route-language="en" class="@Html.IsSelected("Profile", "Notification") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/notifications.svg" width="25" height="25" class="object-fit-contain" alt="notifications" />
+                </div>
+                <span>Notification </span>
+            </a>
+            <a asp-action="Settings" asp-controller="Profile" aps-route-language="en" class="@Html.IsSelected("Profile", "Settings") link__item d-flex align-items-center gap-15">
+                <div class="icon d-flex align-items-center justify-content-center rounded-pill">
+                    <img src="~/images/settings.svg" width="25" height="25" class="object-fit-contain" alt="settings" />
+                </div>
+                <span>Settings </span>
+            </a>
+        </div>
+    </div>
+    <div>
+        <hr class="mt-0 mb-30 opacity-100" />
+        <form asp-controller="Account" asp-action="Logout" asp-route-language="en" method="post" class="w-100">
+            <button type="submit" class="bg-transparent border-0 p-0 text-black">
+                @_localizer["Sign Out"]
+            </button>
+        </form>
+    </div>
+</div>

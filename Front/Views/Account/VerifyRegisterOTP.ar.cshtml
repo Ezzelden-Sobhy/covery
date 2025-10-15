@@ -1,0 +1,60 @@
+﻿@model VerifyOTPViewModel
+@{
+    ViewData["title"] = "Signup";
+    ViewData["MenuFooter"] = "false";
+
+    var banner = await _configurationService.GetConfigurationWebAsync("en");
+}
+<div class="account__page py-lg-0 py-50" style="background-image: url('@banner.LoginBanner?w=1920&h=1080&mode=crop&scale=both&quality=70')" dir="rtl">
+    <div class="container-fluid px-lg-60 px-md-50 px-30">
+        <div class="row justify-content-md-center">
+            <div class="col-lg-4 offset-lg-8 col-md-8 bg-white min-vh-100 d-flex py-50 flex-column align-items-center justify-content-center">
+                <img src="~/images/covery.svg" width="282" class="d-block mx-auto" />
+                <form asp-action="VerifyRegisterOTP" asp-controller="Account" method="post" class="mt-30 w-100 px-lg-50 px-md-40 px-30">
+                    @Html.AntiForgeryToken()
+                    <input asp-for="Language" type="hidden" />
+                    @if (!string.IsNullOrEmpty(TempData["SuccessMessage"]?.ToString()))
+                    {
+                        <div class="alert alert-success text-center">
+                            <p>@TempData["SuccessMessage"]</p>
+                        </div>
+                    }
+                    @if (!string.IsNullOrEmpty(TempData["ErrorMessage"]?.ToString()))
+                    {
+                        <div class="alert alert-danger text-center">
+                            <p>@TempData["ErrorMessage"]</p>
+                        </div>
+                    }
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger text-center">
+                            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                            {
+                                <p>@error.ErrorMessage</p>
+                            }
+                        </div>
+                    }
+
+                    <div class="mb-20 position-relative">
+                        <label class="form-label d-flex align-items-center gap-10 mb-10">
+                            <img src="~/images/password.svg" alt="رمز التحقق" width="24" />
+                            <span>أدخل رمز التحقق</span>
+                        </label>
+                        <input asp-for="OTP" placeholder="أدخل رمز التحقق المرسل إليك" class="form-control text-right" />
+                        <span asp-validation-for="OTP" class="field-validation-error"></span>
+                    </div>
+                   
+                    @Html.HiddenFor(e => e.VerificationMethod)
+
+                    <button type="submit" class="btn btn-black mt-10 w-100">تأكيد رمز التحقق</button>
+                    <div class="d-flex justify-content-between gap-4 mt-20">
+                        <a asp-action="ResendRegisterOTP" asp-controller="Account" asp-route-language="@Model.Language" class="text-black">@_localizer["ارسال مرة اخري"]</a>
+                        <a href="mailto:@banner.DefaultEmail" class="text-black">@_localizer["تواصل مع الدعم"]</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+

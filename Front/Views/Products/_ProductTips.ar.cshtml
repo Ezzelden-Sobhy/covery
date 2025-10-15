@@ -1,0 +1,19 @@
+﻿
+@model Application.ViewModels.Product.ProductDetailsLightVM
+@if (Model.ProductTips != null && Model.ProductTips.Any())
+{
+
+    @foreach (var item in Model.ProductTips)
+    {
+        <div class="rounded-sm d-flex align-items-center gap-15 border border-light px-20 py-15 card__icon">
+            <div class="icon d-flex align-items-center justify-content-center rounded-pill bg-primary">
+                <img src="@item.Picture" width="28" alt="shipping" />
+            </div>
+            <div>
+                <span class="fw-medium">  @item.Name</span> <br />
+                <span class="fw-light">@item.Description</span>
+            </div>
+        </div>
+    }
+
+}

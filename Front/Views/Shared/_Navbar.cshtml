@@ -1,0 +1,93 @@
+﻿
+<nav class="navbar navbar-expand-lg bg-primary">
+    <div class="container-fluid px-xl-60 px-lg-30 px-20">
+        <div class="flex flex-column gap-15 navbar__sm">
+            <div class="d-flex align-items-center justify-content-between">
+                <a class="navbar-brand" asp-action="Index" asp-controller="Home">
+                    <img src="~/images/covery.svg" width="100" alt="covery"/>
+                </a>
+                <div class="d-flex align-items-center gap-10">
+
+                    <partial name="_Language_Navbar_Sm"/>
+                    <partial name="_Profile_Navbar_Sm"/>
+                    <partial name="_Cart_Navbar_Sm"/>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="form__search mt-lg-0 mt-10">
+               <partial name="_Search_Navbar_Sm"/>
+            </div>
+        </div>
+        <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+            <partial name="_Category_Navbar_Lg"/>
+
+            <div class="d-flex gap-20 align-items-center justify-content-end form__search w-50">
+                <partial name="_Search_Navbar_Lg"/>
+                <partial name="_Language_Navbar_Lg"/>
+                <partial name="_Profile_Navbar_Lg"/>
+                <partial name="_Cart_Navbar_Lg"/>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+@await Component.InvokeAsync("CategoryList", new { language = "en" })
+
+<script>
+    function updateCartCount() {
+        $.get('@Url.Action("UpdateCartCount", "Cart")', function (data) {
+            $('#cart-count, #cart-count-sm').html(data); 
+        });
+    }
+
+    function validateSearch() {
+        const searchInput = document.getElementById('searchInput').value.trim();
+        const errorMessage = document.getElementById('searchError');
+
+        errorMessage.style.display = 'none';
+        errorMessage.innerText = '';
+
+        if (searchInput.length === 0) {
+            errorMessage.innerText = 'Please enter a search term.';
+            errorMessage.style.display = 'block';
+            return false;
+        }
+
+        if (searchInput.length < 3) {
+            errorMessage.innerText = 'Search term must be at least 3 characters long.';
+            errorMessage.style.display = 'block';
+            return false;
+        }
+
+        return true;
+    }
+
+    function validateSearchFullScreen() {
+        const searchInput = document.getElementById('searchInputFullScreen').value.trim();
+        const errorMessage = document.getElementById('searchErrorFullScreen');
+
+        errorMessage.style.display = 'none';
+        errorMessage.innerText = '';
+
+        if (searchInput.length === 0) {
+            errorMessage.innerText = 'Please enter a search term.';
+            errorMessage.style.display = 'block';
+            return false;
+        }
+
+        if (searchInput.length < 3) {
+            errorMessage.innerText = 'Search term must be at least 3 characters long.';
+            errorMessage.style.display = 'block';
+            return false;
+        }
+
+        return true;
+    }
+</script>

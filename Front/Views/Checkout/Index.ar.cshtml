@@ -1,0 +1,1026 @@
+﻿@using Application.DTO.Order
+@using Application.ViewModels.Users
+@using Domain.Models.Constants
+@model OrderDto?
+
+@{
+    ViewData["title"] = "الدفع";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency;
+    bool enableVerification = await _configurationService.GetEnableVerificationAsync();
+
+}
+
+<div class="cart__page py-lg-80 py-md-70 py-60">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-12 mb-30">
+                <div class="heading">
+                    <h2 class="mb-0">طلبك</h2>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="cart__list d-flex flex-column gap-20">
+                    <div class="cart__list d-flex flex-column gap-20">
+                        @if (Model.Items != null && Model.Items.Count > 0)
+                        {
+                            foreach (var item in Model.Items)
+                            {
+                                <div id="product_@item.Id" data-id="@item.Id" class="p-10 border border-light rounded-sm position-relative">
+                                    <div class="row align-items-md-center align-items-end">
+                                        <div class="col-md-4">
+                                            <div class="d-flex gap-10 align-items-center">
+                                                <div class="bg-light rounded-sm">
+                                                    @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                                    {
+                                                        <img alt="@item.ProductName" src="@item.Picture?w=120&h=120&mode=pad&scale=both&quality=70"
+                                                             class="object-fit-contain img-fluid rounded-sm"
+                                                             style="width: 120px; height: 120px; object-fit: contain;" />
+                                                    }
+
+                                                </div>
+                                                <div>
+                                                    <div class="fw-bold">@item.ProductName</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 col-6">
+                                            <div>السعر</div>
+                                            <div class="fw-bold">
+                                                @item.Price.ToString("F2") @currency
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-3 col-6">
+                                            <div>الكمية</div>
+                                            @item.Quantity
+                                        </div>
+
+                                        <div class="col-md-2">
+                                            <div>
+                                                <div>المجموع الكلي</div>
+                                            </div>
+                                            <div class="fw-bold">
+                                                @item.TotalItemPrice.ToString("F2") @currency
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="text-center">
+                                <p>طلبك فارغ</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="border border-light rounded-sm p-lg-30 px-md-20 p-15 d-flex flex-column gap-30 mt-30">
+                    <div class="d-flex flex-column gap-10">
+                        <div class="heading d-flex align-items-center gap-10">
+                            <img src="~/images/location.svg" width="30" />
+                            <h2 class="mb-0">عنوان الشحن</h2>
+                        </div>
+                    </div>
+                    <div class="addresses addresses__radio">
+                        <div class="row">
+                            @if (ViewBag.UserAddresses != null)
+                            {
+                                @foreach (var address in ViewBag.UserAddresses)
+                                {
+                                    <div class="col-lg-6 mb-20">
+                                        <input type="radio"
+                                               name="address"
+                                               id="address-@address.Id"
+                                               value="@address.Id"
+                                               @(Model?.UserAddressId == address.Id ? "checked" : "")
+                                               onchange="updateOrderAddress(@address.Id)" />
+
+                                        <label for="address-@address.Id" class="d-block">
+                                            <div class="d-flex flex-wrap flex-column gap-10 justify-content-between p-lg-30 p-md-20 p-15 border border-light rounded-sm">
+                                                @if (@address.Area is not null)
+                                                {
+                                                    <h5 class="mb-0 fw-bold"> @address.Area </h5>
+                                                }
+                                                else
+                                                {
+                                                    <h5 class="mb-0 fw-bold"> @address.CityName </h5>
+                                                }
+                                                <div>@address.Building</div>
+                                                <div class="d-flex align-items-center gap-10">
+                                                    <img src="~/images/phone.svg" width="18" alt="phone" />
+                                                    <span>@address.MobileNumber</span>
+                                                </div>
+                                                <div class="mt-10 row">
+                                                    <div class="col-xl-6 col-lg-12 col-md-6">
+                                                        <button class="btn btn-black d-flex align-items-center justify-content-center gap-10 w-100" onclick="editAddress(@address.Id)">
+                                                            <img src="~/images/edit.svg" width="22" alt="edit" />
+                                                            <span>تعديل</span>
+                                                        </button>
+                                                    </div>
+                                                    <div class="col-xl-6 col-lg-12 col-md-6 mt-md-0 mt-10">
+                                                        <form asp-controller="Profile" asp-action="RemoveAddresses" method="post" class="d-inline" onsubmit="event.preventDefault(); DeleteRow('@Url.Action("RemoveAddresses", "Profile", new { id = address.Id })', 'ar')">
+                                                            <input type="hidden" name="Id" value="@address.Id" />
+                                                            <button type="submit" class="btn btn-outline-black d-flex align-items-center justify-content-center gap-10 w-100">
+                                                                <img src="~/images/trash.svg" width="25" alt="Trash" />
+                                                                <span>حذف</span>
+                                                            </button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </label>
+                                    </div>
+                                }
+                            }
+                        </div>
+                    </div>
+                    <div class="btn__actions">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <button class="btn btn-black w-100 text-center" data-bs-toggle="modal" data-bs-target="#newAddressModal">
+                                    إضافة عنوان جديد
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 mt-lg-0 mt-30">
+                @if (Model != null && Model.Items.Any())
+                {
+                    <div class="border border-light rounded-sm p-lg-30 p-md-20 p-15">
+                        <div class="heading__sm fw-bold d-flex align-items-center justify-content-between">
+                            <div>المجموع الفرعي </div>
+                            <div id="subtotal">@Model.Subtotal.ToString("N2") @currency</div>
+                        </div>
+                        <hr />
+
+                        <div class="discount d-flex flex-column gap-10">
+                            <div>أدخل كود الخصم</div>
+
+                            <div class="position-relative bg-white border-light rounded-pill">
+                                <form id="coupon-form">
+                                    @Html.AntiForgeryToken()
+                                    <input type="text" id="coupon-code" class="form-control" placeholder="الكود"
+                                           value="@(Model.AppliedCoupon != null ? Model.AppliedCoupon.Code : "")" />
+                                    <button type="submit" id="apply-coupon-button"
+                                            class="btn btn-black h-100 d-flex align-items-center justify-content-center position-absolute top-50 start-0 translate-middle-y rounded-end-0 px-20">
+                                        قبول
+                                    </button>
+                                </form>
+                            </div>
+
+                            <div id="message"></div>
+
+                            @if (Model.AppliedCoupon != null)
+                            {
+                                <div class="applied-coupon d-flex align-items-center justify-content-between mt-10">
+                                    <div>كود الخصم: <strong>@Model.AppliedCoupon.Code</strong></div>
+                                    <button id="remove-coupon-button" class="btn btn-danger btn-sm">إزالة</button>
+                                </div>
+                            }
+
+                            <form id="checkoutForm" method="post" action="@Url.Action("ConfirmOrder", "Checkout")">
+                                @Html.AntiForgeryToken()
+                                <div class="checkout-container">
+                                    <div>اختر طريقة الدفع</div>
+                                    <div class="checkout__payment--method">
+                                        <div class="row">
+
+                                            <div class="col-6 mb-5">
+                                                <div class="payment__item">
+                                                    <input type="radio" name="method" id="cash" value="0" />
+                                                    <label for="cash" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                                        <img src="~/images/shipping.svg" width="30" alt="card" class="object-fit-contain" />
+                                                        <span>الدفع عند الاستلام</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-6 mb-5">
+                                                <div class="payment__item"> 
+                                                     <input type="radio" name="method" id="card" value="1" /> 
+                                                     <label for="card" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light"> 
+                                                         <img src="~/images/payment.svg" width="30" alt="card" class="object-fit-contain" /> 
+                                                         <span>بطاقة ائتمان</span> 
+                                                     </label> 
+                                                 </div> 
+                                             </div>
+
+
+                                            <div class="col-6 mb-5">
+                                                <div class="payment__item">
+                                                    <input type="radio" name="method" id="MobileWallet" value="2" />
+                                                    <label for="MobileWallet" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                                        <img src="~/images/payment.svg" width="30" alt="Mobile Wallet" class="object-fit-contain" />
+                                                        <span>المحافظ الالكترونية</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+
+                                           @*  <div class="col-6 mb-5">
+                                                <div class="payment__item">
+                                                    <input type="radio" name="method" id="VaLU" value="3" />
+                                                    <label for="VaLU" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                                        <img src="~/images/payment.svg" width="30" alt="VaLU" class="object-fit-contain" />
+                                                        <span>VaLU</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-6 mb-5">
+                                                <div class="payment__item">
+                                                    <input type="radio" name="method" id="ApplePay" value="4" />
+                                                    <label for="ApplePay" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                                        <img src="~/images/payment.svg" width="30" alt="Apple Pay" class="object-fit-contain" />
+                                                        <span>Apple Pay</span>
+                                                    </label>
+                                                </div>
+                                            </div> *@
+                                            
+
+                                        </div>
+                                    </div>
+
+                                    <input type="hidden" name="OrderId" value="@Model?.Id" />
+                                    <input type="hidden" name="AddressId" id="selectedAddressId" />
+                                    <input type="hidden" name="PaymentType" id="selectedPaymentMethod" />
+
+                                    <div class="heading__sm d-flex align-items-center justify-content-between mt-10" id="discount-section"
+                                         style="display: @((Model.DiscountAmount > 0) ? "flex" : "none")">
+                                        <div>الخصم</div>
+                                        <div id="discount-amount">-@Model.DiscountAmount.ToString("N2") @currency</div>
+                                    </div>
+
+                                    <div class="heading__sm d-flex align-items-center justify-content-between mt-10" id="total-after-discount-section"
+                                         style="display: @((Model.TotalPriceAfterDiscount > 0) ? "flex" : "none")">
+                                        <div>الإجمالي بعد الخصم</div>
+                                        <div id="total-price-after-discount">@Model.TotalPriceAfterDiscount.ToString("N2") @currency</div>
+                                    </div>
+                                    <div class="heading__sm d-flex align-items-center justify-content-between mt-10" id="vat-section" style="display: @((Model.VAT > 0) ? "flex" : "none")">
+                                        <div>ضريبة القيمة المضافة</div>
+                                        <div id="vat">@Model.VAT.ToString("N2") @currency</div>
+                                    </div>
+
+                                    <div class="heading__sm d-flex align-items-center justify-content-between mt-10" style="display: flex;">
+                                        <div>تكلفة التوصيل</div>
+                                        <div id="delivery-charge">@Model.DeliveryPrice.ToString("N2") @currency</div>
+                                    </div>
+
+                                    <div class="heading__sm fw-bold d-flex align-items-center justify-content-between mt-10" style="display: flex;">
+                                        <div>الإجمالي الكلي</div>
+                                        <div id="grand-total">@Model.GrandTotal.ToString("N2") @currency</div>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-black w-100 text-center mt-10 disabled" id="placeOrderButton">
+                                        تأكيد الطلب
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="newAddressModal" tabindex="-1" aria-labelledby="newAddressModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">إضافة عنوان جديد</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <partial name="_AddAddresses" model="new UserAddressVM { Language = Languages.ArabicLanguage, IsCheckOut = true }" />
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="EditAddressModal" tabindex="-1" aria-labelledby="EditAddressModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">تعديل العنوان</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <partial name="_EditAddresses" model="new UserAddressVM()" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- طريقة التحقق -->
+<div class="modal fade" id="verificationMethodModal" tabindex="-1" aria-labelledby="verificationMethodModalLabel" aria-hidden="true" dir="rtl" lang="ar">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">اختر طريقة التحقق</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+            </div>
+            <div class="modal-body">
+                <form id="methodForm">
+                    <div class="checkout__payment--method">
+                        <div class="row">
+                            <div class="col-6">
+                                <div class="payment__item">
+                                    <input type="radio" name="method" id="mobile" value="mobile">
+                                    <label for="mobile" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                        <img src="~/images/phone.svg" width="30" alt="mobile" class="object-fit-contain" />
+                                        <span>الهاتف المحمول</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="payment__item">
+                                    <input type="radio" name="method" id="email" value="email">
+                                    <label for="email" class="d-flex flex-column gap-10 p-15 rounded-sm border border-light">
+                                        <img src="~/images/email.svg" width="30" alt="email" class="object-fit-contain" />
+                                        <span>البريد الإلكتروني</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-black w-100 mt-20">متابعة</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- نافذة التحقق برمز OTP -->
+<div class="modal fade" id="otpModal" tabindex="-1" aria-labelledby="otpModalLabel" aria-hidden="true" dir="rtl" lang="ar">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-35">
+            <div class="modal-header border-0">
+                <div class="heading">
+                    <h2 class="mb-0">تحقق من رمز OTP</h2>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+            </div>
+            <div class="modal-body">
+                <form id="otpForm">
+                    <div class="mb-30">
+                        <label for="otpCode" class="form-label">أدخل رمز OTP</label>
+                        <input type="text" id="otpCode" name="code" class="form-control" placeholder="أدخل رمز التحقق OTP">
+                    </div>
+                    <button type="submit" class="btn btn-black w-100">تحقق</button>
+                    <a href="#" id="resendOtp" class="d-block text-center mt-10">إعادة إرسال OTP</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        let currentFormType = 'add'; // 'add' or 'edit'
+        let currentAddressId = null;
+        let verificationMethod = null;
+        let isOtpProcessActive = false;
+        var enableVerification = @Json.Serialize(enableVerification);
+
+        function updateOrderAddress(addressId)
+        {
+            const orderId = '@Model?.Id';
+            const currency = '@currency';
+            const decodeHTML = (html) =>
+            {
+                const txt = document.createElement('textarea');
+                txt.innerHTML = html;
+                return txt.value;
+            };
+
+            const decodedCurrency = decodeHTML(currency);
+            fetch('/ar/Checkout/AddAddressToOrder', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value
+                },
+                body: JSON.stringify({
+                    orderId: orderId,
+                    userAddressId: addressId
+                })
+            })
+                .then(response => response.json())
+                .then(data =>
+                {
+                    if (data.status)
+                    {
+                        document.getElementById('delivery-charge').innerText = `${data.data.deliveryCharge.toFixed(2)} ${decodedCurrency}`;
+                        document.getElementById('grand-total').innerText = `${data.data.grandTotal.toFixed(2)} ${decodedCurrency}`;
+
+                        const placeOrderButton = document.getElementById('place-order-button');
+                        if (placeOrderButton)
+                        {
+                            placeOrderButton.disabled = false;
+                        }
+                    } else
+                    {
+                        alert(data.message);
+                    }
+                })
+                .catch(error => console.error('Error:', error));
+        }
+        document.addEventListener('DOMContentLoaded', function ()
+        {
+            const placeOrderButton = document.getElementById('placeOrderButton');
+             const cardRadio = document.getElementById('card');
+            const cashRadio = document.getElementById('cash');
+            const MobileWalletRadio = document.getElementById('MobileWallet');
+
+            const addressRadios = document.querySelectorAll('input[name="address"]');
+            const selectedPaymentMethod = document.getElementById('selectedPaymentMethod');
+            const selectedAddressId = document.getElementById('selectedAddressId');
+            const checkoutForm = document.getElementById('checkoutForm');
+            let paymentType = null;
+            let addressId = null;
+
+            function updatePlaceOrderButton()
+            {
+                const isAddressSelected = addressId !== null;
+                const isPaymentMethodSelected = paymentType !== null;
+                if (isAddressSelected && isPaymentMethodSelected)
+                {
+                    placeOrderButton.classList.remove('disabled');
+                    placeOrderButton.removeAttribute('disabled');
+                } else
+                {
+                    placeOrderButton.classList.add('disabled');
+                    placeOrderButton.setAttribute('disabled', true);
+                }
+            }
+
+            addressRadios.forEach(radio =>
+            {
+                radio.addEventListener('change', function ()
+                {
+                    addressId = this.value;
+                    selectedAddressId.value = addressId;
+                    updatePlaceOrderButton();
+                });
+
+                if (radio.checked)
+                {
+                    addressId = radio.value;
+                    selectedAddressId.value = addressId;
+                    updateOrderAddress(parseInt(addressId));
+                }
+            });
+
+           cardRadio.addEventListener('change', function ()
+            {
+                paymentType = 1;
+                selectedPaymentMethod.value = paymentType;
+                updatePlaceOrderButton();
+            });
+
+            cashRadio.addEventListener('change', function ()
+            {
+                paymentType = 0;
+                selectedPaymentMethod.value = paymentType; // Update hidden input
+                updatePlaceOrderButton();
+            });
+
+            MobileWalletRadio.addEventListener('change', function ()
+            {
+                paymentType = 2;
+                selectedPaymentMethod.value = paymentType;
+                updatePlaceOrderButton();
+            });
+
+            checkoutForm.addEventListener('submit', function (e)
+            {
+                if (!addressId || paymentType === null)
+                {
+                    e.preventDefault();
+                    alert('الرجاء اختيار العنوان وطريقة الدفع');
+                    return;
+                }
+            });
+
+            updatePlaceOrderButton();
+        });
+
+        function loadTime()
+        {
+            const dateTimePicker = $(".datetime__picker");
+            if (dateTimePicker.length > 0)
+            {
+                dateTimePicker.datetimepicker({
+                    useCurrent: false,
+                    format: "hh:mm A",
+                });
+            }
+        }
+
+        function editAddress(addressId)
+        {
+            $.ajax({
+                url: '/ar/Profile/GetUserAddresses',
+                type: 'GET',
+                data: { id: addressId },
+                success: function (data)
+                {
+                    $('#EditAddressModal .modal-body').html(data);
+                    $('#EditAddressModal').modal('show');
+                    loadCitiesEdit($("#StateIdEdit").val(), $("#city_Id_edit").val(), "cities_div_Edit");
+                    $('#StateIdEdit').change(function () { loadCities($("#StateIdEdit").val(), null, "cities_div_Edit"); });
+                    loadTime();
+                },
+                error: function (xhr, status, error)
+                {
+                    console.error("Error: ", error);
+                }
+            });
+        }
+
+        $(document).ready(function ()
+        {
+            var appliedCoupon = '@(Model.AppliedCoupon != null ? Model.AppliedCoupon.Code : "")';
+
+            if (appliedCoupon !== "")
+            {
+                $('#coupon-code').val(appliedCoupon).prop('disabled', true);
+                $('#apply-coupon-button').hide();
+
+                if ($('.applied-coupon').length === 0)
+                {
+                    var appliedCouponHtml = `
+                                    <div class="applied-coupon d-flex align-items-center justify-content-between mt-10">
+                                        <div>رمز الخصم المطبق: <strong>${appliedCoupon}</strong></div>
+                                        <button id="remove-coupon-button" class="btn btn-danger btn-sm">إزالة</button>
+                                    </div>
+                                `;
+                    $('#coupon-form').after(appliedCouponHtml);
+                }
+            }
+
+            $('#coupon-form').submit(function (event)
+            {
+                event.preventDefault();
+
+                var code = $('#coupon-code').val().trim();
+                var orderId = @Model.Id;
+
+                if (code === "")
+                {
+                    $('#message').text('يرجى إدخال رمز الخصم.').css('color', 'red');
+                    return;
+                }
+
+                $.ajax({
+                    url: '@Url.Action("ActivateCoupon", "Checkout")',
+                    type: 'POST',
+                    data: {
+                        orderId: orderId,
+                        code: code,
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    success: function (response)
+                    {
+                        if (response.status)
+                        {
+                            var cartData = response.data;
+
+                            $('#subtotal').text(parseFloat(cartData.subtotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            if (parseFloat(cartData.discountAmount) > 0)
+                            {
+                                $('#discount-amount').text('-' + parseFloat(cartData.discountAmount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#discount-section').show();
+                            } else
+                            {
+                                $('#discount-section').hide();
+                            }
+
+                            if (parseFloat(cartData.totalPriceAfterDiscount) > 0)
+                            {
+                                $('#total-price-after-discount').text(parseFloat(cartData.totalPriceAfterDiscount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#total-after-discount-section').show();
+                            } else
+                            {
+                                $('#total-after-discount-section').hide();
+                            }
+
+                            if (parseFloat(cartData.vat) > 0)
+                            {
+                                $('#vat').text(parseFloat(cartData.vat).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#vat-section').show();
+                            } else
+                            {
+                                $('#vat-section').hide();
+                            }
+
+                            $('#grand-total').text(parseFloat(cartData.grandTotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+
+                            $('#message').text('تم تطبيق الخصم بنجاح.').css('color', 'green');
+
+
+                            $('#apply-coupon-button').hide();
+                            $('#coupon-code').prop('disabled', true);
+
+                            $('#coupon-code').val(code);
+
+                            $('.applied-coupon').remove();
+                            var appliedCouponHtml = `
+                                            <div class="applied-coupon d-flex align-items-center justify-content-between mt-10">
+                                                <div>رمز الخصم المطبق: <strong>${code}</strong></div>
+                                                <button id="remove-coupon-button" class="btn btn-danger btn-sm">إزالة</button>
+                                            </div>
+                                        `;
+                            $('#coupon-form').after(appliedCouponHtml);
+                        } else
+                        {
+                            $('#message').text(response.message).css('color', 'red');
+                        }
+                    },
+                    error: function (xhr, status, error)
+                    {
+                        $('#message').text('حدث خطأ أثناء تطبيق الخصم.').css('color', 'red');
+                    }
+                });
+            });
+
+            $(document).on('click', '#remove-coupon-button', function ()
+            {
+                var orderId = @Model.Id;
+
+                $.ajax({
+                    url: '@Url.Action("RemoveCoupon", "Checkout")',
+                    type: 'POST',
+                    data: {
+                        orderId: orderId,
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    success: function (response)
+                    {
+                        if (response.status)
+                        {
+                            var cartData = response.data;
+
+                            $('#subtotal').text(parseFloat(cartData.subtotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            if (parseFloat(cartData.discountAmount) > 0)
+                            {
+                                $('#discount-amount').text('-' + parseFloat(cartData.discountAmount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#discount-section').show();
+                            } else
+                            {
+                                $('#discount-section').hide();
+                            }
+
+                            if (parseFloat(cartData.totalPriceAfterDiscount) > 0)
+                            {
+                                $('#total-price-after-discount').text(parseFloat(cartData.totalPriceAfterDiscount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#total-after-discount-section').show();
+                            } else
+                            {
+                                $('#total-after-discount-section').hide();
+                            }
+
+                            if (parseFloat(cartData.vat) > 0)
+                            {
+                                $('#vat').text(parseFloat(cartData.vat).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#vat-section').show();
+                            } else
+                            {
+                                $('#vat-section').hide();
+                            }
+
+                            $('#grand-total').text(parseFloat(cartData.grandTotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            $('#message').text('تم إزالة الخصم بنجاح.').css('color', 'green');
+
+                            $('.applied-coupon').remove();
+
+                            $('#apply-coupon-button').show();
+                            $('#coupon-code').prop('disabled', false);
+
+                            $('#coupon-code').val('').attr('placeholder', 'الكود');
+                        } else
+                        {
+                            $('#message').text(response.message).css('color', 'red');
+                        }
+                    },
+                    error: function (xhr, status, error)
+                    {
+                        $('#message').text('حدث خطأ أثناء إزالة الخصم.').css('color', 'red');
+                    }
+                });
+            });
+
+
+            $(document).on('submit', '#addAddressForm, #editAddressForm', function (e) {
+            e.preventDefault();
+            const formSelector = `#${$(this).attr('id')}`;
+            currentFormType = formSelector === '#addAddressForm' ? 'add' : 'edit';
+            currentAddressId = currentFormType === 'edit' ? $(this).find('input[name="Id"]').val() : null;
+            if (enableVerification) {
+            $('#verificationMethodModal').modal('show');
+            } else {
+            submitAddressForm();
+            }
+        });
+
+        // Verification method selection
+        $('#methodForm').submit(function (e) {
+            e.preventDefault();
+            const method = $('input[name="method"]:checked').val();
+            if (!method) {
+                showError('Please select a verification method.');
+                return;
+            }
+            $('#verificationMethodModal').modal('hide');
+            generateOTP(method);
+        });
+
+        function generateOTP(method) {
+            showLoading(true, 'methodForm');
+            const formSelector = currentFormType === 'add' ? '#addAddressForm' : '#editAddressForm';
+            const email = $(formSelector).find('input[name="Email"]').val() || '';
+            const mobileNumber = $(formSelector).find('input[name="MobileNumber"]').val() || '';
+
+            // Disable add address submit button
+            if (currentFormType === 'add') {
+                $('#addAddressSubmit').prop('disabled', true);
+            }
+
+            $.ajax({
+                url: '@Url.Action("GenerateOTPForAddress", "Checkout")',
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({ method: method, email: email, mobileNumber: mobileNumber }),
+                headers: { 'RequestVerificationToken': $('input[name="__RequestVerificationToken"]').val() },
+                success: function (response) {
+                    showLoading(false, 'methodForm');
+                    if (response.success) {
+                        verificationMethod = method;
+                        $('#otpCode').val('');
+                        $('#otpModal').modal('show');
+                        $('#otpCode').focus();
+                    } else {
+                        // Re-enable submit button if OTP generation fails
+                        if (currentFormType === 'add') {
+                            $('#addAddressSubmit').prop('disabled', false);
+                        }
+                        const msg = response.minutesLeft ? `${response.message} Please wait ${response.minutesLeft} minutes.` : response.message || 'Failed to send OTP.';
+                        showError(msg);
+                        $('#newAddressModal').modal('show');
+                    }
+                },
+                error: function (xhr) {
+                    showLoading(false, 'methodForm');
+                    // Re-enable submit button on error
+                    if (currentFormType === 'add') {
+                        $('#addAddressSubmit').prop('disabled', false);
+                    }
+                    showError('An error occurred while generating OTP.');
+                    $('#newAddressModal').modal('show');
+                }
+            });
+        }
+
+        // OTP verification
+        $('#otpForm').submit(function (e) {
+            e.preventDefault();
+            const code = $('#otpCode').val().trim();
+            if (!code) {
+                showError('Please enter the OTP code.');
+                return;
+            }
+            verifyOTP(code);
+        });
+
+        function verifyOTP(code) {
+            showLoading(true, 'otpForm');
+            $.ajax({
+                url: '@Url.Action("VerifyOTPForAddress", "Checkout")',
+                type: 'POST',
+                data: { code: code },
+                headers: { 'RequestVerificationToken': $('input[name="__RequestVerificationToken"]').val() },
+                success: function (response) {
+                    showLoading(false, 'otpForm');
+                    if (response.success) {
+                        $('#otpModal').modal('hide');
+                        const formSelector = currentFormType === 'add' ? '#addAddressForm' : '#editAddressForm';
+                        $(formSelector).append(`<input type="hidden" name="OtpVerified" value="true" />`);
+                        $(formSelector).append(`<input type="hidden" name="VerificationMethod" value="${verificationMethod}" />`);
+                        submitAddressForm();
+                    } else {
+                        const msg = response.minutesLeft ? `${response.message} Please wait ${response.minutesLeft} minutes.` : response.message || 'Invalid or expired OTP.';
+                        showError(msg);
+                        $('#otpCode').val('').focus();
+                    }
+                },
+                error: function (xhr) {
+                    showLoading(false, 'otpForm');
+                    showError('An error occurred while verifying OTP.');
+                }
+            });
+        }
+
+        // Resend OTP
+        $('#resendOtp').click(function (e) {
+            e.preventDefault();
+            if (!verificationMethod) {
+                showError('Verification method not selected.');
+                return;
+            }
+            resendOTP(verificationMethod);
+        });
+
+        function resendOTP(method) {
+            showLoading(true, 'otpForm');
+            const formSelector = currentFormType === 'add' ? '#addAddressForm' : '#editAddressForm';
+            const email = $(formSelector).find('input[name="Email"]').val() || '';
+            const mobileNumber = $(formSelector).find('input[name="MobileNumber"]').val() || '';
+
+            $.ajax({
+                url: '@Url.Action("ResendOTPForAddress", "Checkout")',
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({ method: method, email: email, mobileNumber: mobileNumber }),
+                headers: { 'RequestVerificationToken': $('input[name="__RequestVerificationToken"]').val() },
+                success: function (response) {
+                    showLoading(false, 'otpForm');
+                    if (response.success) {
+                        showSuccess(response.message || 'OTP resent successfully.');
+                        $('#otpCode').val('').focus();
+                    } else {
+                        const msg = response.minutesLeft ? `${response.message} Please wait ${response.minutesLeft} minutes.` : response.message || 'Failed to resend OTP.';
+                        showError(msg);
+                    }
+                },
+                error: function (xhr) {
+                    showLoading(false, 'otpForm');
+                    showError('An error occurred while resending OTP.');
+                }
+            });
+        }
+
+        function submitAddressForm() {
+            const formSelector = currentFormType === 'add' ? '#addAddressForm' : '#editAddressForm';
+            const actionUrl = currentFormType === 'add' ? '@Url.Action("AddAddress", "Checkout")' : '@Url.Action("EditAddresses", "Profile")';
+            showLoading(true, formSelector.replace('#', ''));
+            $.ajax({
+                url: actionUrl,
+                type: 'POST',
+                data: $(formSelector).serialize(),
+                success: function (resp) {
+                    showLoading(false, formSelector.replace('#', ''));
+                    if (resp.success) {
+                        showSuccess(resp.message || (currentFormType === 'add' ? 'Address added successfully.' : 'Address updated successfully.'));
+                        $('#newAddressModal, #EditAddressModal, #otpModal').modal('hide');
+                        setTimeout(() => {
+                            const language = $('#Language').val() || 'en';
+                            location.href = '@Url.Action("Index", "Checkout")' + '?Language=' + language;
+                        }, 1500);
+                    } else {
+                        // Re-enable submit button if submission fails
+                        if (currentFormType === 'add') {
+                            $('#addAddressSubmit').prop('disabled', false);
+                        }
+                        handleFormErrors(resp, formSelector);
+                    }
+                },
+                error: function (xhr) {
+                    showLoading(false, formSelector.replace('#', ''));
+                    // Re-enable submit button on error
+                    if (currentFormType === 'add') {
+                        $('#addAddressSubmit').prop('disabled', false);
+                    }
+                    const msg = xhr.responseJSON?.message || `An error occurred while ${currentFormType === 'add' ? 'adding' : 'updating'} the address.`;
+                    showError(msg);
+                }
+            });
+        }
+
+        function showError(message) {
+            clearMessages();
+            const activeModal = $('.modal.show');
+            if (activeModal.length) {
+                activeModal.find('.modal-body').prepend(
+                    `<div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        ${message}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>`
+                );
+            } else {
+                alert(message);
+            }
+        }
+
+        function showSuccess(message) {
+            clearMessages();
+            const activeModal = $('.modal.show');
+            if (activeModal.length) {
+                activeModal.find('.modal-body').prepend(
+                    `<div class="alert alert-success alert-dismissible fade show" role="alert">
+                        ${message}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>`
+                );
+            } else {
+                alert(message);
+            }
+        }
+
+        function clearMessages() {
+            $('.alert').remove();
+        }
+
+        function handleFormErrors(response, formSelector) {
+            if (response.errors) {
+                let errorHtml = '<div class="alert alert-danger"><ul class="mb-0">';
+                Object.values(response.errors).forEach(fieldErrors => {
+                    fieldErrors.forEach(error => {
+                        errorHtml += `<li>${error}</li>`;
+                    });
+                });
+                errorHtml += '</ul></div>';
+                $(formSelector + ' .modal-body').prepend(errorHtml);
+                $(formSelector.replace('#', '#') + 'Modal').modal('show');
+            } else {
+                showError(response.message || 'Validation failed.');
+            }
+        }
+
+        function showLoading(show, formId) {
+            if (show) {
+                $(`#${formId} button[type="submit"]`).prop('disabled', true).append('<span class="spinner-border spinner-border-sm ms-2"></span>');
+            } else {
+                $(`#${formId} button[type="submit"] .spinner-border`).remove();
+                $(`#${formId} button[type="submit"]`).prop('disabled', false);
+            }
+        }
+
+        $('#otpModal').modal({
+            backdrop: 'static',
+            keyboard: false
+        });
+
+        // Reset state on modal close
+        $('.modal').on('hidden.bs.modal', function () {
+            const modalId = $(this).attr('id');
+            if (modalId === 'verificationMethodModal' || modalId === 'otpModal') {
+                verificationMethod = null;
+                currentFormType = 'add';
+                currentAddressId = null;
+                $('#otpCode').val('');
+                $('input[name="method"]').prop('checked', false);
+                clearMessages();
+                // Remove dynamic hidden fields if present
+                $('input[name="OtpVerified"], input[name="VerificationMethod"]').remove();
+                // Re-enable add address submit button when OTP modal is closed
+                if (modalId === 'otpModal') {
+                    $('#addAddressSubmit').prop('disabled', false);
+                }
+            }
+        });
+
+
+        });
+
+
+        $(function ()
+        {
+            $('#StateId').change(function () { loadCities($("#StateId").val(), null, "cities_div"); });
+        });
+
+        function loadCities(stateId, cityId, cities_div)
+        {
+            $.get('/ar/Profile/GetCitiesByStatId', { stateId, cityId }, function (data)
+            {
+                $('#' + cities_div).html(data);
+            });
+        }
+
+        function loadCitiesEdit(stateId, cityId, cities_div)
+        {
+            $.get('/ar/Profile/GetEditCitiesByStatId', { stateId, cityId }, function (data)
+            {
+                $('#' + cities_div).html(data);
+            });
+        }
+    </script>
+}
+
+<script>
+</script>

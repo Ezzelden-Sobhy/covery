@@ -1,0 +1,6 @@
+﻿@model string
+@if (!String.IsNullOrWhiteSpace(Model))
+{
+    <img data-toggle="tooltip" src="@Model?w=120&h=120&format=jpg"
+         title="<img src='@Model?h=300&mode=pad&format=jpg' class='img-fluid' />" />
+}

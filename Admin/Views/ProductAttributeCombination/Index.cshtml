@@ -1,0 +1,117 @@
+﻿@using Application.ViewModels.Attributes
+@model IEnumerable<ProductAttributeCombinationViewModel>
+
+@{
+    ViewData["Title"] = "Attribute Combinations";
+    ViewData["Main"] = "Products";
+    var productId = ViewBag.ProductId;
+    var currentController = ViewContext.RouteData.Values["controller"].ToString();
+
+}
+
+<div class="content-wrapper">
+
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+        <div class="text-right ">
+            <a asp-action="Edit" asp-controller="Products" asp-route-id="@productId" class=" btn-dark  btn-create btn-sm">Edit Product</a>
+            <a asp-action="Index" asp-controller="ProductGalleries" asp-route-ProductId="@productId" class=" btn-dark btn-create btn-sm @(currentController == "ProductGalleries" ? "selected" : "")">Manage Gallery</a>
+            <a asp-action="Index" asp-controller="RelatedProducts" asp-route-Id="@productId" class=" btn-dark btn-create btn-sm @(currentController == "RelatedProducts" ? "selected" : "")">With Products</a>
+            <a asp-action="Index" asp-controller="ProductTips" asp-route-Id="@productId" class=" btn-dark btn-create btn-sm @(currentController == "ProductTips" ? "selected" : "")">Product Tips</a>
+            <a asp-action="Index" asp-controller="ProductReviewTips" asp-route-Id="@productId" class=" btn-dark btn-create btn-sm @(currentController == "ProductReviewTips" ? "selected" : "")">Review Tips</a>
+            <a asp-action="Index" asp-controller="ProductAttributeMappings" asp-route-ProductId="@productId" class=" btn-dark btn-create btn-sm @(currentController == "ProductAttributeMappings" ? "selected" : "")">Attributes</a>
+            <a asp-action="Index" asp-controller="ProductAttributeCombination" asp-route-ProductId="@productId" class=" btn-dark btn-create btn-sm @(currentController == "ProductAttributeCombination" ? "selected" : "")">Attribute Combination</a>
+
+        </div>
+    </div>
+
+    <div class="card main-card w-100">
+        <div class="card-body">
+
+            <div class="d-flex justify-content-end mb-2">
+                <a asp-action="GenerateAllCombinations" asp-route-productId="@productId" class="btn btn-success btn-sm ml-2">
+                    <i class="fa fa-magic" aria-hidden="true"></i>
+                    <span>Generate All Combinations</span>
+                </a>
+            </div>
+
+            <a asp-action="Create" asp-route-productId="@productId" class="btn btn-primary my_btn btn-create btn-sm">
+                <i class="fa fa-plus" aria-hidden="true"></i>
+                <span>Create New Combination</span>
+            </a>
+
+            <table class="table table-striped table-bordered datatable" style="width:100%">
+                <thead>
+                    <tr>
+                        <th></th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.CombinationValuesNames)
+                        </th>
+
+                        <th>
+                            @Html.DisplayNameFor(model => model.SKU)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Price)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Description)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.Published)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.CreatedOnUtc)
+                        </th>
+                        <th>
+                            @Html.DisplayNameFor(model => model.UpdatedOnUtc)
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                <div class="dropdown data-table-dropdown">
+                                    <button type="button" class="btn btn-sm btn-secondary dropdown-toggle"
+                                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Action
+                                    </button>
+                                    <div class="dropdown-menu dropdown-menu-right">
+                                        <a class="dropdown-item" asp-action="Edit" asp-route-productId="@productId" asp-route-id="@item.Id">Edit</a>
+                                        <a class="dropdown-item" onclick='DeleteRow("/@Html.Controller()/JsonDelete/@productId/@item.Id")'>Delete </a>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.CombinationValuesNames)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.SKU)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Price)
+                            </td>
+                         
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Description)
+                            </td>
+                         
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Published)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.CreatedOnUtc)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.UpdatedOnUtc)
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

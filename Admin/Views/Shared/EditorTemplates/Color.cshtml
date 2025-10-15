@@ -1,0 +1,26 @@
+﻿@model string?
+
+@{
+    var name = ViewData.ModelMetadata.DisplayName;
+    name = name.Replace(" ", string.Empty);
+}
+<div class="input-group mb-3">
+    <input type="text" class="form-control cg-color" asp-for="@Model" pattern="^#+([a-fA-F0-9]{6}|[a-fA-F0-9]{3})$" aria-describedby="basic_addon_@name" id="textcolor_@name">
+    <span class="input-group-text" id="basic_addon_@name">
+        <input type="color" pattern="^#+([a-fA-F0-9]{6}|[a-fA-F0-9]{3})$" value="@(Model != null ? Model.Replace("0xFF", "#") : "#000000")" id="hexcolor_@name" />
+    </span>
+</div>
+
+<script>
+    document.getElementById("hexcolor_@name").addEventListener("input", function () {
+        var colorValue = this.value;
+        document.getElementById("textcolor_@name").value = colorValue;
+    });
+
+    document.getElementById("textcolor_@name").addEventListener("input", function () {
+        var colorValue = this.value;
+        if (/^#+([a-fA-F0-9]{6}|[a-fA-F0-9]{3})$/.test(colorValue)) {
+            document.getElementById("hexcolor_@name").value = colorValue;
+        }
+    });
+</script>

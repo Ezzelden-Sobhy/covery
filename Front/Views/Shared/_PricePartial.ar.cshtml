@@ -1,0 +1,19 @@
+﻿@using Application.ViewModels
+@model PriceViewModel
+
+@{
+    var language = Html.Language();
+    var currency = await _configurationService.GetCurrencyAsync(language);
+}
+
+<div>
+    <p>@_localizer["Price"] : @($"{Model.Price:0.00} {currency}")</p>
+    <p> @_localizer["Availability"] : @_localizer[Model.Availability == "Available" ? "متوفر" : "غير متوفر"]</p>
+</div>
+
+
+
+<script>
+    var availabilityStatus = "@Model.Availability";
+    window.parent.postMessage({ availability: availabilityStatus }, '*');
+</script>

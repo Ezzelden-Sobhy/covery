@@ -1,0 +1,310 @@
+﻿@using Application.ViewModels
+@model Application.ViewModels.Product.ProductDetailsLightVM?
+@{
+    ViewData["MenuFooter"] = "true";
+
+    var enableCart = ViewBag.enableCart;
+    var disableBuyButton = Model?.DisableBuyButton ?? false;
+}
+<style>
+    .choose__sizes .custom__radio, .choose__colors .custom__radio, .choose__attributes .custom__radio {
+        min-width: unset !important;
+        max-width: unset !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .choose__sizes .custom__radio label, .choose__colors .custom__radio label, .choose__attributes .custom__radio label {
+        min-width: unset !important;
+        max-width: unset !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        background: #999;
+        cursor: pointer;
+        position: relative;
+        transition: .1s all ease-in-out;
+        padding: 10px;
+    }
+</style>
+
+<div class="product__details--page py-lg-80 py-md-70 py-60">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-12 pb-lg-80 pb-md-70 pb-60">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-7 theia__sidebar">
+                        <div class="row">
+                            <partial name="_ProductBanners" model="Model"/>
+                        </div>
+
+                    </div>
+                    <div class="col-xl-6 col-lg-5">
+
+                        <div class="row">
+
+                            <div class="col-xl-6 product__details">
+                                <div class="d-flex flex-column gap-20">
+                                    @if (Model != null)
+                                    {
+                                        <div class="heading">
+                                            <h1 class="mb-10 fw-bold">@Model.Name</h1>
+
+                                            <div class="d-flex flex-wrap gap-5">
+                                                @if (Model.CategoryName != null)
+                                                {
+                                                    @foreach (var item in Model.CategoryName)
+                                                    {
+                                                        <span class="badge text-bg-secondary">@item</span>
+                                                    }
+                                                }
+                                            </div>
+                                        </div>
+
+                                        <div class="rate d-flex align-items-center gap-5 fw-medium text-grey">
+                                            <img src="~/images/star.svg" alt="star" width="15"/>
+                                            @if (Model.ReviewsCount != null)
+                                            {
+                                                <span>@Model.Rate (@Model.ReviewsCount Reviews)</span>
+                                            }
+                                        </div>
+
+                                        <div class="price fw-medium" id="priceContainer">
+                                            <partial name="_PricePartial" model="new PriceViewModel()"/>
+                                        </div>
+                                        <input type="hidden" id="productId" value="@Model.Id"/>
+
+                                        <div class="sepcs text-grey">
+                                            @Html.Raw(Model.ShortDescription)
+                                        </div>
+
+                                        <div class="d-flex flex-wrap gap-30">
+                                            <!-- Dynamic Product Attributes -->
+                                            @if (Model.ProductAttributeMappings != null && Model.ProductAttributeMappings.Any())
+                                            {
+                                                <partial name="_ProductAttributes" model="Model"/>
+                                            }
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+
+                            @* ProductTips *@
+                            <div class="col-xl-6">
+                                <div class="d-flex flex-column gap-20 mt-xl-0 mt-20">
+                                    <partial name="_ProductTips" model="Model"/>
+                                </div>
+                            </div>
+
+                            <!-- Quantity Input -->
+
+
+                            <div class="col-12 mt-20">
+                                <div class="d-flex gap-10 align-items-center">
+                                    <input class="product__countPD" type="number" value="1" name="productCount"
+                                           id="productQuantity" min="1"/>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-20">
+                                <div class="d-flex gap-10 align-items-center">
+                                    @if (enableCart && !disableBuyButton)
+                                    {
+                                        <button id="availability"
+                                                class="btn__cart border-0 d-flex align-items-center justify-content-center bg-secondary gap-5 fw-semibold px-40 py-20 rounded-pill"
+                                                onclick="handleProductAddToCart(this)">
+                                            <img src="~/images/cart.svg" alt="cart" width="16"/>
+                                            <span>@_localizer["add_to_card"]</span>
+                                        </button>
+                                    }
+
+                                </div>
+                                <div id="availabilityMessage" class="text-muted m-5 alert alert-info">
+                                    <p>This product's options are not available. Please choose other options.</p>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            @* With Product*@
+
+            @if (Model is { RelatedProduct: not null } && Model.RelatedProduct.Any())
+            {
+                <div class="col-12 pb-lg-80 pb-md-70 pb-60">
+                    <partial name="_WithProductSlider" model="Model.RelatedProduct "/>
+                </div>
+            }
+
+            @* FullDescription *@
+            @if (Model != null && !string.IsNullOrWhiteSpace(Model.FullDescription))
+            {
+                <div class="col-12 pb-lg-80 pb-md-70 pb-60">
+
+                    <div class="border-light border rounded p-30">
+                        <div class="heading">
+                            <h2 class="mb-0">Description</h2>
+                        </div>
+                        @Html.Raw(Model.FullDescription)
+                    </div>
+                </div>
+            }
+
+            @* ProductReview *@
+            @if (Model != null)
+            {
+                <partial name="_ProductReview" model="Model"/>
+            }
+
+
+            @* ProductCategory *@
+            @if (Model is { ProductCategories: not null } && Model.ProductCategories.Any())
+            {
+                <div class="col-12">
+                    <partial name="_RelatedCategoryProducts" model="Model"/>
+                </div>
+            }
+
+        </div>
+    </div>
+</div>
+
+@section Scripts
+{
+    <script>
+
+        window.addEventListener('message', function (event) {
+            if (event.data.availability) {
+                var availability = event.data.availability;
+                var addToCartButton = document.getElementById("availability");
+                var availabilityMessage = document.getElementById("availabilityMessage");
+
+                if (availability === 'Available') {
+                    addToCartButton.style.display = 'inline-block';
+                    availabilityMessage.style.display = 'none';
+                } else {
+                    addToCartButton.style.display = 'none';
+                    availabilityMessage.style.display = 'block';
+                }
+            }
+        });
+
+
+        function handleProductAddToCart(button) {
+            var quantity = $('#productQuantity').val() || 1;
+            var productId = $('#productId').val();
+            var selectedAttributeValues = [];
+            $('.attribute-radio:checked').each(function () {
+                selectedAttributeValues.push($(this).val());
+            });
+
+            $('.attribute-dropdown').each(function () {
+                selectedAttributeValues.push($(this).val());
+            });
+
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("AddToCart", "Cart")',
+                contentType: "application/json; charset=utf-8",
+                data: JSON.stringify({
+                    productId: productId,
+                    quantity: quantity,
+                    selectedAttributeValues: selectedAttributeValues
+                }),
+                success: function (response) {
+                    if (response.Result === "Success") {
+                        if (response.Msg.includes("quantity available")) {
+                            toastr.success(response.Msg, 'Success');
+                        } else {
+                            toastr.success(response.Msg, 'Success');
+                        }
+                        updateCartCount();
+                    } else if (response === "UserNotAuthenticated") {
+                        toastr.warning('Please log in to add items to your cart.', 'Authentication Required');
+                    } else if (response === "InvalidData") {
+                        toastr.error('Invalid data. Please check your selection.', 'Invalid Data');
+                    } else {
+                        toastr.info(response.Msg, 'info');
+                    }
+                },
+                error: function (xhr, status, error) {
+                    alert('There was an error processing your request. Please check the console for more details.');
+                }
+            });
+        }
+
+
+        $(document).ready(function () {
+
+            function updatePrice() {
+                var productId = $('#productId').val();
+                var selectedAttributeValueIds = [];
+                $('.attribute-radio:checked').each(function () {
+                    selectedAttributeValueIds.push($(this).val());
+                });
+
+                $('.attribute-dropdown').each(function () {
+                    selectedAttributeValueIds.push($(this).val());
+                });
+
+
+                $.ajax({
+                    url: '@Url.Action("CalculatePrice", "Products")',
+                    type: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify({
+                        productId: productId,
+                        selectedAttributeValueIds: selectedAttributeValueIds
+                    }),
+                    success: function (result) {
+                        $('#priceContainer').html(result);
+                    },
+                    error: function (xhr, status, error) {
+                        console.error('Error updating price:', error);
+                    }
+                });
+            }
+
+            $('.attribute-radio').change(updatePrice);
+            $('.attribute-dropdown').change(updatePrice);
+            updatePrice();
+
+
+            $('#toggleReviews').on('click', function (e) {
+                e.preventDefault();
+                var hiddenReviews = $('#hiddenReviews');
+                var buttonText = $(this);
+
+                if (hiddenReviews.is(':visible')) {
+                    hiddenReviews.hide();
+                    buttonText.text('See All Reviews');
+                } else {
+                    hiddenReviews.show();
+                    buttonText.text('See Less Reviews');
+                }
+            });
+        });
+
+
+        const product__countPD = $(".product__countPD");
+        if (product__countPD.length > 0) {
+            product__countPD.TouchSpin({
+                min: 0,
+                max: 100,
+                step: 1,
+            });
+        }
+
+    </script>
+
+
+}
+
+ 

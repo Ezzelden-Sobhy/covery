@@ -1,0 +1,13 @@
+﻿@model DateTime
+  
+<div class="input-group date datetimepicker ar" >
+    <input type="text" class="form-control" data-date-format="YYYY-MM-DD" 
+           data-date-min-date="@string.Format("{0:yyyy-MM-dd}", DateTime.UtcNow)"
+           asp-for="@Model" 
+           value="@(Model > DateTime.MinValue ? string.Format("{0:yyyy-MM-dd}", Model) :null)"/>
+    <span class="input-group-addon">
+        <span class="fa fa-calendar"></span>
+    </span>
+</div>
+
+

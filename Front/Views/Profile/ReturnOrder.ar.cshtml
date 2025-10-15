@@ -1,0 +1,203 @@
+﻿@using Application.ViewModels.Order
+@model OrderVM
+@{
+    ViewData["title"] = "استرجاع الطلب";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency as string ?? "جنيه مصري";
+    var errorMessage = TempData["ErrorMessage"]?.ToString(); 
+
+}
+
+<div class="track__order py-50" dir="rtl">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <form id="returnOrderForm" asp-action="ReturnOrder">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-15">
+            <div class="heading">
+                <h1 class="mb-0">
+                    الطلب #@Model.Id
+                </h1>
+            </div>
+            <small class="bg-secondary rounded-pill px-10">@Model.CreatedOnUtc.ToString("dd MMM yyyy")</small>
+        </div>
+
+
+        <div class="mt-50">
+            <div class="heading">
+                <h2 class="mb-0">المنتجات (@Model.Items.Count)</h2>
+            </div>
+            @if (!string.IsNullOrWhiteSpace(errorMessage) && errorMessage == "failedToRequest")
+            {
+                <div class="alert alert-danger " role="alert">
+                    فشل في إرجاع الطلب #@Model.Id، يرجى المحاولة مرة أخرى! 
+                </div>
+            }
+            @if (!string.IsNullOrWhiteSpace(errorMessage) && errorMessage == "successRequest")
+            {
+                <div class="alert alert-success " role="alert">
+                    تم إرسال الطلب بنجاح #@Model.Id
+                </div>
+            }
+            <div class="d-flex flex-column gap-20 mt-30">
+                <div class="d-flex flex-column gap-15">
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="p-10 border border-light rounded-sm position-relative">
+                            <div class="row align-items-md-center align-items-end">
+                                <div class="col-md-3">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="bg-light rounded-sm">
+                                            @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                            {
+                                                <img alt="@item.ProductName" src="@item.Picture"
+                                                     class="object-fit-contain img-fluid rounded-sm"
+                                                     style="width: 120px; height: 120px; object-fit: contain;"/>
+                                            }
+
+                                        </div>
+                                        <div>
+                                            <div class="fw-bold">@item.ProductName</div>
+                                            @if (!string.IsNullOrEmpty(item.CombinationValuesNames))
+                                            {
+                                                <div class="text-muted">
+                                                    @item.CombinationValuesNames
+                                                </div>
+                                            }
+                                            @if (item.CategoryName?.Any() == true)
+                                            {
+                                                <div class="text-muted">
+                                                    @string.Join(", ", item.CategoryName)
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-1 col-6">
+                                    <div>السعر</div>
+                                    <div class="fw-bold">
+                                        @item.Price.ToString("N2") @currency
+                                    </div>
+                                </div>
+
+                                <div class="col-md-1 col-6">
+                                    <div>الكمية</div>
+                                    @item.Quantity.ToString()
+                                </div>
+
+                                
+                                <div class="col-md-1 col-6">
+                                    <div>الكمية المرتجعة</div>
+                                    @item.Returned
+
+                                </div>
+                                
+                                <div class="col-md-1 col-6">
+                                    <div>قابلة للإرجاع</div>
+                                    @(item.Returnable)  @(item.PendingReturnable > 0 ? $"/ {item.PendingReturnable} معلقة" : "")
+                                </div>
+                                @if (item.AllowToReturn)
+                                {
+                                    <div class="col-md-2 col-6">
+                                        <div>كمية الإرجاع</div>
+                                        <input class="product__count"  value="0" id="productCount_@item.Id"
+                                               max="@(item.Returnable)"  type="text" 
+                                               name="productCount_@item.Id">
+                                    </div>
+                                }
+                                else if (item.AllQuantityReturned)
+                                {
+                                    <div class="col-md-1 col-6">
+                                        <div>كمية الإرجاع</div>
+                                        <div class="text-wrap text-info small">تم إرجاع جميع الكمية</div>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="col-md-1 col-6">
+                                        <div>Return Quantity</div>
+                                        <div class=" text-wrap text-warning small">الكمية غير متوفرة للإرجاع</div>
+                                    </div>
+                                }
+                                <div class="col-md-1 col-6">
+                                    <div>المجموع الفرعي</div>
+                                    <div class="fw-bold">
+                                        @item.TotalItemPrice.ToString("N2") @currency
+                                    </div>
+                                </div>
+                                
+                                @if (item.HasHistory)
+                                {
+                                    <div class="col-md-2 col-6">
+                                        <div>سجل حالة الطلب</div>
+                                        <div class="fw-bold">
+                                            <a asp-action="ReturnOrderStatus"  asp-route-itemId="@item.Id" asp-route-orderId="@Model.Id" asp-route-language="ar" class="btn btn-primary">حالة الطلب</a>
+                                        </div>
+                                    </div>
+                                }
+
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Summary Section -->
+        <div class="mt-50 border-top pt-30">
+            <div class="row justify-content-end">
+                    <div class="col-md-4">
+                        <div class="d-flex flex-column gap-10">
+                            <div class="d-flex justify-content-between fw-bold">
+                                <span>استرجاع الطلب :</span>
+                                
+                                <button type="button" onclick="loadForm()" class="btn btn-outline-black">إرجاع الطلب</button>
+
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+        </div>
+        </form>
+
+      
+    </div>
+</div>
+
+
+@section Scripts {
+    @if (Model.AllowReturn)
+    {
+        <script>
+            const productCount = $(".product__count");
+            if (productCount.length > 0) {
+                productCount.TouchSpin({
+                    min: 0,
+                    step: 1,
+                });
+
+            }
+
+
+            function loadForm() {
+                // Check if at least one product has a return quantity greater than 0
+                var hasItemsToReturn = false;
+                $(".product__count").each(function () {
+                    if (parseInt($(this).val()) > 0) {
+                        hasItemsToReturn = true;
+                        return false; // Break out of the loop once we find at least one
+                    }
+                });
+
+                if (!hasItemsToReturn) {
+                    alert("الرجاء تحديد منتج واحد على الأقل لإرجاعه");
+                    return;
+                }
+
+                var form = document.getElementById("returnOrderForm");
+                $(form).submit();
+            }
+
+        </script>
+    }
+
+}

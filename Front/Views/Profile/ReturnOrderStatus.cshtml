@@ -1,0 +1,313 @@
+﻿@using Domain.Models.Order
+@model List<Domain.Models.Order.Return.ReturnOrderVM>
+@{
+    ViewData["title"] = "Return Order";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency as string ?? "EGP"; // Default currency
+}
+
+<div class="track__order py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+
+        <div class="accordion" id="accordionExample">
+            @foreach (var returnOrder in Model.OrderByDescending(e=>e.Id).Take(1))
+            {
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne_@returnOrder.Id" aria-expanded="true" aria-controls="collapseOne_@returnOrder.Id">
+                            <div class="w-100">
+                                Request: #@returnOrder.Id
+                            </div>
+                            <div class="w-100">
+                                Payment Status: @(returnOrder.Status == ReturnStatus.Rejected ? "rejected" :returnOrder.OdooReturnStatus.DisplayName())
+                            </div>
+
+                            <div class="w-100">
+                                Created Date: @returnOrder.CreatedOnUtc.ToString("dd/MM/yyyy")
+                            </div>
+                            @if ((returnOrder.OdooReturnStatus == OdooReturnStatus.Paid || returnOrder.OdooReturnStatus == OdooReturnStatus.Partial) && returnOrder.ReturnedAmount != null)
+                            {
+                                <div class="w-100">
+                                    Amount Returned: @returnOrder.ReturnedAmount @currency
+                                </div>
+                            }
+                           
+                        </button>
+                    </h2>
+                    <div id="collapseOne_@returnOrder.Id" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                         data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+
+                          
+
+                            @if (returnOrder.Items != null && returnOrder.Items.Any())
+                            {
+                                @if (returnOrder.Status == ReturnStatus.Rejected)
+                                {
+                                    <div class="alert alert-danger mt-30 text-center">
+                                        Your request has been rejected.
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="track__process d-flex justify-content-between my-50 mx-200  ">
+                                        @{
+                                            var statusIndex = (int)returnOrder.Status ;
+                                            var steps = new[] { "Submitted", "In Process", "Completed" };
+                                        }
+                                        @for (int i = 0; i < steps.Length; i++)
+                                        {
+                                            <div
+                                                class="item__process d-flex flex-column gap-5 align-items-center justfiy-content-center text-center @(i <= statusIndex ? "active" : "")">
+                                                <div class="icon d-flex algin-items-center justify-content-center">
+                                                    <img src="~/images/@GetStatusImage(i, statusIndex)"
+                                                         width="38" alt="@steps[i]" class="object-fit-contain"/>
+                                                </div>
+                                                <div>@steps[i]</div>
+                                            </div>
+                                        }
+                                    </div>
+                                }
+                             
+                                
+                                <div class="d-flex flex-column gap-15">
+                                    @foreach (var item in returnOrder.Items)
+                                    {
+                                        <div class="p-10 border border-light rounded-sm position-relative">
+                                            <div class="row align-items-md-center align-items-end">
+                                                <div class="col-md-3">
+                                                    <div class="d-flex gap-10 align-items-center">
+                                                        <div class="bg-light rounded-sm">
+                                                            @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                                            {
+                                                                <img alt="@item.ProductName" src="@item.Picture"
+                                                                     class="object-fit-contain img-fluid rounded-sm"
+                                                                     style="width: 120px; height: 120px; object-fit: contain;"/>
+                                                            }
+
+                                                        </div>
+                                                        <div>
+                                                            <div class="fw-bold">@item.ProductName</div>
+                                                            @if (!string.IsNullOrEmpty(item.CombinationValuesNames))
+                                                            {
+                                                                <div class="text-muted">
+                                                                    @item.CombinationValuesNames
+                                                                </div>
+                                                            }
+                                                            @if (item.CategoryName?.Any() == true)
+                                                            {
+                                                                <div class="text-muted">
+                                                                    @string.Join(", ", item.CategoryName)
+                                                                </div>
+                                                            }
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Price</div>
+                                                    <div class="fw-bold">
+                                                        @item.UnitPrice.ToString("N2") @currency
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Quantity Requested</div>
+                                                    @item.QuantityRequested
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Quantity Approved</div>
+                                                    @item.QuantityApproved
+                                                </div>
+
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Subtotal</div>
+                                                    <div class="fw-bold">
+                                                        @if (returnOrder.OdooReturnStatus != OdooReturnStatus.Pending)
+                                                        {
+                                                            <span>@(item.UnitPrice * item.QuantityApproved)</span>
+                                                            <span> @currency</span>
+                                                        }
+                                                        else
+                                                        {
+                                                            <span>@(item.UnitPrice * item.QuantityRequested)</span>
+                                                            <span> @currency</span>
+                                                           
+                                                        }
+                                                    </div>
+                                                </div>
+                                                
+
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+                </div>
+            }
+
+            @foreach (var returnOrder in Model.OrderByDescending(e=>e.Id).Skip(1))
+            {
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo_@returnOrder.Id">
+                        <button class="accordion-button collapsed justify-content-between" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo_@returnOrder.Id" aria-expanded="false" aria-controls="collapseTwo_@returnOrder.Id">
+                            <div class="w-100">
+                                Request: #@returnOrder.Id
+                            </div>
+                            <div class="w-100">
+                                Payment Status: @(returnOrder.Status == ReturnStatus.Rejected ? "rejected" :returnOrder.OdooReturnStatus.DisplayName())
+                            </div>
+
+                            <div class="w-100">
+                                Created Date: @returnOrder.CreatedOnUtc.ToString("dd/MM/yyyy")
+                            </div>
+                            
+                            @if ((returnOrder.OdooReturnStatus == OdooReturnStatus.Paid || returnOrder.OdooReturnStatus == OdooReturnStatus.Partial) && returnOrder.ReturnedAmount != null)
+                            {
+                                <div class="w-100">
+                                    Amount Returned: @returnOrder.ReturnedAmount @currency
+                                </div>
+                            }
+                        </button>
+                    </h2>
+                    <div id="collapseTwo_@returnOrder.Id" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                         data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+
+                            @if (returnOrder.Items != null && returnOrder.Items.Any())
+                            {
+                                
+                                @if (returnOrder.Status == ReturnStatus.Rejected)
+                                {
+                                    <div class="alert alert-danger mt-30 text-center">
+                                        Your request has been rejected.
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="track__process d-flex justify-content-between my-50 mx-200  ">
+                                        @{
+                                            var statusIndex = (int)returnOrder.Status ;
+                                            var steps = new[] { "Submitted", "In Process", "Completed" };
+                                        }
+                                        @for (int i = 0; i < steps.Length; i++)
+                                        {
+                                            <div
+                                                class="item__process d-flex flex-column gap-5 align-items-center justfiy-content-center text-center @(i <= statusIndex ? "active" : "")">
+                                                <div class="icon d-flex algin-items-center justify-content-center">
+                                                    <img src="~/images/@GetStatusImage(i, statusIndex)"
+                                                         width="38" alt="@steps[i]" class="object-fit-contain"/>
+                                                </div>
+                                                <div>@steps[i]</div>
+                                            </div>
+                                        }
+                                    </div>
+                                }
+                                <div class="d-flex flex-column gap-15">
+                                    @foreach (var item in returnOrder.Items)
+                                    {
+                                        <div class="p-10 border border-light rounded-sm position-relative">
+                                            <div class="row align-items-md-center align-items-end">
+                                                <div class="col-md-3">
+                                                    <div class="d-flex gap-10 align-items-center">
+                                                        <div class="bg-light rounded-sm">
+                                                            @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                                            {
+                                                                <img alt="@item.ProductName" src="@item.Picture"
+                                                                     class="object-fit-contain img-fluid rounded-sm"
+                                                                     style="width: 120px; height: 120px; object-fit: contain;"/>
+                                                            }
+
+                                                        </div>
+                                                        <div>
+                                                            <div class="fw-bold">@item.ProductName</div>
+                                                            @if (!string.IsNullOrEmpty(item.CombinationValuesNames))
+                                                            {
+                                                                <div class="text-muted">
+                                                                    @item.CombinationValuesNames
+                                                                </div>
+                                                            }
+                                                            @if (item.CategoryName?.Any() == true)
+                                                            {
+                                                                <div class="text-muted">
+                                                                    @string.Join(", ", item.CategoryName)
+                                                                </div>
+                                                            }
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Price</div>
+                                                    <div class="fw-bold">
+                                                        @item.Price.ToString("N2") @currency
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Quantity Requested</div>
+                                                    @item.QuantityRequested
+                                                </div>
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Quantity Approved</div>
+                                                    @item.QuantityApproved
+                                                </div>
+
+
+                                                <div class="col-md-2 col-6">
+                                                    <div>Subtotal</div>
+                                                    <div class="fw-bold">
+                                                        @if (returnOrder.OdooReturnStatus != OdooReturnStatus.Pending)
+                                                        {
+                                                            @(item.Price * item.QuantityApproved)
+                                                            @currency
+                                                        }
+                                                        else
+                                                        {
+                                                            @(item.Price * item.QuantityRequested)
+                                                            @currency
+                                                        }
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+                </div>
+            }
+
+
+        </div>
+
+
+    </div>
+</div>
+
+
+@functions {
+    string GetStatusImage(int stepIndex, int currentStatusIndex)
+    {
+        var images = new[] {
+            "order-placed.svg",
+            "order-confirmed.svg",
+            "delivered.svg",
+        };
+        return stepIndex <= currentStatusIndex ? images[stepIndex] : images[stepIndex];
+    }
+
+  
+}

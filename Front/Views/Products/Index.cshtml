@@ -1,0 +1,114 @@
+﻿@using Application.ViewModels
+@using Application.ViewModels.Attributes
+@model ProductPageDto
+@{
+    ViewData["title"] = "Products";
+    ViewData["MenuFooter"] = "true";
+    ViewBag.Count = Model.Total;
+    ViewBag.PageSize = Model.PageSize;
+    var catIds = ViewBag.catIds;
+    var setId = ViewBag.setId;
+
+}
+
+
+<div class="products__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-xxl-2 col-xl-3 order-lg-0 order-1 theia__sidebar">
+                <partial name="_SideFilter" model="Enumerable.Empty<ProductAttributeFilterMappingDto>()" />
+            </div>
+
+            <div class="col-xxl-10 col-xl-9 order-lg-1 order-0 mt-lg-0 mt-30">
+                <partial name="_TopFilter" />
+
+                <div id="products-list-container">
+                    @if (Model != null)
+                    {
+                        <partial name="_CategoryCard" model="Model.Categories" />
+                        <partial name="_Products" model="Model.Products" />
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+ 
+
+<script>
+
+
+    $(document).on('change', '.filter-checkbox', function ()
+    {
+        applyFilters();
+    });
+
+    function applyFilters()
+    {
+        var filterValues = [];
+
+        $('.filter-checkbox:checked').each(function ()
+        {
+            filterValues.push($(this).val());
+        });
+
+        var sortBy = '@Html.Raw(Json.Serialize(ViewBag.sortBy))';
+        var catIds = @Html.Raw(Json.Serialize(ViewBag.catIds));
+        var setId = '@Html.Raw(Json.Serialize(ViewBag.setId))';
+        var search = '@Html.Raw(Json.Serialize(ViewBag.Search))';
+        search = search === "null" ? null : search;
+        var t = '@Html.Raw(Json.Serialize(ViewBag.t))';
+        var p = '@Html.Raw(Json.Serialize(ViewBag.CurrentPage))';
+        var pageSize = '@Html.Raw(Json.Serialize(ViewBag.PageSize))';
+
+
+        $.ajax({
+            type: "GET",
+            url: '@Url.Action("FilterProducts", "Products")',
+            traditional: true,
+            data: {
+                filterNames: filterValues,
+                sortBy: sortBy,
+                catIds: catIds,
+                setId: setId,
+                search: search,
+                t: t,
+                p: p,
+
+            },
+            success: function (response)
+            {
+                $('#products-list-container').html(response);
+            },
+            error: function (xhr, status, error)
+            {
+                console.error("Error filtering products: " + error);
+            }
+        });
+    }
+
+
+
+
+    $(document).ready(function ()
+    {
+
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("LoadProductFilters", "Products")',
+                data: { catIds:"@catIds" , setId:"@setId" },
+                success: function (response)
+                {
+                    $('.side__filter').html(response);
+                },
+                error: function (xhr, status, error)
+                {
+                    console.error("Error loading filters: " + error);
+                }
+            });
+    });
+
+</script>

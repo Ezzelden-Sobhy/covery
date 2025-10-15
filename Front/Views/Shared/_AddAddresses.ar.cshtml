@@ -1,0 +1,144 @@
+﻿@using Application.ViewModels.Users
+@model UserAddressVM
+
+@{
+    var state = await _StateService.GetSelectListAsync("ar");
+    var action = Model.IsCheckOut ? "AddAddress" : "Addresses";
+    var controller = Model.IsCheckOut ? "Checkout" : "Profile";
+}
+
+<form id="addAddressForm" asp-action="@action" asp-controller="@controller" method="post">
+    <div class="row align-items-end">
+
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Name" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/user.svg" alt="user" width="24" />
+                    <span>الاسم </span>
+                </label>
+                <input asp-for="Name" class="form-control" placeholder=" الاسم" />
+                <span asp-validation-for="Name" class="field-validation-error">  </span>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Email" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/email.svg" alt="email" width="24" />
+                    <span>الايميل</span>
+                </label>
+                <input asp-for="Email" class="form-control" placeholder="الايميل" />
+                <span asp-validation-for="Email" class="field-validation-error"></span>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="MobileNumber" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/phone.svg" alt="phone" width="24" />
+                    <span>رقم الهاتف المحمول</span>
+                </label>
+                <input asp-for="MobileNumber" class="form-control" placeholder="نوع رقم الهاتف المحمول" />
+                <span asp-validation-for="MobileNumber" class="field-validation-error">   </span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Building" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/flat.svg" alt="flat" width="24" />
+                    <span>شقة، منزل رقم , شركة بناء، شقة</span>
+                </label>
+                <input asp-for="Building" class="form-control" placeholder="اكتب رقم شقتك، رقم المنزل، شركة بناء، شقة" />
+                <span asp-validation-for="Building" class="field-validation-error"> </span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="StateId" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/building.svg" alt="building" width="24" />
+                    <span>المحافظة</span>
+                </label>
+                <select asp-for="StateId" class="form-select" asp-items="state">
+                    <option selected disabled>تحديد </option>
+                </select>
+                <span asp-validation-for="StateId" class="field-validation-error"> </span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="CityId" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/building.svg" alt="building" width="24" />
+                    <span>المدينة</span>
+                </label>
+                <div id="cities_div">
+                    <partial name="_Cities" />
+                </div>
+                <small><span asp-validation-for="CityId" class="form-text text-danger"></span></small>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Area" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/area.svg" alt="area" width="24" />
+                    <span>المنطقة، المستعمرة، الشارع، القطاع، القرية</span>
+                </label>
+                <input asp-for="Area" class="form-control" placeholder="اكتب منطقتك، المستعمرة، الشارع، القطاع، القرية" />
+                <span asp-validation-for="Area" class="field-validation-error"> </span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="PinCode" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/pin.svg" alt="pin" width="24" />
+                    <span>رمز PIN</span>
+                </label>
+                <input asp-for="PinCode" class="form-control" placeholder="نوع رمز PIN" />
+                <span asp-validation-for="PinCode" class="field-validation-error">  </span>
+            </div>
+        </div>
+
+        @*  <div class="col-lg-6">
+        <div class="mb-30 position-relative">
+            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                <img src="~/images/time.svg" alt="time" width="24" />
+                <span>الوقت المتاح من </span>
+            </label>
+            @Html.EditorFor(e => e.AvailableFrom)
+            <span asp-validation-for="AvailableFrom" class="field-validation-error"></span>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="mb-30 position-relative">
+            <label class="form-label d-flex align-items-center gap-10 mb-10">
+                <img src="~/images/time.svg" alt="time" width="24" />
+                <span>الوقت المتاح إلي</span>
+            </label>
+            @Html.EditorFor(e => e.AvailableTo)
+            <span asp-validation-for="AvailableTo" class="field-validation-error"></span>
+        </div>
+    </div> *@
+
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="AddressType" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/flat.svg" alt="address-type" width="24" />
+                    <span> نوع العنوان </span>
+                </label>
+                <select asp-for="AddressType" class="form-select" asp-items="@(Html.GetEnumSelectList<AddressType>())">
+                    <option selected disabled>اختار نوع العنوان</option>
+                </select>
+                <span asp-validation-for="AddressType" class="field-validation-error"></span>
+            </div>
+        </div>
+
+        <input type="hidden" asp-for="IsCheckOut" />
+        <input type="hidden" name="OtpVerified" value="false" id="OtpVerified" />
+
+        <div class="col-lg-6 mt-lg-0 mt-10">
+            <button type="submit" id="addAddressSubmit" class="btn btn-black w-100 mb-lg-30 mb-0">إضافة عنوان</button>
+        </div>
+    </div>
+</form>
+
+
+

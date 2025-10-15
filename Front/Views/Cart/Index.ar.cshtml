@@ -1,0 +1,391 @@
+﻿@using Application.ViewModels.Cart
+@model CartProductVM?
+@{
+    ViewData["title"] = "السلة";
+    ViewData["MenuFooter"] = "true";
+    var enableOder = ViewBag.enableOrder;
+    var currency = ViewBag.currency;
+}
+
+<div class="cart__page py-lg-80 py-md-70 py-60">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="row">
+            <div class="col-12 mb-30">
+                <div class="heading">
+                    <h2 class="mb-0">الدفع</h2>
+                </div>
+            </div>
+            @if (Model != null)
+            {
+                <div class="col-lg-8">
+                    <div class="cart__list d-flex flex-column gap-20">
+                        @if (Model.Items != null && Model.Items.Count > 0)
+                        {
+                            foreach (var item in Model.Items)
+                            {
+                                <div id="product_@item.Id" data-id="@item.Id"
+                                     class="p-10 border border-light rounded-sm position-relative">
+                                    <div class="row align-items-center">
+                                        <div class="col-md-4">
+                                            <div class="d-flex gap-10 align-items-center">
+                                                <div class="bg-light rounded-sm">
+
+                                                    @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                                    {
+                                                        <img alt="@item.ProductName"
+                                                             src="@item.Picture?w=120&h=120&mode=pad&scale=both&quality=70"
+                                                             class="object-fit-contain img-fluid rounded-sm"
+                                                             style="width: 120px; height: 120px; object-fit: contain;"/>
+                                                    }
+
+                                                </div>
+                                                <div>
+                                                    <div class="fw-bold"> @item.ProductName</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-2 col-6">
+                                            <div>السعر</div>
+                                            <div class="fw-bold">
+                                                @item.Price.ToString("F2") @currency
+                                            </div>
+                                        </div>
+                                        <div class="col-md-3 col-6">
+                                            <div>الكمية</div>
+                                            <input class="product__count" type="text" value="@item.Quantity"
+                                                   name="productCount">
+                                        </div>
+
+                                        <div class="col-md-2">
+                                            <div> @_localizer["Total Price"]</div>
+                                            <div class="fw-bold">
+                                                @item.TotalItemPrice.ToString("F2") @currency
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-1 text-center cart__delete">
+                                            <form asp-controller="Cart" asp-action="Remove" method="post"
+                                                  class="d-inline"
+                                                  onsubmit="event.preventDefault(); DeleteRow('@Url.Action("Remove", "Cart", new { id = item.Id })', 'ar')">
+                                                <input type="hidden" name="Id" value="@item.Id"/>
+                                                <button type="submit" class="btn p-0 border-0"
+                                                        data-cartitemid="@item.Id" title="Remove item"
+                                                        style="background: none; border: none; padding: 0;">
+                                                    <img src="~/images/trash-red.svg" width="32" alt="Trash"/>
+                                                </button>
+                                            </form>
+
+                                            <button class="bg-transparent p-0 border-0">
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="text-center">
+                                <p>Your cart is empty.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mt-lg-0 mt-30">
+                    <div class="border border-light rounded-sm p-lg-30 p-md-20 p-15">
+                        <!-- Subtotal -->
+                        <div class="heading__sm fw-bold d-flex align-items-center justify-content-between">
+                            <div>المجموع الفرعي</div>
+                            <div id="subtotal">@Model.Subtotal.ToString("N2") @currency</div>
+                        </div>
+                        <hr/>
+
+                        <div class="discount d-flex flex-column gap-10">
+
+
+                            <!-- VAT -->
+                            <div class="heading__sm d-flex align-items-center justify-content-between mt-10"
+                                 id="vat-section" style="display: @((Model.VAT > 0) ? "flex" : "none")">
+                                <div>ضريبة القيمة المضافة</div>
+                                <div id="vat">@Model.VAT.ToString("N2") @currency</div>
+                            </div>
+
+                            <!-- Grand Total -->
+                            <div class="heading__sm fw-bold d-flex align-items-center justify-content-between mt-10">
+                                <div>الإجمالي الكلي</div>
+                                <div id="grand-total">@Model.GrandTotal.ToString("N2") @currency</div>
+                            </div>
+
+
+                            @if (enableOder)
+                            {
+                                if (Model != null && Model.Items.Any())
+                                {
+                                    <form asp-action="CreateOrderFromCart" asp-controller="Checkout" method="post">
+                                        <input type="hidden" name="cartId" value="@Model.Id"/>
+                                        <input type="hidden" name="language" value="ar"/>
+                                        <button type="submit" class="btn btn-black w-100 text-center mt-10">الانتقال إلى
+                                            الدفع
+                                        </button>
+                                    </form>
+                                }
+                            }
+
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+
+
+
+
+@section Scripts
+{
+
+    <script>
+        
+        $(document).ready(function () {
+            var errorMessage = '@TempData["ErrorMessage"]';
+
+            if (errorMessage) {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Oops!',
+                    text: errorMessage,
+                    confirmButtonText: 'OK'
+                });
+            }
+        });
+    </script>
+
+
+
+    <script>
+
+        const productCount = $(".product__count");
+        if (productCount.length > 0) {
+            productCount.TouchSpin({
+                min: 0,
+                max: 100,
+                step: 1,
+            });
+            productCount.on("touchspin.on.startupspin", function (e) {
+                // Submit the form when the downspin starts
+                var id = $(e.target).parents("div[id*=product_]").data("id");
+                createAndSubmitForm(id, "Plus");
+            });
+
+            productCount.on("touchspin.on.startdownspin", function (e) {
+                var id = $(e.target).parents("div[id*=product_]").data("id");
+                createAndSubmitForm(id, "Minus");
+            });
+        }
+
+        function createAndSubmitForm(productId, action) {
+            const currentLanguage = window.location.pathname.split("/")[1];
+
+            let form = $("<form>", {
+                id: "dynamicForm",
+                action: "/" + currentLanguage + "/Cart/" + action,
+                method: "post",
+                style: "display: none;",
+            });
+
+            let inputField = $("<input>", {
+                type: "hidden",
+                name: "cartItemId",
+                value: productId,
+            });
+
+            form.append(inputField);
+
+            $("body").append(form);
+            $("#dynamicForm").submit();
+        }
+
+        $(document).ready(function () {
+            // **1. Initialize Form State Based on Applied Coupon**
+            var appliedCoupon = '@(Model.AppliedCoupon != null ? Model.AppliedCoupon.Code : "")';
+
+            if (appliedCoupon !== "") {
+                // Disable the input field and hide the Apply button
+                $('#coupon-code').val(appliedCoupon).prop('disabled', true);
+                $('#apply-coupon-button').hide(); // Hide the Apply button
+
+                // Display the Applied Coupon section if it's not already rendered by Razor
+                if ($('.applied-coupon').length === 0) {
+                    var appliedCouponHtml = `
+                        <div class="applied-coupon d-flex align-items-center justify-content-between mt-10">
+                            <div>رمز الخصم المطبق: <strong>${appliedCoupon}</strong></div>
+                            <button id="remove-coupon-button" class="btn btn-danger btn-sm">إزالة</button>
+                        </div>
+                    `;
+                    $('#coupon-form').after(appliedCouponHtml);
+                }
+            }
+
+            // **2. Handle Apply Coupon**
+            $('#coupon-form').submit(function (event) {
+                event.preventDefault(); // Prevent default form submission
+
+                var code = $('#coupon-code').val().trim();
+                var cartId = @Model.Id; // Ensure this is the correct cart ID
+
+                if (code === "") {
+                    $('#message').text('يرجى إدخال رمز الخصم.').css('color', 'red');
+                    return;
+                }
+
+                $.ajax({
+                    url: '@Url.Action("ActivateCoupon", "Cart")',
+                    type: 'POST',
+                    data: {
+                        cartId: cartId,
+                        code: code,
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    success: function (response) {
+                        if (response.status) {
+                            var cartData = response.data;
+
+                            // **Update Subtotal**
+                            $('#subtotal').text(parseFloat(cartData.subtotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            // **Update Discount Amount**
+                            if (parseFloat(cartData.discountAmount) > 0) {
+                                $('#discount-amount').text('-' + parseFloat(cartData.discountAmount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#discount-section').show();
+                            } else {
+                                $('#discount-section').hide();
+                            }
+
+                            // **Update Total Price After Discount**
+                            if (parseFloat(cartData.totalPriceAfterDiscount) > 0) {
+                                $('#total-price-after-discount').text(parseFloat(cartData.totalPriceAfterDiscount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#total-after-discount-section').show();
+                            } else {
+                                $('#total-after-discount-section').hide();
+                            }
+
+                            // **Update VAT**
+                            if (parseFloat(cartData.vat) > 0) {
+                                $('#vat').text(parseFloat(cartData.vat).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#vat-section').show();
+                            } else {
+                                $('#vat-section').hide();
+                            }
+
+                            // **Update Grand Total**
+                            $('#grand-total').text(parseFloat(cartData.grandTotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            // **Display Success Message**
+                            $('#message').text('تم تطبيق الخصم بنجاح.').css('color', 'green');
+
+                            // **Hide the Apply Button and Disable Input Field**
+                            $('#apply-coupon-button').hide(); // Hide the Apply button
+                            $('#coupon-code').prop('disabled', true);
+
+                            // **Set the Input Field's Value to the Applied Coupon**
+                            $('#coupon-code').val(code);
+
+                            // **Show Applied Coupon Section Below the Form**
+                            $('.applied-coupon').remove(); // Remove existing applied coupon display if any
+                            var appliedCouponHtml = `
+                                <div class="applied-coupon d-flex align-items-center justify-content-between mt-10">
+                                    <div>رمز الخصم المطبق: <strong>${code}</strong></div>
+                                    <button id="remove-coupon-button" class="btn btn-danger btn-sm">إزالة</button>
+                                </div>
+                            `;
+                            $('#coupon-form').after(appliedCouponHtml);
+                        } else {
+                            // **Display Error Message**
+                            $('#message').text(response.message).css('color', 'red');
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        // **Handle AJAX Error**
+                        $('#message').text('حدث خطأ أثناء تطبيق الخصم.').css('color', 'red');
+                    }
+                });
+            });
+
+            // **3. Handle Remove Coupon**
+            $(document).on('click', '#remove-coupon-button', function () {
+                var cartId = @Model.Id; // Ensure this is the correct cart ID
+
+                $.ajax({
+                    url: '@Url.Action("RemoveCoupon", "Cart")',
+                    type: 'POST',
+                    data: {
+                        cartId: cartId,
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    success: function (response) {
+                        if (response.status) {
+                            var cartData = response.data;
+
+                            // **Update Subtotal**
+                            $('#subtotal').text(parseFloat(cartData.subtotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            // **Update Discount Amount**
+                            if (parseFloat(cartData.discountAmount) > 0) {
+                                $('#discount-amount').text('-' + parseFloat(cartData.discountAmount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#discount-section').show();
+                            } else {
+                                $('#discount-section').hide();
+                            }
+
+                            // **Update Total Price After Discount**
+                            if (parseFloat(cartData.totalPriceAfterDiscount) > 0) {
+                                $('#total-price-after-discount').text(parseFloat(cartData.totalPriceAfterDiscount).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#total-after-discount-section').show();
+                            } else {
+                                $('#total-after-discount-section').hide();
+                            }
+
+                            // **Update VAT**
+                            if (parseFloat(cartData.vat) > 0) {
+                                $('#vat').text(parseFloat(cartData.vat).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+                                $('#vat-section').show();
+                            } else {
+                                $('#vat-section').hide();
+                            }
+
+                            // **Update Grand Total**
+                            $('#grand-total').text(parseFloat(cartData.grandTotal).toFixed(2) + ' @Html.Raw(_localizer["OMR"])');
+
+                            // **Display Success Message**
+                            $('#message').text('تم إزالة الخصم بنجاح.').css('color', 'green');
+
+                            // **Remove Applied Coupon Section**
+                            $('.applied-coupon').remove();
+
+                            // **Show the Apply Button and Enable Input Field**
+                            $('#apply-coupon-button').show(); // Show the Apply button
+                            $('#coupon-code').prop('disabled', false);
+
+                            // **Clear the Input Field's Value and Set Placeholder**
+                            $('#coupon-code').val('').attr('placeholder', 'الكود');
+                        } else {
+                            // **Display Error Message**
+                            $('#message').text(response.message).css('color', 'red');
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        // **Handle AJAX Error**
+                        $('#message').text('حدث خطأ أثناء إزالة الخصم.').css('color', 'red');
+                    }
+                });
+            });
+        });
+
+
+     
+
+    </script>
+}

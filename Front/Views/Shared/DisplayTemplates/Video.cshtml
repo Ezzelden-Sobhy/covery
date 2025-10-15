@@ -1,0 +1,6 @@
+﻿@model string
+@{
+    string action = this.ViewContext.RouteData.Values["action"] != null ? this.ViewContext.RouteData.Values["action"].ToString() : null;
+}
+
+    <div style="width:100%; text-align:center"><img src="http://img.youtube.com/vi/@Model/2.jpg" /></div>

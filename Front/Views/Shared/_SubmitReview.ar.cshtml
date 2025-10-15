@@ -1,0 +1,118 @@
+﻿@using Application.ViewModels.Product
+@model ProductReviewVM
+
+
+<div class="p-20 border border-light rounded-sm mt-30">
+    <div class="heading">
+        <h2 class="mb-0">إرسال المراجعة</h2>
+    </div>
+    <form id="submitReviewv" method="post">
+        <input type="hidden" asp-for="ProductId" id="ProductId" />
+        <div class="form-group mb-5">
+            <div class="star__rating">
+                @for (int i = 5; i >= 1; i--)
+                {
+                    <input type="radio" id="sr-0-@(i)" name="Rate" value="@(i)" @(i == Model.Rate ? "checked" : "") />
+                    <label for="sr-0-@(i)">★</label>
+                }
+            </div>
+        </div>
+        <div class="form-group mb-20">
+            <textarea class="form-control" asp-for="Note" id="Note" rows="4" placeholder="اكتب رأيك"></textarea>
+        </div>
+        <div class="text-start">
+            <button type="submit" id="form_btn" class="btn btn-primary">إرسال</button>
+        </div>
+    </form>
+</div>
+
+
+<script>
+    $(document).ready(function ()
+    {
+        $('#submitReviewv').on('submit', function (e)
+        {
+            e.preventDefault();
+
+            var productId = $('#ProductId').val();
+            var rate = $('input[name="Rate"]:checked').val();
+            var note = $('#Note').val();
+
+            var formData = {
+                ProductId: productId,
+                Rate: rate,
+                Note: note,
+            };
+
+            $.ajax({
+                url: '@Url.Action("SubmitReview", "Products", new { language = "ar" })',
+                type: 'POST',
+                data: JSON.stringify(formData),
+                contentType: 'application/json',
+                dataType: 'json',
+                success: function (response)
+                {
+                    if (response === "Success")
+                    {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'تم إرسال التقييم بنجاح',
+                            text: 'شكراً لمراجعتك.',
+                            confirmButtonText: 'موافق'
+                        }).then((result) =>
+                        {
+                            if (result.isConfirmed)
+                            {
+                                location.reload();
+                            }
+                        });
+                    } else if (response === "Failed")
+                    {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'خطأ في إرسال المراجعة',
+                            text: 'حدث خطأ أثناء إرسال المراجعة، حاول مرة أخرى.',
+                            confirmButtonText: 'موافق'
+                        });
+                    } else if (response === "InvalidData")
+                    {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'بيانات غير صالحة',
+                            text: 'حقل الملاحظة مطلوب',
+                            confirmButtonText: 'موافق'
+                        });
+                    } 
+                    else if (response === "Usernotauthenticated")
+                    {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'المستخدم غير مصادق عليه',
+                            text: 'يجب عليك تسجيل الدخول أولاً لتقديم مراجعة.',
+                            confirmButtonText: 'حسناً'
+
+                        });
+                    } else
+                    {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'بيانات غير صالحة',
+                            text: 'يرجى إدخال بيانات صالحة.',
+                            confirmButtonText: 'موافق'
+                        });
+                    }
+                },
+                error: function (xhr, status, error)
+                {
+                    console.error('Error details:', xhr.responseText, status, error); // Log to console for debugging
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'An unexpected error occurred. Please try again later.',
+                        confirmButtonText: 'OK'
+                    });
+                }
+            });
+        });
+    });
+</script>

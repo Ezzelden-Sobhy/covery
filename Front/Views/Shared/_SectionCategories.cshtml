@@ -1,0 +1,56 @@
+﻿@using Application.ViewModels.HomePage
+@model ICollection<SectionCategoryLightVM>
+
+
+@if (Model != null && Model.Any())
+{
+
+    var orderedCategories = Model.OrderBy(c => c.DisplayOrder).ToList();
+    int categoryCount = orderedCategories.Count;
+
+    for (int start = 0; start < categoryCount; start += 5)
+    {
+        <div class="row">
+            <div class="col-lg-9">
+                <div class="row">
+                    @for (int i = start; i < Math.Min(start + 4, categoryCount); i++)
+                    {
+                        var category = orderedCategories[i];
+                        <div class="col-md-6 mb-20 offers__images">
+                            <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-catIds="@category.Id">
+                                @if (category.Picture != null)
+                                {
+                                    <img src="@category.Picture?w=738&h=320&mode=crop&scale=both&quality=70" alt="@category.Name" class="img-fluid w-100 rounded d-lg-block d-none"/>
+                                }
+                                @if (category.MobilePicture != null)
+                                {
+                                    <img src="@category.MobilePicture?w=1000&h=1000&mode=crop&scale=both&quality=70" alt="@category.Name" class="img-fluid w-100 rounded d-lg-none d-block"/>
+                                }
+                               
+                            </a>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            @if (start + 4 < categoryCount)
+            {
+                var fifthCategory = orderedCategories[start + 4];
+                <div class="col-lg-3 mt-lg-0 mt-20">
+                    <a asp-action="Index" asp-controller="Products" asp-route-language="en" asp-route-catIds="@fifthCategory.Id">
+                        <img src="@fifthCategory.Picture?w=435&h=600&mode=crop&scale=both" alt="@fifthCategory.Name" class="img-fluid w-100 rounded d-block" />
+                    </a>
+                </div>
+            }
+        </div>
+    }
+
+
+
+
+}
+
+
+
+
+

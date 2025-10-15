@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>@ViewData["Title"] - Administration Panel</title>
+
+    <!-- Core Style -->
+    <link rel="stylesheet" href="@Config.BaseS3URL/css/en/bootstrap.min.css">
+    <link rel="stylesheet" href="@Config.BaseS3URL/css/en/general.min.css">
+
+    <!-- fonts style -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Tajawal:300,400,700&display=swap&subset=arabic"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/material-design-iconic-font/2.2.0/css/material-design-iconic-font.css">
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/metismenu/dist/metisMenu.min.css">
+    <link rel="stylesheet" type="text/css" href="@Config.BaseS3URL/lib/daterangepicker/daterangepicker.css"/>
+
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/codemirror/codemirror.min.css">
+
+
+    <link href="@Config.BaseS3URL/lib/dropzone/dist/basic.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/dropzone/dist/dropzone.css" rel="stylesheet"/>
+
+    <link href="@Config.BaseS3URL/lib/datatables/media/css/dataTables.bootstrap4.min.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/datatables/media/css/buttons.bootstrap4.min.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/datatables/media/css/select.bootstrap4.min.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/bootstrap4-datetimepicker/build/css/bootstrap-datetimepicker.min.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/bootstrap-select/dist/css/bootstrap-select.min.css" rel="stylesheet"/>
+    <link href="@Config.BaseS3URL/lib/select2/dist/css/select2.min.css" rel="stylesheet">
+    <link href="@Config.BaseS3URL/lib/select2/dist/css/select2-bootstrap4.min.css" rel="stylesheet">
+    <link href="@Config.BaseS3URL/lib/selectize/dist/css/selectize.css" rel="stylesheet">
+    <link href="@Config.BaseS3URL/lib/bootstrap-touchspin/dist/jquery.bootstrap-touchspin.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/lightgallery/dist/css/lightgallery.min.css">
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/morris/morris.css">
+    <link rel="stylesheet" href="@Config.BaseS3URL/lib/alertify-js/build/css/alertify.min.css">
+
+
+    <!-- Vendor style -->
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="@Config.BaseS3URL/css/en/style.min.css" asp-append-version="true">
+
+    @RenderSection("Css", required: false)
+
+</head>
+
+<body class="fixed fixed-menu-only">
+@RenderBody()
+
+
+<!-- Core JS -->
+<script src="@Config.BaseS3URL/lib/jquery/dist/jquery.min.js"></script>
+<script src="@Config.BaseS3URL/lib/popper.js/dist/umd/popper.min.js"></script>
+<script src="@Config.BaseS3URL/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+
+
+<!-- Vendors JS -->
+<script src="@Config.BaseS3URL/lib/svg-injector/svg-injector.min.js"></script>
+<script src="@Config.BaseS3URL/lib/jQuery-slimScroll/jquery.slimscroll.js"></script>
+<script src="@Config.BaseS3URL/lib/metismenu/dist/metisMenu.min.js"></script>
+<script type="text/javascript" src="@Config.BaseS3URL/lib/moment/moment.js"></script>
+<script type="text/javascript" src="@Config.BaseS3URL/lib/daterangepicker/daterangepicker.min.js"></script>
+
+<!-- Code Mirror JS files. -->
+<script type="text/javascript" src="@Config.BaseS3URL/lib/codemirror/codemirror.min.js">
+    </script>
+<script type="text/javascript" src="@Config.BaseS3URL/lib/codemirror/xml.min.js">
+    </script>
+
+
+
+<script src="@Config.BaseS3URL/lib/dropzone/dist/dropzone.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/jquery.dataTables.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/dataTables.bootstrap4.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/dataTables.buttons.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/buttons.bootstrap4.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/jszip.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/buttons.print.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/buttons.html5.min.js"></script>
+<script src="@Config.BaseS3URL/lib/datatables/media/js/dataTables.select.min.js"></script>
+
+<script src="@Config.BaseS3URL/js/spark.dropzone.js" asp-append-version="true"></script>
+
+<script src="@Config.BaseS3URL/js/spark.datatables.js" asp-append-version="true"></script>
+<script src="@Config.BaseS3URL/lib/bootstrap4-datetimepicker/build/js/bootstrap-datetimepicker.min.js"></script>
+<script src="@Config.BaseS3URL/lib/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+<script src="@Config.BaseS3URL/lib/select2/dist/js/select2.full.min.js"></script>
+<script src="@Config.BaseS3URL/lib/selectize/dist/js/standalone/selectize.min.js"></script>
+<script src="@Config.BaseS3URL/lib/jquery-steps/jquery.steps.min.js"></script>
+<script src="@Config.BaseS3URL/lib/bootstrap-touchspin/dist/jquery.bootstrap-touchspin.min.js"></script>
+<script src="@Config.BaseS3URL/lib/bootstrap-birthday/dist/bootstrap-birthday.min.js"></script>
+<script src="@Config.BaseS3URL/lib/lightgallery/dist/js/lightgallery-all.min.js"></script>
+<script src="@Config.BaseS3URL/lib/raphael/raphael-min.js"></script>
+<script src="@Config.BaseS3URL/lib/morris/morris.min.js"></script>
+<script src="@Config.BaseS3URL/lib/alertify-js/build/alertify.js"></script>
+<script nws-csp-add-nonce="true"  src="@Config.BaseS3URL/js/login.js" asp-append-version="true"></script>
+
+<!-- Custom JS -->
+<script src="@Config.BaseS3URL/js/script.js" asp-append-version="true"></script>
+@RenderSection("Scripts", required: false)
+@await Html.PartialAsync("_ValidationScriptsPartial")
+
+</body>
+
+</html>

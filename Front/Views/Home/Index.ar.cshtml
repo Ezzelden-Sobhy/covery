@@ -1,0 +1,52 @@
+﻿@using Application.ViewModels
+@model HomePageDto?
+@{
+    ViewData["title"] = "الرئيسية";
+    ViewData["MenuFooter"] = "true";
+}
+
+<div class="home__page py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20 d-flex flex-column gap-50">
+        @if (Model is { HomeBanners: not null } && Model.HomeBanners.Any())
+        {
+            <div class="banner__slider--ar">
+                @foreach (var item in Model.HomeBanners)
+                {
+                    <a href="@item.WebsiteURL" class="rounded" target="_blank">
+                        <span class="d-lg-block d-none">
+                            <img src="@item.Picture?w=1920&h=800&scale=both&mode=crop&quality=70" alt="@item.Name" class="img-fluid w-100 rounded" />
+                        </span>
+                        <span class="d-lg-none d-block">
+                            <img src="@item.MobilePicture?w=1000&h=1000&scale=both&mode=crop&quality=70"  alt="@item.Name" class="img-fluid w-100 rounded" />
+                        </span>
+                    </a>
+                }
+            </div>
+        }
+       
+
+
+        @if (Model is { Sections: not null } && Model.Sections.Any())
+        {
+            foreach (var section in Model.Sections.OrderBy(e => e.DisplayOrder))
+            {
+                switch (section.SectionType)
+                {
+                    case Domain.Models.Sections.SectionType.Categories:
+                        <partial name="_SectionCategories.ar" model="section.SectionCategories" />
+
+                        break;
+
+                    case Domain.Models.Sections.SectionType.Ads:
+                        <partial name="_SectionAds.ar" model="section" />
+                        break;
+
+                    case Domain.Models.Sections.SectionType.Products:
+                        <partial name="_ProductsSlider.ar" model="section" />
+                        break;
+                }
+            }
+        }
+
+    </div>
+</div>

@@ -1,0 +1,577 @@
+﻿@model Configuration
+
+@{
+    ViewData["Title"] = "Edit";
+    ViewData["Main"] = "Configurations";
+}
+
+<div class="content-wrapper">
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+
+        <div class="text-right ">
+            <a asp-action="ClearMemoryCache" class="btn btn-dark btn-create btn-sm">Clear All Admin Caches</a>
+            <a href="@Config.Website/en/Home/ClearMemoryCache" target="_blank" class="btn btn-dark btn-create btn-sm">Clear All Front Caches</a>
+        </div>
+    </div>
+    <div class="card main-card w-100">
+        <div class="card-body">
+            <form asp-action="Edit">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="form-group row">
+                    <label asp-for="ArName" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="ArName" class="form-control" />
+                        <small><span asp-validation-for="ArName" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="EnName" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="EnName" class="form-control" />
+                        <small><span asp-validation-for="EnName" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+
+                <div class="form-group row">
+                    <label asp-for="SocialPicture" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.SocialPicture)
+                        <small><span asp-validation-for="SocialPicture" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="LoginBanner" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.LoginBanner)
+                        <small><span asp-validation-for="LoginBanner" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="SignUpBanner" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.SignUpBanner)
+                        <small><span asp-validation-for="SignUpBanner" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="WebsiteURL" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="WebsiteURL" class="form-control" />
+                        <small><span asp-validation-for="WebsiteURL" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="ArMetaDescription" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.ArMetaDescription)
+                        <small><span asp-validation-for="ArMetaDescription" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+
+                <div class="form-group row">
+                    <label asp-for="EnMetaDescription" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.EnMetaDescription)
+                        <small><span asp-validation-for="EnMetaDescription" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="ArKeywords" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.ArKeywords)
+                        <small><span asp-validation-for="ArKeywords" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="EnKeywords" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.EnKeywords)
+                        <small><span asp-validation-for="EnKeywords" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="ArFooterBrief" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.ArFooterBrief)
+                        <small><span asp-validation-for="ArFooterBrief" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="EnFooterBrief" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.EnFooterBrief)
+                        <small><span asp-validation-for="EnFooterBrief" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="Location" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Location" class="form-control" />
+                        <small><span asp-validation-for="Location" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="ArLocation" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="ArLocation" class="form-control" />
+                        <small><span asp-validation-for="ArLocation" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PhoneNumber" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="PhoneNumber" class="form-control" />
+                        <small><span asp-validation-for="PhoneNumber" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="LinkedIn" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="LinkedIn" class="form-control" />
+                        <small><span asp-validation-for="LinkedIn" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+                <div class="form-group row">
+                    <label asp-for="Facebook" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Facebook" class="form-control" />
+                        <small><span asp-validation-for="Facebook" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Twitter" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Twitter" class="form-control" />
+                        <small><span asp-validation-for="Twitter" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Youtube" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Youtube" class="form-control" />
+                        <small><span asp-validation-for="Youtube" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Tiktok" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Tiktok" class="form-control" />
+                        <small><span asp-validation-for="Tiktok" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Snapchat" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Snapchat" class="form-control" />
+                        <small><span asp-validation-for="Snapchat" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Instagram" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Instagram" class="form-control" />
+                        <small><span asp-validation-for="Instagram" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+
+                <div class="form-group row">
+                    <label asp-for="Host" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="Host" class="form-control" />
+                        <small><span asp-validation-for="Host" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+                <div class="form-group row">
+                    <label asp-for="EmailSender" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="EmailSender" class="form-control" />
+                        <small><span asp-validation-for="EmailSender" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PasswordEmailSender" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="text" asp-for="PasswordEmailSender" class="form-control" />
+
+                        <small><span asp-validation-for="PasswordEmailSender" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="Port" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="Port" class="form-control" />
+                        <small><span asp-validation-for="Port" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group  row">
+                    <label asp-for="UseSSL" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="UseSSL" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="UseSSL"></label>
+                        </label>
+                    </div>
+                </div>
+
+
+                <div class="form-group row">
+                    <label asp-for="DefaultEmail" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="DefaultEmail" class="form-control" />
+                        <small><span asp-validation-for="DefaultEmail" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="DefaultEmailName" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="DefaultEmailName" class="form-control" />
+                        <small><span asp-validation-for="DefaultEmailName" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="DefaultNotificationEmails" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="DefaultNotificationEmails" class="form-control" />
+                        <small><span asp-validation-for="DefaultNotificationEmails" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="GoogleAnalytics" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="GoogleAnalytics" class="form-control" />
+                        <small><span asp-validation-for="GoogleAnalytics" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="GoogleAnalyticsEmail" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="GoogleAnalyticsEmail" class="form-control" />
+                        <small><span asp-validation-for="GoogleAnalyticsEmail" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="SEOScripts" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        @Html.EditorFor(model => model.SEOScripts)
+
+                        <small><span asp-validation-for="SEOScripts" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="CurrencyEnglish" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="CurrencyEnglish" class="form-control" />
+                        <small><span asp-validation-for="CurrencyEnglish" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="CurrencyArabic" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="CurrencyArabic" class="form-control" />
+                        <small><span asp-validation-for="CurrencyArabic" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="ReturnOrderDuration" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="ReturnOrderDuration" class="form-control" />
+                        <small><span asp-validation-for="ReturnOrderDuration" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+
+                <div class="form-group  row">
+                    <label asp-for="EnableCart" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="EnableCart" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="EnableCart"></label>
+                        </label>
+                    </div>
+                </div>
+
+
+                <div class="form-group  row">
+                    <label asp-for="EnableOrder" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="EnableOrder" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="EnableOrder"></label>
+                        </label>
+                    </div>
+                </div>
+
+
+                <div class="form-group  row">
+                    <label asp-for="PriceIncludedTax" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="PriceIncludedTax" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="PriceIncludedTax"></label>
+                        </label>
+                    </div>
+                </div>
+
+                @* <div class="form-group  row"> *@
+                @*     <label asp-for="SendDataToOdooManually" class="col-xl-2 col-lg-3 col-form-label"></label> *@
+                @*     <div class="col-xl-10 col-lg-9"> *@
+                @*         <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0"> *@
+                @*             <input type="checkbox" asp-for="SendDataToOdooManually" class="custom-control-input"> *@
+                @*             <span class="custom-control-label"></span> *@
+                @*             <label class="custom-control-description" asp-for="SendDataToOdooManually"></label> *@
+                @*         </label> *@
+                @*     </div> *@
+                @* </div> *@
+
+
+                <div class="form-group  row">
+                    <label asp-for="EnableFreeShipping" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="EnableFreeShipping" class="custom-control-input">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="EnableFreeShipping"></label>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="OrderTatalExceed" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="OrderTatalExceed" class="form-control" />
+                        <small><span asp-validation-for="OrderTatalExceed" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label asp-for="CartCleanupInterval" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="CartCleanupInterval" class="form-control" min="0" />
+                        <small><span asp-validation-for="CartCleanupInterval" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <!-- Paymob Section -->
+
+                <div class="section-header mt-4 mb-3">
+                    <h4>Paymob Configurations</h4>
+                    <hr />
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobApiKey" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="PaymobApiKey" class="form-control" />
+                        <small><span asp-validation-for="PaymobApiKey" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobSecretKey" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="PaymobSecretKey" class="form-control" />
+                        <small><span asp-validation-for="PaymobSecretKey" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobPublicKey" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="PaymobPublicKey" class="form-control" />
+                        <small><span asp-validation-for="PaymobPublicKey" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobHMAC" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input asp-for="PaymobHMAC" class="form-control" />
+                        <small><span asp-validation-for="PaymobHMAC" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobCardIntegrationId" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobCardIntegrationId" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobCardIntegrationId" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobMobileWalletIntegrationId" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobMobileWalletIntegrationId" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobMobileWalletIntegrationId" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobVaLUIntegrationId" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobVaLUIntegrationId" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobVaLUIntegrationId" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobApplePayIntegrationId" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobApplePayIntegrationId" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobApplePayIntegrationId" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobCashIntegrationId" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobCashIntegrationId" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobCashIntegrationId" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="PaymobExpiration" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="PaymobExpiration" class="form-control" min="0" />
+                        <small><span asp-validation-for="PaymobExpiration" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+
+                <!-- OTP Section -->
+
+                <div class="section-header mt-4 mb-3">
+                    <h4>OTP Configurations</h4>
+                    <hr />
+                </div>
+                <div class="form-group row">
+                    <label asp-for="MaxVerificationAttempts" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="MaxVerificationAttempts" class="form-control" min="0" />
+                        <small><span asp-validation-for="MaxVerificationAttempts" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="VerificationAttemptPeriodHours" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="VerificationAttemptPeriodHours" class="form-control" min="0" />
+                        <small><span asp-validation-for="VerificationAttemptPeriodHours" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <div class="form-group row">
+                    <label asp-for="OTPExpiryMinutes" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <input type="number" asp-for="OTPExpiryMinutes" class="form-control" min="0" />
+                        <small><span asp-validation-for="OTPExpiryMinutes" class="form-text text-danger"></span></small>
+                    </div>
+                </div>
+                <!-- SMS Misr Integration Section -->
+                <div class="section-header mt-4 mb-3">
+                    <h4>SMS Misr Integration</h4>
+                    <hr />
+                </div>
+                <div class="form-group row">
+                    <label asp-for="EnableVerification" class="col-xl-2 col-lg-3 col-form-label"></label>
+                    <div class="col-xl-10 col-lg-9">
+                        <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                            <input type="checkbox" asp-for="EnableVerification" class="custom-control-input" id="EnableVerification">
+                            <span class="custom-control-label"></span>
+                            <label class="custom-control-description" asp-for="EnableVerification"></label>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="smsMisrFields" style="@(Model.EnableVerification ? "" : "display: none;")">
+                    <div class="form-group row">
+                        <label asp-for="SMSEnvironment" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <select asp-for="SMSEnvironment" asp-items="Html.GetEnumSelectList<SmsMisrEnvironment>()" class="form-control">
+                                <option value=""> Select Environment </option>
+                            </select>
+                            <small><span asp-validation-for="SMSEnvironment" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SmsMisrBaseUrl" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SmsMisrBaseUrl" class="form-control" />
+                            <small><span asp-validation-for="SmsMisrBaseUrl" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSMisrUsername" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSMisrUsername" class="form-control" />
+                            <small><span asp-validation-for="SMSMisrUsername" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSMisrPassword" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSMisrPassword" class="form-control" />
+                            <small><span asp-validation-for="SMSMisrPassword" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSMisrSender" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSMisrSender" class="form-control" />
+                            <small><span asp-validation-for="SMSMisrSender" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSMisrSenderTest" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSMisrSenderTest" class="form-control" />
+                            <small><span asp-validation-for="SMSMisrSenderTest" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSArTemplateToken" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSArTemplateToken" class="form-control" />
+                            <small><span asp-validation-for="SMSArTemplateToken" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label asp-for="SMSEnTemplateToken" class="col-xl-2 col-lg-3 col-form-label"></label>
+                        <div class="col-xl-10 col-lg-9">
+                            <input asp-for="SMSEnTemplateToken" class="form-control" />
+                            <small><span asp-validation-for="SMSEnTemplateToken" class="form-text text-danger"></span></small>
+                        </div>
+                    </div>
+                </div>
+                @Html.HiddenFor(model => model.Id)
+
+                <input type="hidden" asp-for="CreatedOnUtc" value="@Model.CreatedOnUtc" />
+                <input type="hidden" asp-for="UpdatedOnUtc" value="@Extantion.AddUtcTime()" />
+
+                <div class="d-flex justify-content-end">
+                    <input type="submit" class="btn btn-primary" value="Save" />
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        document.getElementById('EnableVerification').addEventListener('change', function () {
+            const smsMisrFields = document.getElementById('smsMisrFields');
+            smsMisrFields.style.display = this.checked ? 'block' : 'none';
+        });
+    </script>
+}

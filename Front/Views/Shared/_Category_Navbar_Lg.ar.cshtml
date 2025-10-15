@@ -1,0 +1,40 @@
+﻿@inject ICategoryService _categoryService
+
+@{
+    var categories = await _categoryService.GetCategoryNavbarAsync("ar");
+}
+
+<ul class="navbar-nav mb-2 mb-lg-0">
+    <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">الكل</a>
+    </li>
+
+    @if (categories != null && categories.Any())
+    {
+        foreach (var item in categories)
+        {
+            if (item.Subcategories != null && item.Subcategories.Any())
+            {
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        @item.Name
+                    </a>
+                    <ul class="dropdown-menu rounded-sm" aria-labelledby="navbarDropdown">
+                        @foreach (var subItem in item.Subcategories)
+                        {
+                            <li>
+                                <a class="dropdown-item" asp-action="Index" asp-controller="Products" asp-route-catIds="@subItem.Id">@subItem.ArName</a>
+                            </li>
+                        }
+                    </ul>
+                </li>
+            }
+            else
+            {
+                <li class="nav-item">
+                    <a class="nav-link" asp-action="Index" asp-controller="Products" asp-route-catIds="@item.Id">@item.Name</a>
+                </li>
+            }
+        }
+    }
+</ul>

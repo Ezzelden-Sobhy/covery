@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>aspnet-Admin-CCD4F6BA-18F5-471D-81CD-F3D698DFA017</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.8" />
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="8.0.8" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.8">
+          <PrivateAssets>all</PrivateAssets>
+          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <_ContentIncludedByDefault Remove="Areas\Identity\Pages\_ViewStart.cshtml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application\Application.csproj" />
+      <ProjectReference Include="..\Data\Data.csproj" />
+      <ProjectReference Include="..\Domain\Domain.csproj" />
+      <ProjectReference Include="..\IoC\IoC.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include=".well-known\demoatharwat.txt" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="wwwroot\uploads\images\" />
+      <Folder Include="wwwroot\uploads\files\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="Views\Blocks\Create.cshtml" />
+      <None Include="Views\Blocks\Edit.cshtml" />
+      <None Include="Views\Blocks\Index.cshtml" />
+      <None Include="Views\City\Create.cshtml" />
+      <None Include="Views\City\Edit.cshtml" />
+      <None Include="Views\City\Index.cshtml" />
+      <None Include="Views\Configurations\Create.cshtml" />
+      <None Include="Views\Configurations\Edit.cshtml" />
+      <None Include="Views\Configurations\Index.cshtml" />
+      <None Include="Views\CustomNotifications\Create.cshtml" />
+      <None Include="Views\CustomNotifications\Edit.cshtml" />
+      <None Include="Views\CustomNotifications\Index.cshtml" />
+      <None Include="Views\Logs\Index.cshtml" />
+      <None Include="Views\Logs\_LogsPrintTable.cshtml" />
+      <None Include="Views\ProductGalleries\Index.cshtml" />
+      <None Include="Views\ProductGalleries\_Gallery.cshtml" />
+      <None Include="Views\Shared\Components\InitFloara\Default.cshtml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <AdditionalFiles Include="Views\OdooAttributes\Index.cshtml" />
+      <AdditionalFiles Include="Views\OdooShippingMethods\Index.cshtml" />
+      <AdditionalFiles Include="Views\ReturnOrderRequests\Index.cshtml" />
+      <AdditionalFiles Include="Views\ReturnOrderRequests\_LogsPrintTable.cshtml" />
+    </ItemGroup>
+
+</Project>

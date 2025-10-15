@@ -1,0 +1,99 @@
+﻿@using Application.ViewModels
+@model SubscriberVM
+
+
+<div class="mt-30 position-relative form__subscribe">
+    <form id="formContact" method="post">
+        @Html.AntiForgeryToken()
+
+        <input type="email" asp-for="Email" class="form-control ps-10" placeholder="Email Address" />
+        <span asp-validation-for="Email" class="form-text text-danger" style="color: red;"></span>
+
+        <button type="submit" id="form_btn" class="btn btn-primary h-100 d-flex align-items-center justify-content-center position-absolute top-50 end-0 translate-middle-y">
+            <img src="~/images/arrow-right.svg" alt="arrow" width="13" />
+        </button>
+    </form>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+    $(document).ready(function ()
+    {
+        $('#formContact').on('submit', function (e)
+        {
+            e.preventDefault(); 
+            var formData = $(this).serialize();
+
+            $.ajax({
+                url: '@Url.Action("Subscribe", "Home", new { language = "en" })',
+                type: 'POST',
+                data: formData,
+                success: function (response)
+                {
+                        if (response === "Success")
+                        {
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Subscribed Successfully',
+                                text: 'Thank you for subscribing.',
+                                confirmButtonText: 'OK'
+                            });
+                        } else if (response === "Exist")
+                        {
+                            Swal.fire({
+                                icon: 'info',
+                                title: 'Email Already Exists',
+                                text: 'This email is already subscribed.',
+                                confirmButtonText: 'OK'
+                            });
+                        } else if (response === "Failed")
+                        {
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Subscription Failed',
+                                text: 'An error occurred during the subscription, please try again.',
+                                confirmButtonText: 'OK'
+                            });
+                        } else if (response === "InvalidData")
+                        {
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Invalid Data',
+                                text: 'Please enter valid data.',
+                                confirmButtonText: 'OK'
+                            });
+                        }
+               
+                },
+                error: function ()
+                {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'An unexpected error occurred.',
+                        confirmButtonText: 'OK'
+                    });
+                }
+            });
+        });
+    });
+</script>
+

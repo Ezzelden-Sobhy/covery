@@ -1,0 +1,193 @@
+﻿@using Application.ViewModels.Coupon
+@using Domain.Models.Coupon
+@model CouponCodeVM
+@{
+
+    ViewData["Title"] = _localizer["Edit"];
+    ViewData["Main"] = _localizer["Coupon Codes"];
+
+}
+
+<div class="content-wrapper">
+    <div class="page-title">
+        <span class="title-data" data-main='@(ViewData["Main"])'>@ViewData["Title"]</span>
+        <div class="text-right ">
+            @if (Model.CouponType == CouponType.AssignedToProduct)
+            {
+                <a asp-action="Index" asp-controller="CouponProducts" asp-route-Id="@Model.Id" class="btn btn-dark  btn-create btn-sm"><i class="fa fa-plus-circle"></i>  Add Products</a>
+            }
+            else if (Model.CouponType == CouponType.AssignedToCategory)
+            {
+                <a asp-action="Index" asp-controller="CouponCategories" asp-route-Id="@Model.Id" class="btn btn-dark  btn-create btn-sm"><i class="fa fa-plus-circle"></i> Add Categories</a>
+            }
+        </div>
+    </div>
+    <div class="add__project bg-white p-4 shadow">
+        <form asp-action="Edit">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+
+            <div class="form-group row">
+                <label asp-for="Name" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <input asp-for="Name" class="form-control" />
+                    <small><span asp-validation-for="Name" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+            <div class="form-group row" >
+                <label asp-for="CouponType" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <select asp-for="CouponType" class="form-control select2 " disabled="disabled" asp-items="Html.GetEnumSelectList<CouponType>()">
+                        <option value="">@_localizer["Choose Coupon Type..."]</option>
+                    </select>
+                    <small><span asp-validation-for="CouponType" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+            <div class="form-group  row">
+                <label asp-for="UseMaxDiscount" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                        <input type="checkbox" asp-for="UseMaxDiscount" class="custom-control-input">
+                        <span class="custom-control-label"></span>
+                        <label class="custom-control-description" asp-for="UseMaxDiscount"></label>
+                    </label>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="DiscountPercentage" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <input asp-for="DiscountPercentage" class="form-control" />
+                    <small><span asp-validation-for="DiscountPercentage" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <label asp-for="MaximumDiscountAmount" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <input asp-for="MaximumDiscountAmount" class="form-control" />
+                    <small><span asp-validation-for="MaximumDiscountAmount" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="Code" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <input asp-for="Code" class="form-control" />
+                    <small><span asp-validation-for="Code" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="StartDate" class="col-md-2 col-form-label"></label>
+                <div class="input-group  col-md-10">
+                    @Html.EditorFor(e => e.StartDate)
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="EndDate" class="col-md-2 col-form-label"></label>
+                <div class="input-group  col-md-10">
+                    @Html.EditorFor(e => e.EndDate)
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="LimitationType" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <select asp-for="LimitationType" class="form-control select2" disabled="disabled" asp-items="Html.GetEnumSelectList<LimitationType>()">
+                        <option value="">@_localizer["Choose Limitation Type..."]</option>
+                    </select>
+                    <small><span asp-validation-for="LimitationType" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+            <div class="form-group row">
+                <label asp-for="Times" class="col-md-2 col-form-label"></label>
+                <div class="col-md-10">
+                    <input asp-for="Times" type="text" class="touchspin touchspin-sm" >
+                    <small><span asp-validation-for="Times" class="form-text text-danger"></span></small>
+                </div>
+            </div>
+
+            <div class="form-group  row">
+                <label asp-for="Active" class="col-xl-2 col-lg-3 col-form-label"></label>
+                <div class="col-xl-10 col-lg-9">
+                    <label class="custom-control custom-checkbox mb-2 mr-sm-2 mb-sm-0">
+                        <input type="checkbox" asp-for="Active" class="custom-control-input">
+                        <span class="custom-control-label"></span>
+                        <label class="custom-control-description" asp-for="Active"></label>
+                    </label>
+                </div>
+            </div>
+            <input type="hidden" asp-for="CreatedOnUtc" value="@Model.CreatedOnUtc" />
+            <input type="hidden" asp-for="CouponType" value="@Model.CouponType" />
+            <input type="hidden" asp-for="LimitationType" value="@Model.LimitationType" />
+            <input type="hidden" asp-for="Times" value="@Model.Times" />
+            <input type="hidden" asp-for="UpdatedOnUtc" value="@Extantion.AddUtcTime()" />
+            <div class="form-group d-flex justify-content-end">
+                <input type="submit" class="ml-3  btn btn-primary" value="@_localizer["Save"]" />
+                <a asp-action="Index" class="btn btn-secondary d-inline-block ml-3">@_localizer["Cancel"]</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+
+@section Scripts
+{
+    <script>
+
+
+        $(document).ready(function ()
+        {
+
+            loadMaxDiscount($('#UseMaxDiscount'));
+            loadTimes($('#LimitationType'));
+
+
+            $('#UseMaxDiscount').on('change', function ()
+            {
+                loadMaxDiscount(this)
+            });
+
+            $('#CouponType').on('change', function ()
+            {
+                GetAssignedTypeHint(this)
+            })
+
+            $('#LimitationType').on('change', function ()
+            {
+                loadTimes(this)
+            })
+
+
+        });
+
+        function loadMaxDiscount($this)
+        {
+            $("#MaximumDiscountAmount").parents(".form-group").addClass("d-none")
+
+            var isChecked = document.getElementById($($this).attr("id"));
+            if (isChecked.checked)
+            {
+                $("#MaximumDiscountAmount").parents(".form-group").removeClass("d-none")
+            }
+
+        }
+
+        function loadTimes($this)
+        {
+            $("#Times").parents(".form-group").addClass("d-none")
+
+            if ($($this).val() == "@((int)LimitationType.NTimesOnly)")
+            {
+                $("#Times").parents(".form-group").removeClass("d-none")
+            }
+
+
+        }
+
+
+
+
+    </script>
+
+
+}

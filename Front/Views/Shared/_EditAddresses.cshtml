@@ -1,0 +1,199 @@
+﻿@using Application.ViewModels.Users
+@model UserAddressVM
+
+@{
+    var states = await _StateService.GetSelectListAsync("en");
+}
+<form id="updateAddressForm" method="post">
+    <input type="hidden" asp-for="Id" value="@Model.Id" />
+    <input type="hidden" asp-for="IsCheckOut" value="true" />
+    <input type="hidden" name="OtpVerified" value="false" id="OtpVerified" />
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Name" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/user.svg" alt="user" width="24" />
+                    <span>Name</span>
+                </label>
+                <input asp-for="Name" class="form-control" placeholder="name" />
+                <span asp-validation-for="Name" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Email" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/email.svg" alt="email" width="24" />
+                    <span>@Html.DisplayNameFor(m => m.Email)</span>
+                </label>
+                <input asp-for="Email" class="form-control" placeholder="Type your email" />
+                <span asp-validation-for="Email" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="MobileNumber" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/phone.svg" alt="phone" width="24" />
+                    <span>Mobile Number</span>
+                </label>
+                <input asp-for="MobileNumber" class="form-control" placeholder="Type mobile number" />
+                <span asp-validation-for="MobileNumber" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Building" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/flat.svg" alt="flat" width="24" />
+                    <span>Flat, House no., Building Company, Apartment</span>
+                </label>
+                <input asp-for="Building" class="form-control" placeholder="Type your building info" />
+                <span asp-validation-for="Building" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="StateId" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/building.svg" alt="building" width="24" />
+                    <span>State</span>
+                </label>
+                <select asp-for="StateId" id="StateIdEdit" class="form-select" asp-items="states">
+                    <option selected disabled>Select State</option>
+                </select>
+                <span asp-validation-for="StateId" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="CityId" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/building.svg" alt="building" width="24" />
+                    <span>City</span>
+                </label>
+                <div id="cities_div_Edit">
+                    <partial name="_CitiesEdit" />
+                </div>
+                <span asp-validation-for="CityId" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="Area" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/area.svg" alt="area" width="24" />
+                    <span>Area, Colony, Street, Sector, Village</span>
+                </label>
+                <input asp-for="Area" class="form-control" placeholder="Type your area" />
+                <span asp-validation-for="Area" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="PinCode" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/pin.svg" alt="pin" width="24" />
+                    <span>Pin Code</span>
+                </label>
+                <input asp-for="PinCode" class="form-control" placeholder="Type pin code" />
+                <span asp-validation-for="PinCode" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label asp-for="AddressType" class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/flat.svg" alt="address-type" width="24" />
+                    <span>Address Type</span>
+                </label>
+                <select asp-for="AddressType" class="form-select" asp-items="@(Html.GetEnumSelectList<AddressType>())">
+                    <option selected disabled>Select Address Type</option>
+                </select>
+                <span asp-validation-for="AddressType" class="field-validation-error"></span>
+            </div>
+        </div>
+        @*  <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/time.svg" alt="time" width="24" />
+                    <span>Available From</span>
+                </label>
+                @Html.EditorFor(e => e.AvailableFrom)
+                <span asp-validation-for="AvailableFrom" class="field-validation-error"></span>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="mb-30 position-relative">
+                <label class="form-label d-flex align-items-center gap-10 mb-10">
+                    <img src="~/images/time.svg" alt="time" width="24" />
+                    <span>Available To</span>
+                </label>
+                @Html.EditorFor(e => e.AvailableTo)
+                <span asp-validation-for="AvailableTo" class="field-validation-error"></span>
+            </div>
+        </div> *@
+        <div class="col-12 mt-10">
+            <button type="submit" class="btn btn-black w-100" id="editAddressSubmit">Edit Address</button>
+        </div>
+    </div>
+</form>
+
+
+<script>
+    $(document).ready(function ()
+    {
+        $('#updateAddressForm').submit(function (e)
+        {
+            e.preventDefault();
+
+            if (!$(this).valid())
+            {
+                return;
+            }
+
+            var formData = $(this).serialize();
+
+            $.ajax({
+                url: '/Profile/UpdateAddress',
+                type: 'POST',
+                data: formData,
+                success: function (response)
+                {
+                    if (response.success)
+                    {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Success',
+                            text: 'Address updated successfully!',
+                        }).then(() =>
+                        {
+                            location.reload();
+                        });
+                    } else
+                    {
+                        if (response.errors)
+                        {
+                            $.each(response.errors, function (key, value)
+                            {
+                                var $field = $('[name="' + key + '"]');
+                                var $validationSpan = $field.siblings('.field-validation-error').text(value[0]);
+                            });
+                        } else
+                        {
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Failed',
+                                text: 'Failed to update address. Please try again.',
+                            });
+                        }
+                    }
+                },
+                error: function ()
+                {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Error',
+                        text: 'An error occurred. Please try again.',
+                    });
+                }
+            });
+        });
+
+        $.validator.unobtrusive.parse('#updateAddressForm');
+    });
+</script>

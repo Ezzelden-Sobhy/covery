@@ -1,0 +1,215 @@
+﻿@using Application.ViewModels.Order
+@using Data.Service
+@using Domain.Models.Order
+@model OrderVM
+@{
+    ViewData["title"] = "Track Order";
+    ViewData["MenuFooter"] = "true";
+    var currency = ViewBag.currency as string ?? "EGP"; 
+}
+
+<div class="track__order py-50">
+    <div class="container-fluid px-lg-60 px-md-30 px-20">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-15">
+            <div class="heading">
+                <h1 class="mb-0">
+                    Order #@Model.Id
+                </h1>
+            </div>
+            <small class="bg-secondary rounded-pill px-10">@Model.CreatedOnUtc.ToString("dd MMM yyyy")</small>
+        </div>
+
+        @if (Model.OrderStatus == OrderStatus.Canceled)
+        {
+            <div class="alert alert-danger mt-30 text-center">
+                Your order has been canceled.
+            </div>
+        }
+        else if (Model.OrderStatus == OrderStatus.Returned)
+        {
+            <div class="alert alert-danger mt-30 text-center">
+                Your order has been Returned.
+            </div>
+        }
+        else if (Model.OrderStatus == OrderStatus.Refund)
+        {
+            <div class="alert alert-danger mt-30 text-center">
+                Your order has been Refunded.
+            </div>
+        }
+        else if (Config.OrderTrackProcess(Model.OrderStatus))
+        {
+            <div class="track__process d-flex justify-content-between mt-50">
+                @{
+                    var statusIndex = (int)Model.OrderStatus - 1;
+                    var steps = new[] { "Order Placed", "Order Confirmed", "Out for delivery", "Delivered" };
+                }
+                @for (int i = 0; i < steps.Length; i++)
+                {
+                    <div class="item__process d-flex flex-column gap-10 align-items-center justfiy-content-center text-center @(i <= statusIndex ? "active" : "")">
+                        <div class="icon d-flex algin-items-center justify-content-center">
+                            <img src="~/images/@GetStatusImage(i, statusIndex)"
+                                 width="38" alt="@steps[i]" class="object-fit-contain" />
+                        </div>
+                        <div>@steps[i]</div>
+                    </div>
+                }
+            </div>
+
+        }
+
+
+        <div class="mt-50">
+            <div class="heading">
+                <h2 class="mb-0">Products (@Model.Items.Count)</h2>
+            </div>
+
+            <div class="d-flex flex-column gap-20 mt-30">
+                <div class="d-flex flex-column gap-15">
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="p-10 border border-light rounded-sm position-relative">
+                            <div class="row align-items-md-center align-items-end">
+                                <div class="col-md-4">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="bg-light rounded-sm">
+                                            @if (!string.IsNullOrWhiteSpace(item.Picture))
+                                            {
+                                                <img alt="@item.ProductName" src="@item.Picture"
+                                                     class="object-fit-contain img-fluid rounded-sm"
+                                                     style="width: 120px; height: 120px; object-fit: contain;" />
+                                            }
+
+                                        </div>
+                                        <div>
+                                            <div class="fw-bold">@item.ProductName</div>
+                                            @if (!string.IsNullOrEmpty(item.CombinationValuesNames))
+                                            {
+                                                <div class="text-muted">
+                                                    @item.CombinationValuesNames
+                                                </div>
+                                            }
+                                            @if (item.CategoryName?.Any() == true)
+                                            {
+                                                <div class="text-muted">
+                                                    @string.Join(", ", item.CategoryName)
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-2 col-6">
+                                    <div>Price</div>
+                                    <div class="fw-bold">
+                                        @item.Price.ToString("N2") @currency
+                                    </div>
+                                </div>
+
+                                <div class="col-md-2 col-6">
+                                    <div>Quantity</div>
+                                    @item.Quantity
+                                </div>
+                                <div class="col-md-2">
+                                    <div>Subtotal</div>
+                                    <div class="fw-bold">
+                                        @item.TotalItemPrice.ToString("N2") @currency
+                                    </div>
+                                </div>
+                                <div class="col-md-2 text-center d-flex flex-column gap-10">
+                                    <a asp-action='ProductDetails' asp-controller='Products'
+                                       asp-route-language='en' asp-route-Id="@item.ProductId"
+                                       class='btn btn-black'>Product Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-50 border-top pt-30">
+            <div class="row justify-content-end">
+                <div class="col-md-4">
+                    <div class="d-flex flex-column gap-10">
+                        <h4>Address Details:</h4>
+
+                        <div class="">
+                            <div><b>Name :</b> @Model?.UserAddress?.Name</div>
+                            <div><b>Mobile :</b> @Model?.UserAddress?.MobileNumber</div>
+                            <div><b>Building :</b> @Model?.UserAddress?.Building</div>
+                            <div><b>Area :</b> @Model?.UserAddress?.Area</div>
+                            <div><b>City :</b> @Model?.UserAddress?.City?.EnName</div>
+                            <div><b>State :</b> @Model?.UserAddress?.State?.EnName</div>
+                            <div><b>PinCode :</b> @Model?.UserAddress?.PinCode</div>
+                            <div><b>Note :</b><br /> @Model?.UserAddress?.Note</div>
+                            <div><b>Address Line: </b><br /> @Model?.UserAddress?.GetAddressDetails()</div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex flex-column gap-10">
+                        <div class="d-flex justify-content-between">
+                            <span>Subtotal:</span>
+                            <span>@Model.Subtotal.ToString("N2") @currency</span>
+                        </div>
+                        @if (Model.TotalPriceAfterDiscount != null && Model.TotalPriceAfterDiscount != 0 && Model.DiscountAmount != null && Model.DiscountAmount != 0)
+                        {
+                            <div class="d-flex justify-content-between">
+                                <span>Total PriceAfter Discount:</span>
+                                <span>@Model.TotalPriceAfterDiscount.ToString("N2") @currency</span>
+                            </div>
+                        }
+                        @if (Model.DiscountAmount != null && Model.DiscountAmount != 0)
+                        {
+                            <div class="d-flex justify-content-between">
+                                <span>Discount:</span>
+                                <span>-@Model.DiscountAmount.ToString("N2") @currency</span>
+                            </div>
+                        }
+                        <div class="d-flex justify-content-between">
+                            <span>VAT:</span>
+                            <span>@Model.VAT.ToString("N2") @currency</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span>Delivery:</span>
+                            <span>@Model.DeliveryPrice.ToString("N2") @currency</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between fw-bold">
+                            <span>Grand Total:</span>
+                            <span>@Model.GrandTotal.ToString("N2") @currency</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    string GetStatusImage(int stepIndex, int currentStatusIndex)
+    {
+        var images = new[] {
+            "order-placed.svg",
+            "order-confirmed.svg",
+            "out-for-delivery.svg",
+            "delivered.svg",
+        };
+        return stepIndex <= currentStatusIndex ? images[stepIndex] : images[stepIndex];
+    }
+
+    string GetStatusMessage(OrderStatus status)
+    {
+        return status switch
+        {
+            OrderStatus.Pending => "Your order has been received and is being processed.",
+            OrderStatus.Confirmed => "Your order has been confirmed and is being prepared for shipment.",
+            OrderStatus.OutForDelivery => "Your order has been shipped and is on its way!",
+            OrderStatus.Delivered => "Your order has been successfully delivered.",
+            _ => "Your request is currently being processed and you will be contacted soon to receive the request. Thank you."
+        };
+    }
+}

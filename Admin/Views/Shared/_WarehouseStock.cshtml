@@ -1,0 +1,62 @@
+﻿@model IEnumerable<Application.ViewModels.Warehouse.WarehouseStockDto>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-warning" role="alert">
+        No product attributes are available.
+    </div>
+}
+else
+{
+    <div class="row">
+        @foreach (var stock in Model)
+         {
+              <div class="col-md-6 mb-3">
+                    <div class="card bg-light">
+                        <div class="card-body">
+                            <div class="row">
+                            @if(stock.CombinationValuesNames != null)
+                                {
+                                    <div class="col-md-6 mb-1">
+                                        <p class="card-text">Product Attributes: <strong>@stock.CombinationValuesNames</strong></p>
+                                    </div>
+                                }
+
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Odoo Product Id: <strong>@stock.OdooProductId</strong></p>
+                                </div>
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Odoo Variant Id: <strong>@stock.OdooVariantId</strong></p>
+                                </div>
+                                
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Odoo SKU: <strong>@stock.OdooSKU</strong></p>
+                                </div>
+                                
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Stock Quantity: <strong>@stock.StockQuantity</strong></p>
+                                </div>
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Saved Quantity: <strong>@stock.SavedQuantity</strong></p>
+                                </div>
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Available Quantity: <strong>@stock.AvailableQuantity</strong></p>
+                                </div>
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Price: <strong>@stock.Price$</strong></p>
+                                </div>
+                                <div class="col-md-6 mb-1">
+                                    <p class="card-text">Published: <strong>@stock.Published</strong></p>
+                                </div>
+
+                            </div>
+                            <div class="mt-2 text-right">
+                               <a class="btn btn-danger text-white" style="cursor: pointer" onclick='DeleteRow("/@Html.Controller()/DeleteAssignedWarehouseStockFromWarehouse/@stock.Id")'>Delete </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+         }
+    </div>
+
+}

@@ -1,0 +1,74 @@
+﻿@using Data.Service
+
+@{
+    Configuration? seo = await _configurationService.GetFirstConfigurationAsync();
+}
+
+
+@if (ViewData["Title"] != null)
+{
+    <title>@ViewData["Title"] - @(seo?.ArName) </title>
+}
+else
+{
+    <title>@ViewData["Title"] - @seo?.ArName </title>
+}
+@if (ViewData["MetaDescription"] != null)
+{
+    <meta name="description" content="@ViewData["MetaDescription"]" />
+}
+else
+{
+    <meta name="description" content="@seo?.ArMetaDescription" />
+}
+@if (ViewData["MetaKeywords"] != null)
+{
+    <meta name="keywords" content="@ViewData["MetaKeywords"]" />
+}
+else
+{
+    <meta name="keywords" content="@seo?.ArKeywords" />
+}
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" href="@Config.Website/en" hreflang="en">
+<link rel="alternate" href="@Config.Website/ar" hreflang="ar">
+<link rel="canonical" href="@Config.Website/">
+<link rel="profile" href="https://gmpg.org/xfn/11">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="@ViewData["Title"] - @seo?.ArName" />
+<meta property="og:url" content="@Config.Website/ar" />
+<meta property="og:site_name" content="@Config.SiteName">
+
+
+@if (ViewData["SocialPicture"] != null)
+{
+    <meta property="og:image" content="https://@Context.Request.Host@ViewData["SocialPicture"]?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="twitter:image" content="https://@Context.Request.Host@ViewData["SocialPicture"]?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="facebook:image" content="https://@Context.Request.Host@ViewData["SocialPicture"]?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="linkedin:image" content="https://@Context.Request.Host@ViewData["SocialPicture"]?w=400=400&mode=crop&quality=90&format=jpg" />
+}
+else
+{
+    <meta property="og:image" content="https://@Context.Request.Host@Config.ImageflowS3Key@seo?.SocialPicture?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="twitter:image" content="https://@Context.Request.Host@Config.ImageflowS3Key@seo?.SocialPicture?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="facebook:image" content="https://@Context.Request.Host@Config.ImageflowS3Key@seo?.SocialPicture?w=400&h=400&mode=crop&quality=90&format=jpg" />
+    <meta property="linkedin:image" content="https://@Context.Request.Host@Config.ImageflowS3Key@seo?.SocialPicture?w=400=400&mode=crop&quality=90&format=jpg" />
+}
+
+@if (ViewData["MetaDescription"] != null)
+{
+    <meta property="og:description" content="@ViewData["MetaDescription"]" />
+}
+else
+{
+    <meta property="og:description" content="@seo?.ArMetaDescription" />
+}
+<meta name="og:type" content="website">
+
+
+@Html.Raw(seo?.GoogleAnalytics)
+
+@Html.Raw(seo?.SEOScripts)
